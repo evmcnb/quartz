@@ -2,17 +2,17 @@
 tags: [Dermatology, Paediatrics]
 title: Pityriasis roasea
 date: 2023-09-27
-date modified: Friday, October 9th 2026, 5:13:07 pm
+date modified: Sunday, November 8th 2026, 2:01:18 pm
 date created: Wednesday, February 4th 2026, 2:58:22 pm
 ---
-Acute self limiting rash which tends to affect young people. Herpes hominis virus 7 may play a role in the pathophysiology.
+*Acute* self limiting rash which tends to affect young people. Herpes hominis virus 7 may play a role in the pathophysiology.
 - May be a history of a recent viral illness
 - Herald patch
 - Followed by erythematous, oval, scaly patches
 
 ![[z_attachments/Pasted image 20260204150006.png]]
 
-Self-limiting within 6-12 weeks.
+Self-limiting within **6-12** weeks.
 
 
 ### Differentiating from Guttate [[Full/Psoriasis|Psoriasis]]

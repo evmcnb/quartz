@@ -2,7 +2,7 @@
 tags: [Surgery, Oncology, OBGYN]
 title: Breast lumps
 date created: Tuesday, February 20th 2024, 3:59:54 pm
-date modified: Tuesday, September 23rd 2025, 8:43:59 pm
+date modified: Sunday, November 8th 2026, 4:10:50 pm
 date: 2024-03-11
 ---
 Benign breast [[Full/Lumps]] - see [[Full/Breast carcinoma]] for malignant
@@ -18,7 +18,9 @@ Benign tumours of stromal/epithelial breast duct tissue. Typically small and mob
 
 ## Intraductal Papilloma
 
-An intraductal papilloma is a warty lesion that grows within one of the ducts in the breast. It is the result of the proliferation of epithelial cells. The typical presentation is with clear or blood-stained nipple discharge.
+An intraductal papilloma is a warty lesion that grows within one of the ducts in the breast. It is the result of the proliferation of epithelial cells. T
+
+- **Blood stained discharge** on history 
 
 Intraductal papillomas are benign tumours; however, they can be associated with atypical hyperplasia or breast cancer.
 

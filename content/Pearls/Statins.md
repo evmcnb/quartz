@@ -2,7 +2,7 @@
 tags: [Cardiovascular, Drug]
 title: Statins
 date: 2023-09-27
-date modified: Friday, September 26th 2025, 4:38:15 pm
+date modified: Friday, November 6th 2026, 5:59:17 pm
 date created: Friday, September 26th 2025, 4:27:24 pm
 ---
 Inhibit HMG-CoA reductase - hepatic cholesterol synthesis
@@ -19,6 +19,10 @@ Primary prevention (not had CV event)
 
 Secondary prevention 
 - Atorvastatin 80mg OD 
+
+Atorvastatin is a high-potency statin and can be taken at any time of day (due to a longer half life and the body producing most of the cholesterol at night)
+
+Atorvastatin does not require dose adjustments for kidney disease paradoxically however. 
 
 ## Adverse effects
 

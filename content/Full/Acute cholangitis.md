@@ -2,7 +2,7 @@
 tags: [Gastroenterology, Surgery]
 title: Acute cholangitis
 date created: Friday, February 23rd 2024, 12:26:59 pm
-date modified: Wednesday, May 6th 2026, 12:59:43 pm
+date modified: Tuesday, October 20th 2026, 6:15:51 pm
 date: 2024-02-23
 ---
 
@@ -36,6 +36,7 @@ As time progresses this infection ascends towards the liver
 
 ## Investigations
 
+- MRCP - gold standard
 - FBC, CRP - elevated WCC and CRP
 - [[Full/Sepsis]] screen - **thrombocytopenia**, **coagulopathies** and a **raised lactate**.
 - LFTs - obstructive [[Pearls/Jaundice|Jaundice]] (raised ALP and bilirubin)

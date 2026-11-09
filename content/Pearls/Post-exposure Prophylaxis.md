@@ -2,7 +2,7 @@
 tags: [InfectiousDisease]
 title: Post-exposure Prophylaxis
 date: 2023-09-27
-date modified: Friday, January 2nd 2026, 1:37:31 pm
+date modified: Sunday, November 8th 2026, 8:31:16 pm
 date created: Friday, January 2nd 2026, 1:18:36 pm
 ---
 
@@ -18,7 +18,7 @@ HBsAg positive source:
 
 #### Hep C
 
-There are no effective post-exposure prophylaxis
+There are **no effective post-exposure prophylaxis**
 - Repeat HCV RNA at 6 + 12 weeks exposure
 - HCV antibody at 3 and 6 months
 - If seroconversion occurs, refer to hepatology for direct-acting antiviral therapy 

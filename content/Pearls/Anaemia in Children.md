@@ -23,7 +23,7 @@ There is a normal dip in haemoglobin at around 6-9 weeks. High Hb at birth $\rig
 
 ##### Anaemia of Prematurity
 
-The more premature the infant the higher chance they will need a transfusion. This is confounded by any further complications e.g. [[Pearls/Neonate sepsis|Neonate sepsis]]
+The more premature the infant the higher chance they will need a transfusion. This is confounded by any further complications e.g. [[Pearls/Neonatal sepsis|Neonatal sepsis]]
 
 ##### Haemolytic disease of the newborn
 

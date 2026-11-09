@@ -2,7 +2,7 @@
 tags: [Paediatrics, Dermatology]
 title: erythema nodosum
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Thursday, May 7th 2026, 10:39:01 am
+date modified: Sunday, November 8th 2026, 2:04:12 pm
 date: 2023-09-18
 ---
 
@@ -22,6 +22,18 @@ Causes:
 - Malignancy
 - Drugs - penicillins, sulphonamides, [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]]
 - [[Full/Pregnancy|Pregnancy]]
+
+
+> [!tldr] Causes - NODOSUM 
+> - **NO** - NO cause (idiopathic)
+> - **D** - drugs
+> - **O** - OCP/pregnancy
+> - **S** - sarcoidosis
+> - **U** - ulcerative colitis
+> - **M** - choniric infection/TB 
+>
+ Not sure if thats gonna help it stick tbh
+
 
 
 Investigations:

@@ -2,7 +2,7 @@
 tags: [Rheumatology, Ophthalmology, Dermatology]
 title: Behcet’s Disease
 date: 2023-09-27
-date modified: Saturday, October 10th 2026, 4:13:15 pm
+date modified: Friday, October 30th 2026, 1:06:43 pm
 date created: Thursday, November 13th 2025, 5:46:42 pm
 ---
  
@@ -13,6 +13,7 @@ date created: Thursday, November 13th 2025, 5:46:42 pm
 > 1. Oral ulcers
 > 2. Genital ulcers
 > 3. [[Full/Uveitis|Anterior uveitis]]
+
 
 Other features include:
 - thrombophlebitis and deep vein thrombosis
@@ -35,6 +36,6 @@ Associated with HLA B51 gene.
 
 - no definitive test
 - diagnosis based on clinical findings
-- positive pathergy test is suggestive (puncture site following needle prick becomes inflamed with small pustule forming)
+- positive pathergy test is suggestive (puncture site following needle prick becomes inflamed with small **pustule** forming)
 
 Behcet’s disease is a clinical diagnosis. A specialist rheumatologist coordinates management. Other specialities may be involved depending on the affected areas, such as dermatology, ophthalmology and neurology.

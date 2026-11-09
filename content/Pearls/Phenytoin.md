@@ -1,7 +1,7 @@
 ---
 title: Phenytoin
 date created: Tuesday, November 25th 2025, 8:19:44 pm
-date modified: Saturday, October 17th 2026, 5:53:32 pm
+date modified: Saturday, November 7th 2026, 2:04:53 pm
 tags: ['Neurology', 'Drug']
 ---
 
@@ -13,7 +13,7 @@ tags: ['Neurology', 'Drug']
 | **Typical Dose**       | 3-4mg/kg daily                                                                                                                                                                                                                                                                                               |
 | **Indications**        | - [[Pearls/Epilepsy\|Epilepsy]] all except absence seizure <br>- Trigeminal neuralgia                                                                                                                                                                                                                        |
 | **Contra-indications** | Acute porphyrias                                                                                                                                                                                                                                                                                             |
-| **Side-effects**       | Common: dizziness, headache, confusion, insomnia, nausea, vomiting, hirsutism  Rarely: **gum hypertrophy**, rash, [[Pearls/Steven-Johnson Syndrome\|Steven-Johnson Syndrome]], drug-induced SLE                                                                                                              |
+| **Side-effects**       | Common: dizziness, headache, confusion, insomnia, nausea, vomiting, hirsutism  Rarely: **gingival hyperplasia**, rash, [[Pearls/Steven-Johnson Syndrome\|Steven-Johnson Syndrome]], drug-induced SLE                                                                                                         |
 | **Interactions**       | Induces hepatic drug-metabolising enzymes:  <br>- [[Pearls/Amiodarone\|Amiodarone]]<br>- Aspirin<br>- cimetidine<br>- diltazem, nifedipine <br>- OCP - increased metabolism of OCP <br>- Any [[Pearls/Cytochrome P450 dependant drugs\|Cytochrome P450 dependant drugs]] (inc [[Pearls/Warfarin\|Warfarin]]) |
 | **Elimination**        |                                                                                                                                                                                                                                                                                                              |
 | **Additional Notes**   | Zero order kinetics. Binds to albumin. If albumin becomes saturated levels spike                                                                                                                                                                                                                             |

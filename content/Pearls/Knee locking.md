@@ -1,7 +1,7 @@
 ---
-title: "Knee locking"
+title: Knee locking
 date created: Monday, February 26th 2024, 12:35:29 PM
-date modified: 2024-02-26 12:35:29.18567+00
+date modified: Saturday, November 7th 2026, 12:37:20 pm
 tags: ['Orthopaedics']
 ---
 

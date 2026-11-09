@@ -1,7 +1,7 @@
 ---
 title: Parasites
 date created: Saturday, January 20th 2024, 12:11:17 AM
-date modified: Monday, June 1st 2026, 5:44:10 pm
+date modified: Sunday, November 1st 2026, 5:25:36 pm
 tags: ['InfectiousDisease']
 ---
 
@@ -53,8 +53,9 @@ P. knowlesi, P. falciparum, P. ovale, P. vivax, P. malariae
 * Distribution - sub-Saharan Africa/mosquito living
 * Life cycle - indirect via female Anopheles
 * Clinical - [[Pearls/Anaemia|Anaemia]], bleeding, DIC, confusion, [[Full/Hypoglycaemia]], cyclical fevers
-* Diagnosis - blood film microsopy, PCR and serolgoy
-* Treatment - Quinones,
+* Protective factors - [[Pearls/Sickle Cell Trait|Sickle Cell Trait]], [[Pearls/G6PD deficiency|G6PD deficiency]] 
+* Diagnosis - **blood film** microsopy, PCR and serolgoy
+* Treatment - Quinones, IV artesunate in severe cases (fevers >39 degrees, altered consciousness, hypoglycaemia and parasitaemia >2%)
 
 ## Cryptosporidium
 

@@ -1,7 +1,7 @@
 ---
-title: "Urolithiasis"
+title: Urolithiasis
 date created: Sunday, January 21th 2024, 12:11:52 PM
-date modified: 2024-02-25 15:47:26.802735+00
+date modified: Monday, November 9th 2026, 2:24:45 pm
 tags: ['Nephrology', 'Urology']
 ---
 

@@ -11,7 +11,7 @@ Caused by the breakdown of blood. There's either more blood to break down than n
 - ABO incompatibility or Rh incompatibility 
 - Haemorrhage
 - Polycythaemia
-- [[Pearls/Neonate sepsis|Neonate sepsis]] and DIC
+- [[Pearls/Neonatal sepsis|Neonatal sepsis]] and DIC
 - [[Pearls/G6PD deficiency|G6PD deficiency]]
 
 **Decreased clearance** - causes prolonged jaundice (>14 days)
@@ -25,7 +25,7 @@ Caused by the breakdown of blood. There's either more blood to break down than n
 
 
 > [!danger] Jaundice within 24 hours of life
-> Jaundice within 24 hours of life is pathological and requires urgent investigations and management. [[Pearls/Neonate sepsis|Neonate sepsis]] is a common cause
+> Jaundice within 24 hours of life is pathological and requires urgent investigations and management. [[Pearls/Neonatal sepsis|Neonatal sepsis]] is a common cause
 
 ### Physiological jaundice
 

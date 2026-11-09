@@ -1,7 +1,7 @@
 ---
 title: Ascites
-date created: Saturday, March 09th 2024, 04:58:38 PM
-date modified: Saturday, May 2nd 2026, 10:36:48 am
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Sunday, November 8th 2026, 8:14:27 pm
 tags: ['Gastroenterology', 'Hepatology']
 ---
 

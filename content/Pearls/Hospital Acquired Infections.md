@@ -1,7 +1,7 @@
 ---
-title: "Hospital Acquired Infections"
+title: Hospital Acquired Infections
 date created: Tuesday, March 19th 2024, 12:14:49 PM
-date modified: 2024-03-19 12:14:49.606896+00
+date modified: Sunday, November 8th 2026, 8:49:58 pm
 tags: ['Antibiotic', 'Symptom', 'Drug']
 ---
 
@@ -18,7 +18,7 @@ tags: ['Antibiotic', 'Symptom', 'Drug']
 * People are often colonised and have the bacteria living harmlessly on their skin and respiratory tract
 * Patients admitted for surgery or inpatient treatment are swabbed via nose and armpit/groin swabs
 * Eradication involves chlorhexidine body wash and antibacterial nasal creams
-* Antibiotics to treat are [[Pearls/Doxycycline|Doxycycline]], [[Pearls/Clindamycin|Clindamycin]], vancomycin, teicoplanin, linezolid
+* Antibiotics to treat are **vancomycin**, teicoplanin, linezolid
 
 ## CAUTI
 

@@ -1,0 +1,11 @@
+---
+tags: [Acute, Neurology]
+title: Post LP Headache
+date: 2023-09-27
+date modified: Saturday, November 7th 2026, 4:59:45 pm
+date created: Saturday, November 7th 2026, 4:58:54 pm
+---
+
+| **Factors which may contribute to headache**                                                                                                                                                                                                                                                                                                                                                                                                                           | **Factors which do not contribute to headache**                                                                                                                      |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| - Needle type: conventional 'cutting' needles increase the risk compared to pencil point (atraumatic) needles<br>    - rounded, pencil-point tip with a side opening for cerebrospinal fluid (CSF) flow<br>    - pencil-point design separates rather than cuts dural fibres → allows the dura to re-seal more effectively, reducing CSF leakage<br>- Increased needle size<br>- Direction of bevel<br>- Not replacing the stylet<br>- Increased number of LP attempts | - Increased volume of CSF removed<br>- Bed rest following procedure<br>- Increased fluid intake post procedure<br>- Opening pressure of CSF<br>- Position of patient |

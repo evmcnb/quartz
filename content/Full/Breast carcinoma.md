@@ -2,7 +2,7 @@
 tags: [Oncology, Surgery, OBGYN]
 title: Breast carcinoma
 date created: Tuesday, February 20th 2024, 3:09:44 pm
-date modified: Friday, May 29th 2026, 5:27:30 pm
+date modified: Monday, November 9th 2026, 9:38:18 am
 date: 2024-02-23
 ---
 
@@ -85,6 +85,17 @@ Most common form of breast cancer in the UK - around 1 in 8 lifetime risk for wo
 > - Unilateral nipple changes in patients aged over 50 or above
 > - Unexplained lump in the axilla in patients aged 30 or above
 > - Skin changes suggestive of breast cancer
+>   
+>   **Family History Referral**
+>   
+>A referral is warranted if there is a family history of bilateral breast cancer in a first-degree relative under 50 or if two first-degree relatives have been affected.
+> 
+>- Breast cancer in a first-degree male relative of any age
+> - Breast cancer in a first-degree relative under the age of 40
+> - Bilateral breast cancer in a first-degree relative under the age of 50
+> - Breast cancer in two first-degree relatives
+> 
+> Referral is to a specialist breast or genetics clinic where they will be offered genetic counselling and testing, as well as surveillance imaging.
 
 ## Investigations
 

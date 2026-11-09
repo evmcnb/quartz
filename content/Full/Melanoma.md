@@ -1,11 +1,8 @@
 ---
-tags:
-  - Dermatology
-  - Oncology
-  - Surgery
+tags: [Dermatology, Oncology, Surgery]
 title: Melanoma
 date created: Friday, November 10th 2023, 1:26:02 pm
-date modified: 2024-03-11
+date modified: Sunday, November 8th 2026, 1:02:05 pm
 date: 2023-11-10
 ---
 Melanoma is a type of skin cancer that originates from pigment-producing cells called melanocytes. It is known for its potential to metastasize (spread) to other parts of the body, making early detection and treatment crucial. Melanoma is less common than other types of skin cancer but is more likely to become invasive and potentially life-threatening.

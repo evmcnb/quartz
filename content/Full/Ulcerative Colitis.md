@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Ulcerative Colitis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, June 2nd 2026, 10:19:03 pm
+date modified: Sunday, November 8th 2026, 12:36:21 pm
 date: 2023-09-18
 ---
 
@@ -75,6 +75,10 @@ Extraintestinal signs:
 
 
 ![[Full/Crohn's Disease#Diagnostic Tests]]
+	
+Differentiating UC from Crohn's Disease
+- **pANCA Positive:** Approximately **60% to 70% of people with ulcerative colitis** test positive for pANCA
+- **ASCA negative:** combination of **positive pANCA and negative ASCA** is highly specific for ulcerative colitis.
 
 **Colonoscopy + biopsy** for definitive diagnosis. In acute severe avoid due to risk of perforation, flexible sigmoidoscopy
 

@@ -2,10 +2,10 @@
 tags: [Rheumatology, MSK]
 title: Ankylosing Spondylitis
 date: 
-date modified: Friday, September 11th 2026, 10:37:36 am
+date modified: Sunday, November 1st 2026, 4:11:04 pm
 date created: Monday, October 13th 2025, 6:54:39 pm
 ---
- Inflammatory condition affecting the axial skeleton (mainly spine and sacroiliac joint) causing stiffness and pain
+Inflammatory condition affecting the axial skeleton (mainly spine and sacroiliac joint) causing stiffness and pain
 ## Causes/Factors
 
 - Strong link with the HLA-B27 gene - necessary (90% of cases have the gene) but not sufficient (not all people with the gene get AK)
@@ -38,8 +38,8 @@ All begin with A
 
 ## Investigations
 
-- CRP and ESR
-- HLA-B27 gene testing
+- CRP and ESR typically raised - normal levels do no exclude condition
+- HLA-B27 gene testing - 90% positive
 - XR spine and sacrum
 - MRI spine (looking for bone marrow oedema in early disease)
 
@@ -48,22 +48,22 @@ All begin with A
 - Basically make the patient touch their toes with hand on their sacral/lumbar spine and see if the fingers spread out
 - Should extend by like 5 cm
 
-
 ##### XR Changes
-"Bamboo spine" is the typical XR findings - fusion of the sacroiliac and spinal joints 
 
-X-rays in ankylosing spondylitis can show:
-- **_Squaring_** of the vertebral bodies
-- **_Subchondral sclerosis_** and **_erosions_**
-- **_Syndesmophytes_** (areas of bone growth where the ligaments insert into the bone)
-- **_Ossification_** of the ligaments, discs and joints (these structures start turning into bone)
-- **_Fusion_** of the **_facet_**, **_sacroiliac_** and **_costovertebral_** joints
+Plain x-ray of the sacroiliac joints is the most useful investigation in establishing the diagnosis. Radiographs may be normal early in disease, later changes include:  
 
+- sacroiliitis: subchondral erosions, sclerosis
+- squaring of lumbar vertebrae
+- 'bamboo spine' (late & uncommon) - classic pathopneumonic sign
+- syndesmophytes: due to ossification of outer fibers of annulus fibrosus
+- chest x-ray: apical fibrosis
 
+![[z_attachments/Pasted image 20261101152004.png|570]]
 ## Management
 
-- NSAIDs first line
-- Anti-TNF second line
+- Exercise like swimming
+- NSAIDs first line + physiotherapy 
+- Anti-TNF second line - _'Anti-TNF therapy should be given to patients with persistently high disease activity despite conventional treatments'_
 - Monoclonal antibodies against interleukin-17 third line 
 - JAK inhibitors another third line option
 

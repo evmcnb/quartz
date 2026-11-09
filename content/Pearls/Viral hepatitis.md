@@ -1,7 +1,7 @@
 ---
 title: Viral hepatitis
-date created: Friday, March 08th 2024, 04:47:00 PM
-date modified: Sunday, May 31st 2026, 12:53:36 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Sunday, November 1st 2026, 4:58:31 pm
 tags: ['InfectiousDisease', 'Hepatology']
 ---
 

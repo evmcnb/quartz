@@ -2,7 +2,7 @@
 tags: [Surgery, Gastroenterology]
 title: Appendicitis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, May 26th 2026, 12:34:28 pm
+date modified: Monday, November 9th 2026, 9:26:26 am
 date: 2024-02-16
 ---
 
@@ -33,10 +33,33 @@ Other:
 - Rovsing's sign - push on left iliac fossa and pain exhibits itself on right
 - Psoas sign - resistance against lifting right leg upward exhibits the pain
 
+### Alvarado Score for Acute Appendicitis (MANTRELS)
+
+| Mnemonic | Feature                                             | Points |
+|----------|-----------------------------------------------------|:------:|
+| **M**    | Migration of pain to the right iliac fossa (RIF)    | 1      |
+| **A**    | Anorexia                                            | 1      |
+| **N**    | Nausea or vomiting                                  | 1      |
+| **T**    | Tenderness in the RIF                               | 2      |
+| **R**    | Rebound tenderness                                  | 1      |
+| **E**    | Elevated temperature (≥ 37.3 °C)                    | 1      |
+| **L**    | Leucocytosis (WBC > 10 × 10⁹/L)                     | 2      |
+| **S**    | Shift to the left (neutrophils > 75%)               | 1      |
+|          | **Total**                                           | **10** |
+
+#### Interpretation
+
+| Score  | Likelihood of Appendicitis | Suggested Action                                   |
+|:------:|----------------------------|----------------------------------------------------|
+| 1–4    | Unlikely                   | Consider discharge with safety-netting/review      |
+| 5–6    | Possible (equivocal)       | Observe, re-assess, consider imaging (US/CT)       |
+| 7–8    | Probable                   | Surgical referral                                  |
+| 9–10   | Very probable              | Surgical referral; likely appendicectomy           |
+
 ## Diagnostic Tests
 
 - FBC, U&Es, WCC, CRP - neutrophil-predominant leucocytosis is seen in 80-90%
-- US/CT if unclear
+- USS first line for children. CT AP for adults
 - Urine analysis - no nitrites 
 - **Pregnancy test** - to rule out ectopic pregnancy 
 - Groin and scrotal exam check for incarcerated hernia or testicular torsion

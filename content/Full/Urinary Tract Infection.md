@@ -2,7 +2,7 @@
 tags: [Urology, Nephrology]
 title: Urinary Tract Infection
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, October 20th 2026, 4:23:59 pm
+date modified: Tuesday, October 20th 2026, 6:17:22 pm
 date: 2023-09-18
 aliases: [Pyelonephritis]
 ---
@@ -80,10 +80,14 @@ Do not rely on classical symptoms in a catharised patient
 
 ## Management
 
-#### Lower urinary tract infections
+
+> [!warning] Impaired renal function
+> For a UTI in patients with impaired renal function (eGFR < 45ml/minute), **trimethoprim** is the antibiotic of choice due to its minimal renal elimination.
+
+
+#### Lower urinary tract **infections**
 
 **Increase fluid intake**
-
 ##### Non-pregnant women: 
 - Local antibiotic guidelines
 - *Trimethoprim* OR *nitrofurantoin* for **3 days** 

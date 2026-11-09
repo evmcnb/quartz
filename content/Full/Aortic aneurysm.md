@@ -2,7 +2,7 @@
 tags: [Surgery]
 title: Aortic aneurysm
 date created: Wednesday, November 1st 2023, 1:06:22 pm
-date modified: Monday, June 1st 2026, 12:43:11 pm
+date modified: Sunday, November 8th 2026, 4:09:36 pm
 date: 2024-02-17
 ---
 
@@ -70,9 +70,12 @@ Starts with a single abdominal ultrasound for those aged >65
 
 - Small AAA – 3-4.4cm – yearly
 - Medium – 4.5-5.4 cm – every 3 months
-- Large AAA - >5.5cm – surgery recommended
+- Large AAA - >5.5cm – surgery recommended (2WW)
 
-If any symptoms need to refer for immediate endovascular repair
+Refer to vascular surgery if width has increased by >1cm/year
+
+If **any symptoms** (pain) need to refer for **immediate** endovascular repair
+
 #### Acute
 - A-E
 - Urgently transferred to specialist vascular centre

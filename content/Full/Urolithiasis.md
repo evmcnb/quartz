@@ -2,7 +2,7 @@
 tags: [Urology]
 title: Urolithiasis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, February 24th 2026, 9:21:34 am
+date modified: Sunday, November 8th 2026, 4:34:15 pm
 aliases: [Kidney stones, Renal colic]
 date: 2023-11-27
 ---
@@ -10,6 +10,17 @@ date: 2023-11-27
 Urinary tract calculi/stones. 
 
 Stones forming in the lumen of the urinary tract, anywhere from renal calyx $\rightarrow$ bladder. Types:
+
+| Type                                   | Freq  | Radiograph                             |
+| -------------------------------------- | ----- | -------------------------------------- |
+| Calcium oxalate                        | 40%   | Opaque                                 |
+| Mixed calcium oxalate/phosphate stones | 25%   | Opaque                                 |
+| Triple phosphate stones (Struvite)     | 10%   | Opaque/Stag-horn                       |
+| Calcium phosphate                      | 10%   | Opaque                                 |
+| Urate stones                           | 5-10% | Radio-lucent                           |
+| Cystine stones                         | 1%    | Semi-opaque, 'ground-glass' appearance |
+| Xanthine stones                        | <1%   | Radio-lucent                           |
+
 
 - Calcium 70% - raised calcium
 - Urate 5% - raised urate, [[Full/gout]] etc
@@ -48,32 +59,51 @@ Pain - excruciating
 - U&Es - kidney function, calcium levels
 - USS/CT - negative ultrasound does not exclude diagnosis
 
+- Non-contrast CT KUB on all patients within 24 hours of admission
+
 ## Management
 
-##### Symptoms
+#### Symptoms
 Opiates not effective
-- NSAIDs - [[Pearls/Diclofenac|Diclofenac]] - IM or rectal
+- NSAIDs - [[Pearls/Diclofenac|Diclofenac]] - IM (if acute) or rectal
 - IV [[Pearls/Paracetamol|Paracetamol]] if NSAIDs contraindicated
 - Anti-emetics - [[Pearls/Metoclopramide|Metoclopramide]], prochlorperazine, cyclizine
 - Antibiotics if infected 
 
-##### Stone
-Watch and wait approach if less than 5mm in diameter as there is a 50-80% chance of these passing on their own. May also be appropriate to wait for 5-10mm depending on other factors.
+### Stone
 
-- $\alpha$-blocker **tamsulosin** can facilitate spontaneous stone passage during the waiting period. Only for stones less than 10mm
-- Surgical intervention for large stones or stones that do not pass on their own. Also indicated in cases of complete obstruction and infection 
-	- Shockwave lithotripsy (SWL) - break up stone to pass
-	- Ureteroscopy + laser lithotripsy
-	- Percutaneous nephrolithotomy - under GA
+Stones <5 mm will usually pass spontaneously
+#### Renal stones
 
-##### To prevent recurrence
+- Watch and wait if <5mm and asymptomatic 
+- 5-10mm shockwave lithotripsy
+- 10-20mm shockwave lithotripsy or ureteroscopy
+- >20mm percutaneous nephrolithotomy or with systemic features 
+
+#### Uretic stones 
+
+- $\alpha$-blocker **tamsulosin** for distal stones <10mm passage during the waiting period
+- Shockwave lithotripsy $\pm$ alpha blockers for <10mm
+- 10-20mm ureteroscopy
+
+### To prevent recurrence
+
 - 2.5-3L of water a day
 - Lemon juice in water - citric acid binds to urinary calcium
 - Avoid carbonated drinks - phosphoric acid promotes calcium oxalate formation
 - Reduce salt intake
 - Maintain normal calcium intake - too low intake can also increase risk
+- Potassium citrate + [[Pearls/Thiazide diuretics|Thiazide diuretics]] (increase distal tubular calcium resorption) 
 
-- Potassium citrate + [[Pearls/Thiazide diuretics|Thiazide diuretics]] for patients with recurrent calcium stones 
 ## Complications/red Flags
 
-- Infections
+Oxalate stones  
+
+- cholestyramine reduces urinary oxalate secretion
+- pyridoxine reduces urinary oxalate secretion
+
+  
+Uric acid stones  
+
+- allopurinol
+- urinary alkalinization e.g. oral bicarbonate

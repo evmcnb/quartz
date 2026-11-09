@@ -1,7 +1,7 @@
 ---
 title: Headaches
-date created: Friday, February 23th 2024, 02:24:12 PM
-date modified: Friday, May 29th 2026, 2:27:24 pm
+date created: Tuesday, November 25th 2025, 8:20:13 pm
+date modified: Saturday, November 7th 2026, 4:58:55 pm
 tags: ['Neurology']
 ---
 

@@ -2,12 +2,12 @@
 tags: [Nephrology]
 title: Glomerulonephritis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, May 8th 2026, 7:17:55 pm
+date modified: Saturday, November 7th 2026, 4:31:26 pm
 date: 2023-11-12
 ---
 
 
-Glomerulonephritis, often referred to as GN, is a group of kidney diseases that involve inflammation of the glomeruli—the tiny filtering units in the kidneys responsible for removing waste and excess fluid from the blood. Can be due to autoimmune processes
+Glomerulonephritis, often referred to as GN, is a group of kidney diseases that involve inflammation of the glomerulitis
 
 | Name                                                              | Cause                 | Most common presentation                                                                                 |
 | ----------------------------------------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------------- |

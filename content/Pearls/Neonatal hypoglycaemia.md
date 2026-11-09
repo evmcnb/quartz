@@ -2,14 +2,14 @@
 tags: [Endocrinology, Paediatrics, Neonatology]
 title: Neonatal hypoglycaemia
 date: 2023-09-27
-date modified: Sunday, May 31st 2026, 12:53:58 pm
+date modified: Friday, October 23rd 2026, 2:22:46 pm
 date created: Friday, March 6th 2026, 10:40:32 am
 ---
 <2.6 mmol/L 
 
 Transient hypoglycaemia in the first hours after birth is common within the first 24 hrs of life. 
 
-- Maternal labetalol use
+- **Maternal labetalol use**
 - preterm birth (< 37 weeks)
 - maternal diabetes mellitus
 - IUGR

@@ -2,14 +2,16 @@
 tags: [Oncology, Ophthalmology, Rheumatology]
 title: Steven-Johnson Syndrome
 date:
-date modified: Wednesday, February 4th 2026, 11:23:13 am
+date modified: Monday, November 9th 2026, 2:24:38 pm
 aliases: [Toxic Epidermal Necrolysis]
 date created: Tuesday, November 25th 2025, 8:20:06 pm
 ---
 
 Steven-Johnson Syndrome and Toxic Epidermal Necrolysis (TEN) are a spectrum of the **same pathology**, where a disproportional immune response causes epidermal necrosis, resulting in blistering and shedding of the top layer of skin. 
 
-SJS <10% of body surface area, TEN >10%
+SJS <10% of body surface area,
+SJS-TEN overlap 10-30
+ TEN >30%
 
 ## Causes/Factors
 

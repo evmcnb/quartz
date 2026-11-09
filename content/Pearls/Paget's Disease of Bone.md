@@ -1,12 +1,12 @@
 ---
 title: "Paget's Disease of Bone"
 date created: Tuesday, November 25th 2025, 8:19:37 pm
-date modified: Saturday, October 10th 2026, 4:20:01 pm
+date modified: Friday, October 30th 2026, 3:18:05 pm
 tags: ['Symptom']
 ---
 Increased, uncontrolled bone turnover. Disorder of osteoclasts.
 
-The skull, spine/pelvis, and long bones of the lower extremities are most commonly affected.
+The **skull**, **spine/pelvis**, and long bones of the lower extremities are most commonly affected.
 
 * Rapid [[Pearls/Bone|Bone]] turnover and formation - $\uparrow$ ALP
 * Abnormal [[Pearls/Bone|Bone]] remodelling mainly in over 50 year old

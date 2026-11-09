@@ -2,7 +2,7 @@
 tags: [Rheumatology]
 title: gout
 date: 2023-11-01
-date modified: Friday, September 11th 2026, 10:41:44 am
+date modified: Sunday, November 1st 2026, 4:41:33 pm
 date created: Tuesday, November 25th 2025, 8:19:45 pm
 ---
 A form of [[Full/Inflammatory Arthritis|Inflammatory Arthritis]]/[[Full/Crystal Arthritis|Crystal Arthritis]]. Patients have episodes that last several days between returning to symptom free. During the episodes:
@@ -18,7 +18,7 @@ Caused by high uric acid
 **Hyperuricemia:** Too much uric acid in blood - kidneys not excreting properly, crystallises out in joints
 
 **Decreased excretion of uric acid**
-- drugs - diuretics, high dose aspirin (>150mg)
+- drugs - diuretics, high dose aspirin (>150mg), [[Full/Tuberculosis|Pyrazinamide and ethambutol]]
 - [[Full/Chronic Kidney Disease|Chronic Kidney Disease]]
 - lead toxicity
 - Alcohol 
@@ -84,7 +84,7 @@ Oral steroids if both above contraindicated (oral pred 15mg OD)
 - avoid food high in purines (liver, kidenys, seafood, oily fish)
 
 
-**Medications:** offer allopurinol to all patients after their first attack (maybe 2 weeks after)
+**Medications:** offer allopurinol to all patients after their first attack (2 weeks after)
 - 100mg OD titrated to aim for serum uric acid <360
 - febuxostat 2nd line if allopurinol not tolerated or effective 
 

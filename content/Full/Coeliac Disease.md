@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Coeliac Disease
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, May 19th 2026, 1:19:20 pm
+date modified: Sunday, November 8th 2026, 8:21:31 pm
 date: 2023-09-18
 ---
 

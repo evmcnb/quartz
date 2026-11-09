@@ -1,7 +1,7 @@
 ---
 title: Fibroids
 date created: Sunday, January 4th 2026, 12:25:32 pm
-date modified: Monday, January 5th 2026, 9:37:56 am
+date modified: Monday, November 9th 2026, 11:51:57 am
 aliases: [Leiomyoma]
 tags: [OBGYN]
 date: 2023-09-27

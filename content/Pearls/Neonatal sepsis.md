@@ -1,7 +1,7 @@
 ---
-title: Neonate sepsis
+title: Neonatal sepsis
 date created: Sunday, January 21th 2024, 12:48:06 PM
-date modified: Friday, March 6th 2026, 10:46:25 am
+date modified: Friday, October 23rd 2026, 1:57:50 pm
 tags: [Acute, Neonatology]
 ---
 
@@ -21,6 +21,13 @@ Patients typically present with:
 - Appears ill
 
 Temperature is not usually a reliable sign 
+
+
+> [!warning] Risk factors
+> - Current GBS colonisation, current bacteruria, current temperature, SROM $>=$ 18 hours, evidence of [[Full/Chorioamnionitis|Chorioamnionitis]]
+> - Premature (<37 weeks)
+> - Low birth weight (<2.5kg)
+
 
 **Investigations:**
 - Blood culture - 2 cultures ideally

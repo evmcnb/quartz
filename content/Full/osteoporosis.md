@@ -2,7 +2,7 @@
 tags: [Geriatrics]
 title: osteoporosis
 date created: Friday, November 10th 2023, 1:52:40 pm
-date modified: Sunday, October 11th 2026, 9:46:13 am
+date modified: Thursday, October 29th 2026, 2:22:20 pm
 date: 2023-11-10
 ---
 Reduced [[Pearls/Bone|Bone]] mass
@@ -90,7 +90,7 @@ Biopsy unreliable and unnecessary
 
 May not be entirely irreversible 
 
-1. **Calcium and Vitamin D Supplements:** Adequate calcium and vitamin D intake are essential for [[Pearls/Bone|Bone]] health.
+1. **Calcium and Vitamin D Supplements:** Adequate calcium and vitamin D intake are essential for [[Pearls/Bone|Bone]] health. Hypocalcaemia/vitamin D deficiency should be corrected before giving bisphosphonates
 2. **Lifestyle Changes:** Regular weight-bearing exercises, quitting smoking, and moderating alcohol intake.
 3. **Medications:** Various medications, including **bisphosphonates**, hormone therapy, and denosumab, may be prescribed to strengthen bones.
 4. **Fall Prevention:** Taking steps to prevent falls, such as using assistive devices and making home modifications.

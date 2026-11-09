@@ -2,10 +2,9 @@
 tags: [Rheumatology]
 title: Inflammatory Arthritis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, October 9th 2026, 5:43:31 pm
+date modified: Saturday, November 7th 2026, 1:25:32 pm
 date: 2024-01-14
 ---
-
 Usually the lining of the joint that gets affected
 Anyone at any age can get inflammatory arthritis
 
@@ -54,17 +53,19 @@ Extra-articular:
 - [[Full/Pulmonary Fibrosis]]
 - Subluxation of atlas joint
 
-**LESS**
-- **L**oss of joint space  
-- **E**rosions  
-- **S**oft tissue swelling  
-- **S**oft bones (osteopaenia)
+**SPADES**
+- **S**oft tissue swelling
+- **P**eri-articular osteoporosis
+- **A**bsent osteophytes
+- **D**eformity (late)
+- **E**rosions (late)
+- **S**ubluxation (late)
 
 #### Diagnostic Tests
 
 - **Bloods** - $\uparrow$ ESR, CRP - FBC: [[Pearls/Anaemia|Anaemia]] of chronic disease, thrombocytosis, leukocytosis
 - **Anti-CCP antibody** - more specific and sensitive than RF 
-- **XR**/MRI of the area looking for erosions and damage
+- **XR** - NICE recommends XRs of both hands and feet
 - **Joint aspirations** - synovial fluid with increased WCC and protein
 
 > [!tldr] 2010 ACR/EULAR Classification Criteria for Rheumatoid Arthritis
@@ -95,7 +96,7 @@ Extra-articular:
 
 #### Management
 
-1. DMARD monotherapy ([[Pearls/Methotrexate]]) ± steroids
+1. DMARD monotherapy ([[Pearls/Methotrexate]]) ± Intramuscular methylprednisolone  for acute flares
 2. Can add - sulfasalazine or leflunomide
 3. If not managed by these switch to TNF-A blocker
 
@@ -118,7 +119,8 @@ RA typically develops in women of reproductive age. Should really be consultant 
 - About 15% of people with [[Full/Psoriasis]] will develop psoriatic arthritis. Precedes the development of skin lesions 
 - Dactylitis & nail changes (onycholysis) 
 - Increased CV risk
-- Asymmetrical oligoarthritic typically affects hands and feet. 
+- **Asymmetrical** oligoarthritic typically affects hands and feet. 
+- Achilles tendonitis
 - Tends to affect the DIP joints and axial skeleton. RA doesn't not to help distinguish
 
   ![|250](z_attachments/250.png)
@@ -130,7 +132,7 @@ Bloods:
 
 XR changes: 
 - Combination of erosions and new bone formation
-- Pencil-in-cup appearance in advanced disease
+- **Pencil-in-cup** appearance in advanced disease
 
 #### Management 
 

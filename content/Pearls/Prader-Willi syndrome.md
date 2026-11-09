@@ -23,4 +23,4 @@ Features
 - learning difficulties
 - **childhood obesity**
 - behavioural problems in adolescence
-- [[Pearls/Neonate sepsis|Neonate sepsis]]
+- [[Pearls/Neonatal sepsis|Neonatal sepsis]]

@@ -2,7 +2,7 @@
 tags: [Dermatology, Oncology, Surgery]
 title: Squamous cell carcinoma
 date created: Friday, November 10th 2023, 1:20:36 pm
-date modified: 2024-03-11
+date modified: Sunday, November 8th 2026, 1:24:07 pm
 date: 2023-11-10
 ---
 May begin as [[Full/Lumps#Solar (actinic) keratosis|solar (actinic) keratosis]] or be found on the lips of smokers or long standing ulcers (Marjolin's ulcer)

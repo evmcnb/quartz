@@ -2,7 +2,7 @@
 tags: [Acute]
 title: Sepsis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, February 27th 2026, 11:06:15 am
+date modified: Monday, November 9th 2026, 9:31:02 am
 date: 2024-01-11
 ---
 
@@ -70,7 +70,7 @@ Septic shock is a subset of sepsis. Profound circulatory, cellular and metabolic
 
 - **B**lood cultures (paired, and line and peripheral) and septic screen (FBC, U&E, CRP, LFTs)
 - **U**rine output - monitor hourly,  U&Es urine culture
-- **F**luid resuscitation - as clinically indicated
+- **F**luid resuscitation - as clinically indicated - 30ml/kg max before vasopressors indicated/ecscalate to crit care
 - **A**ntibiotics IV within 1 hour - LTHT guidelines (tazocin? 4.5 g every 8 hours; increased if necessary to 4.5 g every 6 hours)
 - **L**actate measurement - from arterial or venous blood gas
 - **O**xygen to correct hypoxia

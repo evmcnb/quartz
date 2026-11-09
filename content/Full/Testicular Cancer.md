@@ -1,7 +1,7 @@
 ---
 title: Testicular Cancer
 date created: Monday, September 22nd 2025, 10:09:22 pm
-date modified: Monday, September 22nd 2025, 10:23:42 pm
+date modified: Tuesday, October 20th 2026, 5:51:32 pm
 tags: [Oncology]
 ---
 
@@ -10,8 +10,8 @@ Most commonly arises from the germ cells in the testes. Other types are rare.
 Most common in younger men - 15-35 years old
 
 Two main types:
-- [[Full/Seminoma|Seminoma]]
-- **_Non-seminomas_** (mostly teratomas) [[Pearls/Seminoma|Seminoma]]
+- [[Full/Seminoma|Seminoma]] - 35-45 years old
+- **_Non-seminomas_** (mostly teratomas) - 20-30 years old
 
 ## Risk Factors
 

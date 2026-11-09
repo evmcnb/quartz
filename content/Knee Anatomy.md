@@ -2,7 +2,7 @@
 tags: [Orthopaedics]
 title: Knee Anatomy
 date: 2023-09-27
-date modified: Friday, October 16th 2026, 11:43:17 am
+date modified: Saturday, November 7th 2026, 12:38:09 pm
 date created: Friday, October 16th 2026, 11:31:39 am
 ---
 
@@ -19,4 +19,4 @@ date created: Friday, October 16th 2026, 11:31:39 am
 - **Medial meniscus**: Bears and distributes load on the medial compartment and helps resist excessive rotation. It is firmly attached to the joint capsule and to the MCL, so it can't move out of the way easily. Typically damaged by a twisting force on a flexed, weight-bearing knee (e.g. pivoting with the foot planted). Because of its fixed attachment, it's injured far more often than the lateral meniscus, and it's the classic third component of the "unhappy triad" (ACL + MCL + medial meniscus), torn by a valgus-plus-rotation blow to the outside of the knee.
 - **Lateral meniscus**: Bears and distributes load on the lateral compartment and contributes to stability and shock absorption. It is more loosely attached and more mobile (it's not bound to the LCL), so it moves out of harm's way more readily and is injured less often. Still damaged by twisting/rotational forces on a loaded knee, and acute tears often accompany ACL injuries.
 
-Outer 1/3 have vascular supply so heal well. Inner 2/3 are avascular and heal poorly 
+Outer 1/3 have vascular supply so heal well. Inner 2/3 are avascular and heal poorly

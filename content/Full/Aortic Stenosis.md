@@ -2,7 +2,7 @@
 tags: [Cardiovascular]
 title: Aortic Stenosis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Wednesday, May 20th 2026, 10:56:20 am
+date modified: Sunday, November 8th 2026, 8:30:11 pm
 date: 2023-09-18
 ---
 
@@ -22,6 +22,13 @@ Pressure overload - high resistance low reps -> hypertrophy
 **A**[[Full/Angina|ngina]]
 **D**yspnoea - on exercise
 
+**Severe**
+- narrow pulse pressure
+- slow rising pulse
+- soft/absent S2
+- S4 
+- thrill
+
 ## Signs
 
 - Hard and loud ejection systolic murmur Between S1 and S2
@@ -36,7 +43,11 @@ Pressure overload - high resistance low reps -> hypertrophy
 
 ## Management
 
-If pressure difference between ventricle and aorta remains below 60 mmHg the patient is kept under observation
+If pressure difference between ventricle and aorta remains below 40 mmHg the patient is kept under observation aka:
+
+- If asymptomatic observe
+- If symptomatic then surgery
+- if valvular gradient >40 mmHg and features of LVSD consider surgery
 
 - If ventricle starts to dilate valve replacement is considered
 - Valve replacement is either via open heart surgery or via Transcatheter aortic valve implantation (TAVI)

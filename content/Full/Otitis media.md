@@ -2,7 +2,7 @@
 title: Otitis media
 tags: [Dermatology, Paediatrics]
 date: 2023-09-27
-date modified: Sunday, October 18th 2026, 3:33:55 pm
+date modified: Saturday, November 7th 2026, 2:21:59 pm
 date created: Friday, February 6th 2026, 1:47:15 pm
 ---
 
@@ -15,7 +15,7 @@ date created: Friday, February 6th 2026, 1:47:15 pm
 
 Glue ear describes otitis media with an effusion. It is common. Hearing loss is usually the presenting feature. Usually treated conservatively and resolves without treatment within 3 months. 
 - AOM = infection of middle ear  
-- OME = negative pressure leading to fluid build up (glue) usually caused by eustachian tube dysfunction. You tend to get a retracted tympanic membrane with OME.
+- OME = negative pressu*re leading to fluid build up (glue) usually caused by eustachian tube dysfunction. You tend to get a retracted tympanic membrane with OME.*
 
 ## Causes/Factors
 

@@ -1,7 +1,7 @@
 ---
-title: "Bone"
-date created: Sunday, January 21th 2024, 01:32:28 PM
-date modified: 2024-01-21 13:32:28.271222+00
+title: Bone
+date created: Tuesday, November 25th 2025, 8:19:52 pm
+date modified: Saturday, November 7th 2026, 1:30:53 pm
 tags: ['Orthopaedics']
 ---
 

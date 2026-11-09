@@ -1,7 +1,7 @@
 ---
 title: Kawasaki disease
 date created: Sunday, January 21th 2024, 11:02:59 AM
-date modified: Friday, March 6th 2026, 10:25:58 am
+date modified: Friday, October 23rd 2026, 2:30:08 pm
 tags: ['Rheumatology', 'InfectiousDisease']
 ---
 

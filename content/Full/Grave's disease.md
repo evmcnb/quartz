@@ -2,7 +2,7 @@
 tags: [Endocrinology]
 title: "Grave's disease"
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Sunday, October 18th 2026, 4:26:29 pm
+date modified: Sunday, November 1st 2026, 5:10:34 pm
 date: 2023-09-27
 ---
 ## Brief Overview
@@ -14,6 +14,7 @@ Grave's disease is an **autoimmune** disorder and the most common cause of [[Ful
 - **_Graves’ eye disease_**, including **_exophthalmos_**
 - **_Pretibial myxoedema_**
 - **_Thyroid acropachy_** (**_hand swelling_** and **_finger clubbing_**)
+- Positive anti-TPO antibodies.
 
 
 ## Graves' eye disease

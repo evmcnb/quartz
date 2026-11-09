@@ -77,7 +77,7 @@ Bacterial causes - medical emergency. See guidelines for specifics:
 - Otherwise in **hospital** IV ceftriaxone
 ###### Neonatal 
 
-Most likely cause is GBS ([[Pearls/Neonate sepsis|Neonate sepsis]]) so use **IV benzylpenicillin + gentamicin**
+Most likely cause is GBS ([[Pearls/Neonatal sepsis|Neonatal sepsis]]) so use **IV benzylpenicillin + gentamicin**
 
 | Organism                                      | Management                                  |
 | --------------------------------------------- | ------------------------------------------- |

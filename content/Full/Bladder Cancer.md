@@ -2,7 +2,7 @@
 tags: [Urology, Oncology]
 title: Bladder Cancer
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Monday, September 22nd 2025, 9:53:09 pm
+date modified: Tuesday, October 20th 2026, 6:10:38 pm
 date: 2023-09-27
 aliases: [Urothelial Carcinoma]
 ---
@@ -51,6 +51,7 @@ Rare
  NICE also recommend considering a non-urgent referral in people >60 with recurrent unexplained UTIs
 
 ## Diagnostic Tests
+
 - Cystoscopy - camera on thin tube to examine inside of the bladder and biopsy
 - CT, MRI, ultrasound
 - Urine cytology
@@ -72,8 +73,8 @@ Clear distinction between:
 ## Management
 
 1. Surgery 
-	- **_Transurethral resection of bladder tumour_** (**_TURBT_**) may be used for non-muscle-invasive bladder cancer. The involves removing the bladder tumour during a cystoscopy procedure.
-	- Radical cystectomy - removal of the entire bladder. Urostomy with an ileal conduit is the most common options for draining urine afterwards
+	- **_Transurethral resection of bladder tumour_** (**_TURBT_**) may be used for non-muscle-invasive bladder cancer (T1). The involves removing the bladder tumour during a cystoscopy procedure.
+	- Radical cystectomy - removal of the entire bladder for grade T2 tumours with no evidence of metastases. Urostomy with an ileal conduit is the most common options for draining urine afterwards
 2. Intravesical chemotherapy - often used after a TURBT procedure to reduce the risk of recurrence
 3. Radiation & other chemotherapy
 4. Immunotherapy - giving the BCG vaccine into the bladder is thought to stimulate the immune system

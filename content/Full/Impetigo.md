@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Impetigo
 date created: Saturday, December 16th 2023, 2:14:14 pm
-date modified: Monday, March 9th 2026, 3:37:45 pm
+date modified: Sunday, November 8th 2026, 1:23:16 pm
 date: 2024-01-11
 ---
 Impetigo is a highly contagious bacterial skin infection primarily affecting children, although it can occur in people of all ages.
@@ -24,7 +24,8 @@ The primary causes and risk factors for Impetigo include:
 
 - Typically occurs around the nose or mouth - exudate forms the golden crust
 - Do not cause systemic symptoms 
-- **Antiseptic cream** (hydrogen peroxide 1% cream + topical fusidic acid) 1st line treatment 
+- **Antiseptic cream** hydrogen peroxide 1% cream 1st line 
+- Topical fusidic acid 2nd line after hydrogen peroxide
 - Oral flucloxacillin to treat more severe/wide spread infection
 - Advise patient not to touch or scratch lesions
 

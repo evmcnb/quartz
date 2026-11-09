@@ -1,7 +1,7 @@
 ---
 title: B12 and folate deficiency
-date created: Saturday, March 09th 2024, 05:11:44 PM
-date modified: Monday, June 1st 2026, 11:41:54 am
+date created: Tuesday, November 25th 2025, 8:19:50 pm
+date modified: Sunday, November 1st 2026, 4:51:13 pm
 tags: ['Neurology', 'Haematology']
 ---
 
@@ -33,6 +33,7 @@ Causes can be anything that limits B12 absorption or intake:
 - pernicious anemia
 - malabsorption ([[Full/Crohn's Disease|Crohn's Disease]], [[Full/Coeliac Disease|Coeliac Disease]], gastric bypass surgery)
 
+it is important to check a methylmalonic acid (MMA) level. In the setting of functional B12 deficiency, this will be high.
 #### Vitamin E Deficiency
 
 Though incredibly rare, a severe deficiency in Vitamin E can lead to a similar pattern of spinal degeneration. Because Vitamin E is a fat-soluble vitamin, this is almost exclusively seen in individuals with severe, chronic fat-malabsorption syndromes (like cystic fibrosis or severe cholestatic liver disease).

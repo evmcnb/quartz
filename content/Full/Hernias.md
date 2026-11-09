@@ -2,7 +2,7 @@
 tags: [Surgery, Gastroenterology]
 title: Hernias
 date created: Tuesday, February 13th 2024, 1:40:45 pm
-date modified: Saturday, December 6th 2025, 2:38:12 pm
+date modified: Sunday, November 8th 2026, 3:28:11 pm
 date: 2024-02-16
 ---
 
@@ -37,6 +37,7 @@ Weakened tissues
 
 Most common type of hernia - 70% of all hernias. Inguinal ligament runs from the ASIS to the pubic tubercle 
 
+Any scrotal lump that you cannot get above on examination immediately points towards an inguinal hernia as a likely diagnosis.
 ![[z_attachments/Pasted image 20240213140031.png]]
 
 In **men**, it transmits the **spermatic cord** to the **testis**, and in **women**, it contains the **round ligament**. In both sexes, it also carries the **ilioinguinal nerve** and the **genital branch of the genitofemoral nerve**.
@@ -56,6 +57,19 @@ To tell the difference between the two, if you press the deep ring and the herni
 Can be managed via open or laparoscopic surgery with a mesh. 
 
 In some children, the **_deep inguinal ring_** remains patent, and the **_processus vaginalis_** remains intact. This leaves a tract or tunnel from the abdominal contents through the inguinal canal and into the scrotum. The bowel can herniate along this tract, creating an **_indirect inguinal hernia_**.
+
+#### Strangulated inguinal hernias
+
+Symptoms of strangulated hernias include:  
+- Pain
+- Fever
+- Increase in the size of a hernia or erythema of the overlying skin
+- Peritonitic features such as guarding and localised tenderness
+- Bowel obstruction e.g. distension, nausea, vomiting
+- Bowel ischaemia e.g. bloody stools
+
+Needs to **proceed immediately to theatre for open repair**
+
 
 ### Hiatal hernias
 

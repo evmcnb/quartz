@@ -2,12 +2,12 @@
 tags: [Surgery, Gastroenterology]
 title: Ileus
 date created: Friday, February 16th 2024, 4:12:01 pm
-date modified: Monday, October 19th 2026, 6:23:36 pm
+date modified: Sunday, November 8th 2026, 3:58:46 pm
 date: 2024-02-16
 ---
 Affects small bowel where normal peristalsis temporally stops - paralytic  or adynamic ileus
 
-Pseudo-obstruction a functional obstruction of the large bowel. Present with an obstruction but no mechanical cause if found. Less common 
+[[Colonic pseudo-obstruction]] a functional obstruction of the large bowel. Present with an obstruction but no mechanical cause if found. Less common 
 
 ## Causes/Factors
 

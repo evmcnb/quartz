@@ -2,7 +2,7 @@
 tags: [Rheumatology, OBGYN]
 title: Antiphospholipid syndrome
 date: 2023-09-27
-date modified: Saturday, October 10th 2026, 3:58:35 pm
+date modified: Thursday, October 29th 2026, 2:50:00 pm
 date created: Tuesday, January 6th 2026, 10:03:23 am
 ---
 
@@ -22,7 +22,7 @@ Causes a paradoxical rise in the APTT
 
 **Investigations**
 - anticardilolipin antibody positive
-- FBC - thrombocytopenic
+- FBC - **thrombocytopenic**
 - Clotting - pro-longed APTT (as the test requires phospholipids to bind to clot)
 
 

@@ -1,9 +1,8 @@
 ---
-tags:
-  - Dermatology
+tags: [Dermatology]
 title: Contact Dermatitis
 date created: Tuesday, January 2nd 2024, 3:32:11 pm
-date modified: 2024-03-11
+date modified: Sunday, November 8th 2026, 12:41:45 pm
 date: 2024-01-14
 ---
 
@@ -18,9 +17,9 @@ Contact dermatitis is a skin condition characterized by inflammation resulting f
 
 ## Clinical Presentation:
 
-- **Redness:** Erythema at the contact site.
-- **Itching:** Pruritus is a common symptom.
-- **Swelling and Blisters:** Present in severe cases.
+- Erythema at the contact site.
+- Pruritus is a common symptom.
+- Swelling and Blisters - present in severe cases.
 
 ## Diagnostic Tests:
 

@@ -2,7 +2,7 @@
 title: Sarcoidosis
 tags: [Respiratory, Rheumatology, Dermatology]
 date created: Wednesday, August 16th 2023, 2:04:33 pm
-date modified: Friday, May 29th 2026, 5:45:18 pm
+date modified: Saturday, November 7th 2026, 4:53:07 pm
 date: 2024-02-09
 ---
 - Chronic granulomatous disorder.
@@ -90,7 +90,12 @@ The blood test findings to remember are:
 
 ### Imaging
 
-- **_Chest x-ray_** may show **_hilar lymphadenopathy_**
+- **_Chest x-ray_** may show following changes
+	- stage 0 = normal
+	- stage 1 = bilateral hilar lymphadenopathy (BHL)
+	- stage 2 = BHL + interstitial infiltrates
+	- stage 3 = diffuse interstitial infiltrates only
+	- stage 4 = diffuse fibrosis
 - **_High-resolution CT_** scanning may show **_hilar lymphadenopathy_** and **_pulmonary nodules_**
 - **_MRI_** can show **_central nervous system involvement_**
 - **_PET scan_** can show active inflammation in affected areas

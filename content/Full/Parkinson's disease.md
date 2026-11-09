@@ -2,7 +2,7 @@
 tags: [Neurology, Incomplete]
 title: "Parkinson's disease"
 date created: Thursday, September 28th 2023, 1:38:19 pm
-date modified: Saturday, June 6th 2026, 6:03:36 pm
+date modified: Monday, November 9th 2026, 12:01:57 pm
 date: 2024-01-23
 ---
 	- Lack of dopamine
@@ -88,16 +88,18 @@ If the first line treatment doesn't work, an additional medication can be added:
 - COMT inhibitors
 - Amantadine
 
+Domperidone if needed for anti-emetics
+
 ### Levadopa 
 
-Nearly always combined with a decarboxylase inhibitor (e.g. carbidopa or benserazide). This prevents the peripheral metabolism of levodopa to dopamine outside of the brain and hence can reduce side effects:
+Nearly always combined with a decarboxylase inhibitor (e.g. carbidopa or benserazide) to form co-careldopa, co-beneldopa. This prevents the peripheral metabolism of levodopa to dopamine outside of the brain and hence can reduce side effects:
 - nausea and vomiting (very common)
 - dyskinesias
 - palpitations
 - postural hypotension
 - psychosis
 - dry mouth
-- anorexia
+- anorexia Clinic
 
 #### Difficulties in steady dose
 

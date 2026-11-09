@@ -2,7 +2,7 @@
 tags: [Orthopaedics]
 title: Fractures
 date: 2023-09-27
-date modified: Monday, October 12th 2026, 5:44:23 pm
+date modified: Saturday, November 7th 2026, 12:51:41 pm
 date created: Sunday, October 11th 2026, 5:14:52 pm
 ---
 A compound fracture is when the skin is broken and the broken bone is exposed to the air. The broken bone can puncture through the skin.
@@ -73,6 +73,8 @@ Immobilization of scaphoid fractures difficult. Undisplaced fractures of the sca
 ## Upper Limb Fracutres
 
 #### Colles' fracture
+
+Colles' - **D**orsally **D**isplaced **D**istal radius → **D**inner fork **D**eformity
 
 - Fall onto extended outstretched hands (FOOSH)
 - Described as a dinner fork type deformity
@@ -150,13 +152,13 @@ The Garden system is one classification system in common use.
 #### Intracapsular hip fracture 
 
 ![[z_attachments/Pasted image 20261011185212.png]]
+
 - **Undisplaced**: internal fixation or hemiarthroplasty if unfit
 - **Displaced**: arthroplasty or hemiarthroplasty
 
 ####  Extracapsular hip fracture
 
-
-	Management  
+Management  
 - stable intertrochanteric fractures: dynamic hip screw
 - if reverse oblique, transverse or subtrochanteric fractures: intramedullary device
 
@@ -183,7 +185,7 @@ The weber classification can be used to describe the type of **lateral malleolus
 #### Metatarsal fracture
 
 Relatively common. When a fracture occurs due to repeated mechanical stress, this is termed a stress fracture. 
-- The most common site of metatarsal stress fractures is the 2nd metatarsal shaft
+- The most common site of metatarsal stress fractures is the **2nd** metatarsal shaft
 - Occur in otherwise healthy athletes 
 
 ![[z_attachments/Pasted image 20261011184945.png|175]]

@@ -2,7 +2,7 @@
 tags: [Dermatology, Rheumatology]
 title: Psoriasis
 date created: Tuesday, January 2nd 2024, 3:56:27 pm
-date modified: Wednesday, February 4th 2026, 11:05:56 am
+date modified: Sunday, November 8th 2026, 1:00:33 pm
 date: 2024-01-14
 ---
 Psoriasis is a chronic autoimmune skin disorder characterised by the buildup of skin cells, resulting in thick, scaly patches. It often involves redness, itching, and discomfort.
@@ -43,6 +43,17 @@ Often resolves spontaneously within 2-3 months.
 - **Genetic Predisposition:** Family history plays a significant role.
 - **Immune System Dysfunction:** T cells mistakenly attack healthy skin cells.
 - **Triggers:** Stress, infections, medications, and injuries can exacerbate symptoms.
+
+
+> [!note] Important Triggers - BLANQ-AS
+> - [[Pearls/Beta Blockers|Beta Blockers]]
+> - [[Pearls/Lithium|Lithium]]
+> - Alcohol
+> - NSAIDs
+> - Quines
+> - ACEi
+> - [ ] Steroid withdrawal
+
 
 ## Symptoms
 

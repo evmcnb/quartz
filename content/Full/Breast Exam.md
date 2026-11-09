@@ -1,10 +1,8 @@
 ---
-tags:
-  - OSCE
-  - Examination
+tags: [OSCE, Examination]
 title: Breast Exam
 date created: Monday, February 5th 2024, 5:10:32 pm
-date modified: 2024-04-21
+date modified: Sunday, November 8th 2026, 3:36:57 pm
 date: 2024-02-07
 ---
 

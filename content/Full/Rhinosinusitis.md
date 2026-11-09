@@ -2,7 +2,7 @@
 tags: [ENT]
 title: Rhinosinusitis
 date created: Saturday, February 17th 2024, 4:41:18 pm
-date modified: Saturday, October 17th 2026, 5:56:12 pm
+date modified: Saturday, November 7th 2026, 2:04:08 pm
 aliases: [Sinusitis]
 date: 2024-02-23
 ---
@@ -65,7 +65,7 @@ Advise on the natural course and cause of the condition. Simple symptom relievin
 
 - Do not recommend antibiotics with symptoms for up to 10 days. Most are viral causes and resolve within 2-3 weeks
 - After 10 days have the options of:
-	- High dose steroid nasal spray for 14 days (mometasone 200mcg TDS)
+	- High dose steroid nasal spray for 14 days (mometasone 200mcg TDS)/intranasal decongestant for max of 7 days
 	- A delayed antibiotic prescription if not improving 10 days after that
 
 For chronic sinusitis: 

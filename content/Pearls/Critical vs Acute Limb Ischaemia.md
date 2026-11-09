@@ -1,7 +1,7 @@
 ---
-title: "Critical vs Acute Limb Ischaemia"
-date created: 2024-05-02 19:30:53.109195+01
-date modified: 2024-05-02 19:30:53.127792+01
+title: Critical vs Acute Limb Ischaemia
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Tuesday, October 20th 2026, 5:49:01 pm
 tags: ['Cardiovascular']
 ---
 

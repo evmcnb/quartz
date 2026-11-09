@@ -1,7 +1,7 @@
 ---
 title: Cirrhosis
-date created: Saturday, March 09th 2024, 04:43:08 PM
-date modified: Saturday, May 2nd 2026, 10:36:25 am
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Sunday, November 8th 2026, 1:23:22 pm
 tags: ['Hepatology']
 ---
 
@@ -14,7 +14,7 @@ Irreversible liver damage - loss of normal hepatic architecture
 * [[Pearls/clubbing]]
 * Palmar erythema
 * Duputrens contracture
-* Spider naevi
+* [[Spider naevi]]
 
 Cirrhosis may be present for years before becoming decompensated: [[Pearls/Jaundice|Jaundice]], [[Pearls/Ascites|Ascites]] or encephalopathy. Very bad prognostically but the following can be reversed to improve outcomes:
 

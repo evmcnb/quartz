@@ -1,10 +1,10 @@
 ---
 title: Lichen planus
-date created: Sunday, January 21th 2024, 02:33:46 PM
-date modified: Friday, January 2nd 2026, 5:54:41 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Sunday, November 8th 2026, 1:34:52 pm
 tags: ['Rheumatology', 'Dermatology']
 ---
-Itchy papular rash most common on the palms soles, genitalia and flexor surfaces 
+Itchy purple, pruritic, papular, polygonal rash on flexor surfaces rash most common on the palms soles, genitalia and flexor surfaces 
 
 Lichenoid drug eruptions - causes:  
 - gold
@@ -20,7 +20,7 @@ A rash that can affect parts of the body including mouth and hands
 * skin involvement 10-15%
 * Autoinflammatory disease - T cell immune response
 * Potential to transform into oral [[Full/Squamous cell carcinoma]]
-* Treat with potent topical steroids
+* Treat with potent topical steroids - **betamethasone valerate 0.1%**
 
 
 

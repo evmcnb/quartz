@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: "Crohn's Disease"
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, June 2nd 2026, 4:52:13 pm
+date modified: Friday, November 6th 2026, 6:00:01 pm
 date: 2023-09-18
 ---
 

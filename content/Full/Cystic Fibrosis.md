@@ -2,7 +2,7 @@
 tags: [Respiratory]
 title: Cystic Fibrosis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Saturday, October 17th 2026, 5:40:24 pm
+date modified: Saturday, November 7th 2026, 2:11:12 pm
 date: 2023-09-18
 ---
 
@@ -21,7 +21,7 @@ Na+ channels transport Na+ into cells $\rightarrow$ osmotic gradient, dehydratin
 ### Clinical Features
 
 - Neonates: **meconium ileus** (90% of cases will have CF)
-- Children: cough, wheeze, **recurrent infections**, [[Full/bronchiectasis]], [[Full/pneumothorax]], haemoptysis
+- Children: cough, wheeze, **recurrent infections**, [[Full/bronchiectasis]], [[Full/pneumothorax]], haemoptysis, [[Nasal polyps]]
 - Adult: malabsorption, steatorrhoea, male infertility, [[Full/osteoporosis]], [[Full/Osteoarthritis]], [[vasculitis]], abnormal bowel movements
 - Loss of Islets of Langerhans cells ([[Pearls/Insulin|Insulin]]) -> CF related diabetes
 - **[[Pearls/clubbing]] of fingers**
@@ -31,7 +31,7 @@ Other features:
 - Short stature
 - Delayed puberty
 - Rectal prolapse
-- [[Nasal polyps]]
+
 ## Diagnostic Tests
 
 - [[Pearls/Newborn Blood Spot Screening Test|Newborn Blood Spot Screening Test]] looking for raised immunoreactive trypsin

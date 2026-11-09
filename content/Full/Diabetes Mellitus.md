@@ -2,7 +2,7 @@
 tags: [Endocrinology]
 title: Diabetes Mellitus
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Saturday, June 13th 2026, 12:00:42 am
+date modified: Saturday, November 7th 2026, 4:30:18 pm
 date: 2024-01-14
 ---
 
@@ -34,6 +34,16 @@ Secondary
   - vaginal candidiasis
 - Hunger
 - Blurred vision (can be cured)
+
+
+> [!info] 4 Ts of paediatric Type 1 DM
+> - Toilet
+> - Thirsty
+> - Tired
+>-  Thinner/weight loss
+
+
+
 
 ## Diagnostic Tests
 
@@ -89,6 +99,7 @@ The **_HbA1c_** is measured **_every 3 to 6 months_** until under control an
 - **SGLT2i** - sodium glucose co-transpoter 2 inhibitor. Blocks the reabsorption of glucose in kidneys - wee out sugar. _eg Empagliflozin_
 	- Should be started once **metformin is at maximum tolerated dose**
 	- Reduces cardiovascular risk, lowers HbA1c, lowers BP improves features of heart failure
+	- Can also cause weight loss which can be beneficial
 	
 	- They **_can_** cause **_hypoglycaemia_** when used with insulin or sulfonylureas.
 	- Risk of [[Full/Diabetic ketoacidosis|Euglycaemic ketoacidosis]]

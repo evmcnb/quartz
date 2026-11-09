@@ -1,0 +1,23 @@
+---
+tags: [Orthopaedics]
+title: Knee Injury
+date: 2023-09-27
+date modified: Saturday, November 7th 2026, 12:39:58 pm
+date created: Saturday, November 7th 2026, 12:36:45 pm
+---
+![[Knee Anatomy]]
+
+
+### Common knee injuries
+
+| Injury                       | Typical mechanism                                                              | Key features                                                                                                    | Investigation/management                                                                                                                                                   |
+| ---------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ACL rupture                  | non-contact pivoting/twisting on a flexed knee, deceleration or hyperextension | audible 'pop', immediate pain, rapid haemarthrosis, instability/giving way; positive anterior drawer or Lachman | poor intrinsic healing; X-ray to exclude avulsion/fracture, MRI confirms; initial RICE/analgesia/physio, reconstruction for persistent instability or high-demand patients |
+| PCL rupture                  | dashboard injury or hyperextension                                             | posteriorly displaced tibia, positive posterior drawer; may be called a 'paradoxical' anterior drawer           | MRI if needed; many treated non-operatively with rehabilitation, surgery if severe/multiligament injury                                                                    |
+| MCL injury                   | valgus force to lateral knee                                                   | medial pain/tenderness and laxity on valgus stress                                                              | usually managed conservatively with analgesia, hinged brace and physiotherapy                                                                                              |
+| LCL injury                   | varus stress                                                                   | lateral pain and laxity on varus stress                                                                         | often associated with posterolateral corner injury; specialist assessment                                                                                                  |
+| Meniscal tear                | twisting/rotation, especially when weight-bearing                              | delayed effusion, joint-line pain, locking/catching, recurrent episodes                                         | MRI if persistent symptoms; physiotherapy or arthroscopic repair/meniscectomy if mechanical symptoms                                                                       |
+| Patellar dislocation         | twisting with valgus and external rotation, or direct trauma                   | anterior knee pain, obvious lateral displacement; risk factors include genu valgum and patella alta             | X-ray including skyline/sunrise view after reduction; look for osteochondral fracture; recurrence is common                                                                |
+| Patellar fracture            | direct blow or sudden quadriceps contraction                                   | pain, swelling, inability to straight-leg raise if extensor mechanism disrupted                                 | X-ray; immobilisation if undisplaced, surgery if displaced/extensor mechanism failure                                                                                      |
+| Tibial plateau fracture      | varus/valgus load, often low-energy in elderly or high-energy trauma           | pain, swelling, inability to weight-bear                                                                        | X-ray/CT; Schatzker classification; urgent orthopaedic review due to articular injury                                                                                      |
+| Patellofemoral pain syndrome | overuse or maltracking                                                         | anterior knee pain, worse with stairs, squatting or prolonged sitting                                           | exercise-based physiotherapy; 'chondromalacia patellae' is an older term                                                                                                   |

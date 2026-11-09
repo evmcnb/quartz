@@ -1,11 +1,9 @@
 ---
 title: CSF abnormalities in meningitis
-date created: Sunday, January 21th 2024, 01:24:10 PM
-date modified: Friday, March 6th 2026, 10:43:51 am
+date created: Tuesday, November 25th 2025, 8:19:40 pm
+date modified: Monday, November 9th 2026, 2:16:50 pm
 tags: ['Neurology']
 ---
-
-
 
 | Condition         | Appearance             | Cells               | Protein | Glucose (CSF:blood) |
 | ----------------- | ---------------------- | ------------------- | ------- | ------------------- |

@@ -2,7 +2,7 @@
 tags: [Cardiovascular]
 title: Heart Block
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, November 28th 2025, 4:35:23 pm
+date modified: Monday, November 9th 2026, 9:43:53 am
 date: 2023-09-18
 ---
 
@@ -23,7 +23,7 @@ Disrupted passage of electrical impulse through the AVN
 ## Causes/Factors
 
 - 1st degree and Mobitz I may be normal and asymptomatic in athletes or due to $\beta$ blockers or [[Pearls/Digoxin|Digoxin]].
-- May also be [[sick sinus syndrome]]
+- May also be [[Sick sinus syndrome]]
   3rd degree:
 - [[Full/Coronary Artery Disease]]
 - [[Aortic Valve Calcification]]

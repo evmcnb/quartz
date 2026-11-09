@@ -1,9 +1,8 @@
 ---
-tags:
-  - Cardiovascular
+tags: [Cardiovascular]
 title: Aortic regurgitation
 date created: Sunday, November 12th 2023, 5:54:55 pm
-date modified: 2024-03-11
+date modified: Friday, October 30th 2026, 3:19:16 pm
 date: 2023-11-12
 ---
 

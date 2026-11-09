@@ -2,12 +2,12 @@
 tags: [Psychiatry, Endocrinology, Neurology]
 title: Alcohol withdrawal
 date: 2023-09-27
-date modified: Friday, February 6th 2026, 4:55:31 pm
+date modified: Friday, October 23rd 2026, 5:17:42 pm
 date created: Wednesday, October 22nd 2025, 6:53:56 pm
 ---
 - 6-12 hours: tremor, sweating, headache, craving and anxiety
 - 24-48 hours: **_seizures_** - peak incidence at 36 hours
-- 48-72 hours: **_delirium tremens_**
+- 48-72 hours: **_delirium tremens_** - emergency needs short acting benzos (lorazepam)
 
 Mechanism  
 - chronic alcohol consumption enhances GABA mediated inhibition in the CNS (similar to benzodiazepines) and inhibits NMDA-type glutamate receptors

@@ -2,7 +2,7 @@
 tags: [Paediatrics, Cardiovascular]
 title: Paediatric Murmurs
 date: 2023-09-27
-date modified: Wednesday, November 26th 2025, 2:44:43 pm
+date modified: Friday, October 23rd 2026, 2:58:58 pm
 date created: Wednesday, November 26th 2025, 11:45:59 am
 ---
  
@@ -37,6 +37,7 @@ A Still’s murmur is a **systolic murmur** (graded one to two) located from the
 
 ![[z_attachments/Stills-murmur-with-audio.mp3]]
 
+- Most common innocent murmur
 - Most common innocent murmur
 - Vibrations as blood moves out of the heart and into the aorta or blood moving across chordae tendineae. 
 - 3-13 ish but can remain into adulthood

@@ -1,9 +1,9 @@
 ---
-tags:
-  - Cardiovascular
-title: Ankle Brachial Pressure Indexmplate
+tags: [Cardiovascular]
+title: Ankle Brachial Pressure Index
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Sunday, November 8th 2026, 12:38:23 pm
+date created: Tuesday, May 20th 2025, 9:39:28 am
 ---
 $$
 ABPI = \frac{\text{Ankle Systolic Pressure}}{\text{Brachial Systolic Pressure}}

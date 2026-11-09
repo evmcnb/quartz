@@ -2,7 +2,7 @@
 tags: [Orthopaedics]
 title: Trochanteric bursitis
 date: 2023-09-27
-date modified: Saturday, October 17th 2026, 5:17:04 pm
+date modified: Friday, October 30th 2026, 2:31:26 pm
 date created: Friday, October 16th 2026, 11:22:46 am
 ---
 Greater trochanteric pain syndrome is also referred to as trochanteric bursitis.  
@@ -22,3 +22,5 @@ It can take 6-9 months to recover fully, sometimes longer.
 - Analgesia (e.g., ibuprofen or naproxen)
 - Physiotherapy
 - Steroid injections
+
+Activity modification and non-steroidal anti-inflammatory drugs (NSAIDs)

@@ -1,7 +1,7 @@
 ---
 title: "Conn's syndrome"
-date created: Sunday, January 21th 2024, 01:29:16 PM
-date modified: Wednesday, May 20th 2026, 10:26:01 am
+date created: Tuesday, November 25th 2025, 8:20:21 pm
+date modified: Monday, November 9th 2026, 11:06:55 am
 tags: [Endocrinology]
 aliases: [Hyperaldosteronism]
 ---

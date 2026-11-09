@@ -1,7 +1,7 @@
 ---
 title: Diverticular disease
-date created: Sunday, January 21th 2024, 03:51:11 PM
-date modified: Tuesday, June 2nd 2026, 6:41:27 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Tuesday, October 20th 2026, 5:58:57 pm
 tags: ['Gastroenterology', 'Surgery']
 ---
 
@@ -27,7 +27,6 @@ Bulk-forming laxatives should be used. Stimulant laxatives should be avoided.
 * Raised CRP
 * **CT with contrast is the first-line imaging for suspected diverticulitis**
 * mural thickening of the colon and pericolic fat stranding in the sigmoid colon seen on CT 
-
 
 
 > [!warning] NICE Management of Uncomplicated Diverticulitis in Primary Care

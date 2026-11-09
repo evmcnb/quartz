@@ -2,7 +2,7 @@
 tags: [Rheumatology]
 title: Ehlers-Danlos Syndrome
 date: 2023-09-27
-date modified: Saturday, October 10th 2026, 4:14:21 pm
+date modified: Saturday, November 7th 2026, 12:54:29 pm
 date created: Friday, February 6th 2026, 1:47:16 pm
 ---
 Autosomal dominant connective tissue disorder that mostly affects type III collagen. 
@@ -20,7 +20,6 @@ Clinical diagnosis
 - check echo for valvular/aortic disease
 - genetic testing to confirm specific subtypes, especially when vascular EDS is suspected
 - ophthalmological assessment
-
 
 > [!success] Beighton Score
 > Used to assess for hypermobility and support the diagnosis. One point is scored for each side of the body - max score of 9 if the patient can:

@@ -1,7 +1,7 @@
 ---
 title: "Hodgkin's Lymphoma"
 date created: Saturday, January 20th 2024, 11:44:05 AM
-date modified: Monday, September 1st 2025, 12:57:58 pm
+date modified: Sunday, November 1st 2026, 5:16:42 pm
 tags: ['Oncology']
 ---
 
@@ -17,6 +17,7 @@ tags: ['Oncology']
 * Hepatosplenomegaly
 * Raised bilirubin
 * Reed-Sternberg cells
+* Lymph nodes become tender when drinking alcohol
 
 ## Ann Arbor Staging
 

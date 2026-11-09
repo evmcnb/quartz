@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Acne Rosacea
 date: 2023-09-27
-date modified: Friday, October 9th 2026, 5:10:11 pm
+date modified: Sunday, November 8th 2026, 12:44:03 pm
 date created: Friday, October 9th 2026, 5:04:49 pm
 ---
 Unknown cause. Triggers include: 
@@ -25,3 +25,5 @@ Features & progression:
 If papules/pustules
 - Mild-to-moderate: topical ivermectin
 - Moderate-to-severe: combination of topical ivermectin + oral doxycycline
+
+Laser therapy for prominent telangiectasia

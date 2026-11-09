@@ -2,7 +2,7 @@
 tags: [Cardiovascular, Acute]
 title: Shock
 date: 2023-09-27
-date modified: Thursday, November 20th 2025, 8:36:30 pm
+date modified: Sunday, November 8th 2026, 3:23:52 pm
 date created: Sunday, October 26th 2025, 1:43:31 pm
 ---
 
@@ -37,6 +37,12 @@ Pre-shock (compensatory mechanisms active) $\rightarrow$ Shock (cannot compensat
 ##### Hypovolaemic 
 
 Sudden drop in blood volume either haemorrhagic (trauma, internal bleeding) or not (burns, water loss from infection). Decrease in MAP
+
+Shock classification
+- Class I shock would be completely compensated for.  
+- Class II shock would cause tachycardia.  
+- Class III shock causes tachycardia and hypotension as well as confusion.  
+- Class IV shock causes loss of consciousness as well as severe hypotension.
 
 ##### Cardiogenic
 

@@ -2,7 +2,7 @@
 tags: [Respiratory, Paediatrics]
 title: Asthma in Children
 date:
-date modified: Tuesday, May 26th 2026, 11:40:08 am
+date modified: Friday, October 23rd 2026, 2:48:49 pm
 date created: Wednesday, December 3rd 2025, 11:01:02 am
 ---
 Re
@@ -55,7 +55,8 @@ Children under 5 with suspected asthma are treated until they are 5 years old, a
 #### Children under 5
 
 Suspected asthma in children < 5: 8 to 12 week trial of twice-daily paediatric low-dose ICS as maintenance therapy + SABA as required. 
-Consider stopping ICS and SABA treatment after 8 to 12 weeks if symptoms are resolved. Review the symptoms after a further 3 months
+
+**Consider stopping** both inhalers (ICS and SABA) after 8 to 12 weeks if symptoms are resolved. Review the symptoms after a further 3 months
 
 Treatment escalation (with "trials" reviewed every 8-12 weeks or so):
 1. Regular moderate dose ICS

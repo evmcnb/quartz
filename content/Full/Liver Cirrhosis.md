@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Liver Cirrhosis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, May 19th 2026, 3:44:32 pm
+date modified: Sunday, November 8th 2026, 7:36:08 pm
 date: 2023-09-18
 ---
 
@@ -48,6 +48,7 @@ Hepatic failure - Coagulopathy - Encephalopathy - Hypoalbuminaemia
 - MRI
 - Liver biopsy
 - Ascitic tap - to rule out SBP (hard to determine otherwise) - neutrophils > 250
+- **Platelet count**/thrombocytopenia is the most sensitive and specific finding for cirrhosis for those with [[Full/Alcohol-related Liver Disease|Alcohol-related Liver Disease]]
 
 ## Management
 
@@ -77,7 +78,8 @@ Endoscopy every 3 years for oesophageal varicies screening
 - Meld of above 10/15 should start consideration of transplantation
 
 ### Child-Pugh Score
-- Assesses the severity of [[Pearls/Cirrhosis|Cirrhosis]] and the prognosis
+
+Assesses the severity of [[Pearls/Cirrhosis|Cirrhosis]] and the prognosis
 - **A** – **A**lbumin
 - **B** – **B**ilirubin
 - **C** – **C**lotting (INR)

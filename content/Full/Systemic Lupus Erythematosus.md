@@ -2,7 +2,7 @@
 tags: [Rheumatology, Cardiovascular, Dermatology, Endocrinology, Gastroenterology, Respiratory, OBGYN, Ophthalmology]
 title: Systemic Lupus Erythematosus
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, October 9th 2026, 6:01:46 pm
+date modified: Friday, October 30th 2026, 12:46:34 pm
 date: 2023-09-18
 ---
 
