@@ -2,7 +2,7 @@
 tags: [Oncology, Ophthalmology, Rheumatology]
 title: Steven-Johnson Syndrome
 date:
-date modified: Monday, November 9th 2026, 2:24:38 pm
+date modified: Thursday, November 19th 2026, 4:40:39 pm
 aliases: [Toxic Epidermal Necrolysis]
 date created: Tuesday, November 25th 2025, 8:20:06 pm
 ---
@@ -11,7 +11,7 @@ Steven-Johnson Syndrome and Toxic Epidermal Necrolysis (TEN) are a spectrum of t
 
 SJS <10% of body surface area,
 SJS-TEN overlap 10-30
- TEN >30%
+TEN >30%
 
 ## Causes/Factors
 

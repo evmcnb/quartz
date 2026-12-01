@@ -2,7 +2,7 @@
 tags: [Orthopaedics]
 title: Carpal tunnel syndrome
 date: 2023-09-27
-date modified: Friday, October 16th 2026, 1:41:46 pm
+date modified: Monday, November 23rd 2026, 3:05:03 pm
 date created: Friday, October 16th 2026, 1:32:28 pm
 ---
 Compression of the median nerve in the carpal tunnel. 
@@ -34,7 +34,7 @@ Usually gradual onset of symptoms.
 
 - [[Pearls/Rheumatoid Arthritis|Rheumatoid Arthritis]]
 - [[Full/Diabetes Mellitus|Diabetes Mellitus]]
-- Acromegaly
+- [[Acromegaly]]
 - [[Full/Hypothyroidism|Hypothyroidism]]
 
 ## Investigations

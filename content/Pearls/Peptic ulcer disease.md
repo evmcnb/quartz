@@ -1,7 +1,7 @@
 ---
 title: Peptic ulcer disease
-date created: Sunday, January 21th 2024, 02:47:24 PM
-date modified: Friday, May 15th 2026, 2:14:29 pm
+date created: Tuesday, November 25th 2025, 8:19:40 pm
+date modified: Saturday, November 21st 2026, 3:30:42 pm
 tags: ['Gastroenterology']
 ---
 

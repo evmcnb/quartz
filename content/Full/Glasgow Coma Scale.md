@@ -1,7 +1,7 @@
 ---
 title: Glasgow Coma Scale
 date created: Wednesday, October 4th 2023, 4:35:16 pm
-date modified: Tuesday, June 2nd 2026, 12:01:10 pm
+date modified: Thursday, November 19th 2026, 11:08:42 am
 tags: [OSCE, Examination]
 date: 2023-10-05
 ---
@@ -45,3 +45,5 @@ To assess a patient's GCS score, follow these steps:
 
 
 The GCS is a valuable tool for assessing and monitoring patients with neurological conditions or head injuries, helping healthcare providers make informed decisions about patient care and treatment. It provides a standardized way to communicate a patient's level of consciousness and is often used in emergency medicine, intensive care, and neurology.
+
+![[z_attachments/Pasted image 20261119110631.png]]

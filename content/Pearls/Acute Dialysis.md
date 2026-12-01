@@ -2,7 +2,7 @@
 tags: [Nephrology, Acute]
 title: Acute Dialysis
 date: 2023-09-27
-date modified: Monday, December 1st 2025, 5:53:55 pm
+date modified: Wednesday, November 11th 2026, 2:36:05 pm
 date created: Monday, December 1st 2025, 5:47:26 pm
 ---
 
@@ -13,3 +13,10 @@ date created: Monday, December 1st 2025, 5:47:26 pm
 - **I**ntoxicants (methanol, ethylene glycol, Li, ASA)
 - **O**verload of fluids (intractable)
 - **U**raemia (encephalopathy or pericarditis)
+
+SLIME - medication that could indicate
+- salicylate
+- lithium
+- isopropanol
+- methanol
+- ethylene glycol 

@@ -2,7 +2,7 @@
 tags: [Cardiovascular, Drug]
 title: Statins
 date: 2023-09-27
-date modified: Friday, November 6th 2026, 5:59:17 pm
+date modified: Saturday, November 14th 2026, 5:02:00 pm
 date created: Friday, September 26th 2025, 4:27:24 pm
 ---
 Inhibit HMG-CoA reductase - hepatic cholesterol synthesis
@@ -13,6 +13,7 @@ Inhibit HMG-CoA reductase - hepatic cholesterol synthesis
 - Anyone with a Q-risk >10% (general cardio risk, AF, BP, other coagulopathic conditions)
 - Patients with [[Full/Diabetes Mellitus|T1DM]] who were diagnosed more than 10 years ago
 - CKD with eGFR < 60 
+- Aim for a reduction in non-HDL cholesterol by >40% 
 
 Primary prevention (not had CV event)
 - Atorvastatin 20mg OD

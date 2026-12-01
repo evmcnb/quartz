@@ -2,7 +2,7 @@
 tags: [Respiratory]
 title: Lung Tumours
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, May 29th 2026, 6:15:51 pm
+date modified: Wednesday, November 11th 2026, 10:00:05 am
 date: 2024-02-23
 aliases: [Lung cancer, Lung carcinoma]
 ---
@@ -141,7 +141,7 @@ SCLC (stage V)
 
 1. CXR is first-line 
 2. Contrast enhanced CT  
-3. Bronchoscopy for biopsy 
+3. Bronchoscopy for biopsy - can biopsy distant lymph nodes as well 
 
 ## Management
 

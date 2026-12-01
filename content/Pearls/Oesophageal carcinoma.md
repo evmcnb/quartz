@@ -1,7 +1,7 @@
 ---
-title: "Oesophageal carcinoma"
-date created: Sunday, January 21th 2024, 02:45:48 PM
-date modified: 2024-03-09 17:47:13.350206+00
+title: Oesophageal carcinoma
+date created: Tuesday, November 25th 2025, 8:19:47 pm
+date modified: Thursday, November 26th 2026, 3:24:33 pm
 tags: ['ENT', 'Gastroenterology', 'Oncology']
 ---
 
@@ -13,6 +13,7 @@ Adenocarcinoma - caused by [[Pearls/Barrett's oesophagus|Barrett's oesophagus]] 
 
 * Can become strictured or ulcerated
 * Staging via TNM
+* Endoscopic ultrasound (EUS) is better than CT or MRI in assessing mural invasion
 
 ### Red flags
 

@@ -2,7 +2,7 @@
 tags: [Orthopaedics, Surgery, Geriatrics]
 title: Hip Fractures
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Monday, October 12th 2026, 5:44:43 pm
+date modified: Thursday, November 19th 2026, 4:52:33 pm
 date: 2023-11-10
 ---
 
@@ -67,3 +67,18 @@ The Garden system is one classification system in common use.
 - Thromboembolic complications
 - Avascular necrosis
 - Non-union/failure of fixation
+
+## Avascular necrosis of the Hip
+
+- long-term steroid use
+- chemotherapy
+- alcohol excess
+- trauma
+- haematological / vascular
+    - sickle cell disease
+    - inherited thrombophilia: e.g. Factor V Leiden
+    - acquire thrombophilia: e.g. antiphospholipid syndrome
+
+Crescent sign on pelvic XR. 
+
+MRI investigation of choice

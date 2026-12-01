@@ -2,7 +2,7 @@
 tags: [Ophthalmology]
 title: Conjunctivitis
 date created: Wednesday, January 24th 2024, 1:26:03 pm
-date modified: Sunday, October 18th 2026, 4:23:14 pm
+date modified: Tuesday, November 10th 2026, 11:39:10 am
 date: 2024-02-09
 ---
 Inflammation of the conjunctiva
@@ -58,6 +58,7 @@ Causes of an acute **_painless red eye_** include:
 - Usually resolves in 1-2 weeks without needing treatment 
 - Hygiene measures can reduce spreading
 - Cleaning eyes with cooled boiled water and cotton wool
+- Do not wear contact lenses 
 
 - Chloramphenicol (1) then fusidic acid (2) eye drops if suspect bacterial  
 - Antihistamines for allergic cause can be helpful 

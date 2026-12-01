@@ -1,7 +1,7 @@
 ---
 title: Bowel Ischaemia
-date created: Sunday, January 21th 2024, 03:50:29 PM
-date modified: Friday, May 29th 2026, 2:03:58 pm
+date created: Tuesday, November 25th 2025, 8:19:39 pm
+date modified: Wednesday, November 18th 2026, 4:46:00 pm
 tags: [Gastroenterology, Surgery]
 ---
 Ischaemia to the lower bowel can have 3 main causes:

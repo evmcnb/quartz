@@ -2,12 +2,14 @@
 tags: [Cardiovascular, InfectiousDisease, "Incomplete"]
 title: Endocarditis
 date created: Wednesday, November 1st 2023, 1:29:07 pm
-date modified: Friday, October 30th 2026, 12:39:37 pm
+date modified: Friday, November 27th 2026, 1:36:42 pm
 aliases: [Infective endocarditis]
 date: 2023-11-01
 ---
 Fever + new murmur = infective endocarditis until proven otherwise
 
+- Most commonly mitral valve for infective causes
+- in IVDUs tricuspid valve
 
 ## Causes/Factors
 
@@ -16,9 +18,9 @@ Fever + new murmur = infective endocarditis until proven otherwise
 - [[Pearls/Immunosuppression|Immunosuppression]]
 
 **Organisms** - most common
-- Strep viridans (subacute)
 - Staph aureus (most common amongst IVDU)
-- Staph epidermidis if <2 months post surgery 
+- Strep viridans (subacute)
+- Staph epidermidis if <2 months post surgery/valve replacement 
 - Strep bovis
 - Chlamydia
 - Candida
@@ -82,3 +84,4 @@ Fever + new murmur = infective endocarditis until proven otherwise
 - Heart valve damage
 - Embolisms - clumps of infected material can break off and travel through the bloodstream
 - [[Full/Heart Failure]] - heart valve dysfunction can lead to [[Full/Heart Failure]]
+- PR prolongation in infective endocarditis mandates urgent referral to a cardiothoracic surgeon for possible imaging and surgery due to the high risk of aortic root abscess

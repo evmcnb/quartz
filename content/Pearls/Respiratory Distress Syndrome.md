@@ -2,12 +2,12 @@
 tags: [Respiratory, Neonatology]
 title: Respiratory Distress Syndrome
 date: 2023-09-27
-date modified: Thursday, December 18th 2025, 3:43:43 pm
+date modified: Wednesday, November 11th 2026, 11:57:55 am
 date created: Thursday, December 18th 2025, 3:32:54 pm
 ---
 
 Affects [[Pearls/Premature Babies|Premature Babies]], particularly before 32 weeks.
-Inadequate surfactant leads to high surface tension, reduced lung compliance and atelectasis. 
+Inadequate surfactant leads to high surface tension, reduced lung compliance and [[Atelectasis]]. 
 
 XR shows a ground glass appearance
 ![[z_attachments/Pasted image 20251218153705.png]]

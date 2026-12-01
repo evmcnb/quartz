@@ -1,9 +1,11 @@
 ---
 tags: [Dermatology, Oncology, Surgery]
-title: Lumps
+title: History & Exam
 date created: Friday, November 10th 2023, 12:48:36 pm
-date modified: 2024-03-11
+date modified: Monday, November 16th 2026, 3:05:42 pm
 date: 2023-11-29
+aliases: [History & Exam]
+linter-yaml-title-alias: History & Exam
 ---
 ## Terminology
 
@@ -96,6 +98,7 @@ If a lump is intradermal you cannot draw the skin over it, while if the lump is 
 - Looks scary but benign skin growth
 - Look waxy or scaly and slightly raised. They appear gradually, usually on the face, neck, chest or back.
 - Usually appear in numbers rather than a single lesion like in [[Full/Melanoma]]
+- Benign unless Leser Trelat sign (multiple appearing at once, points towards gasto malignancy)
 
 ![[z_attachments/Pasted image 20231110132226.png|293]]
 

@@ -1,7 +1,7 @@
 ---
 title: B12 and folate deficiency
 date created: Tuesday, November 25th 2025, 8:19:50 pm
-date modified: Sunday, November 1st 2026, 4:51:13 pm
+date modified: Thursday, November 19th 2026, 11:37:06 am
 tags: ['Neurology', 'Haematology']
 ---
 
@@ -11,7 +11,7 @@ tags: ['Neurology', 'Haematology']
 
 B12 deficiency causes ***macrocytic [[Pearls/Anaemia|Anaemia]]*** - DNA synthesis interference so produces large immature RBCs.
 
-* Pernicious [[Pearls/Anaemia|Anaemia]] (autoimmune condition - antibodies produced against intrinsic factor)
+* [[Pernicious anaemia]] (autoimmune condition - antibodies produced against intrinsic factor). Risk of **gastric carcinoma**
 * Insufficient dietary B12 - particularly vegan diet
 * Medications that reduce B12 absorption (e.g. PPIs, [[Pearls/Metformin|Metformin]])
 

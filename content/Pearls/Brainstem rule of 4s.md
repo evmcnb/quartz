@@ -1,7 +1,7 @@
 ---
-title: "Brainstem rule of 4s"
-date created: Monday, February 26th 2024, 01:08:41 PM
-date modified: 2024-02-26 13:08:41.088422+00
+title: Brainstem rule of 4s
+date created: Tuesday, November 25th 2025, 8:19:42 pm
+date modified: Sunday, November 29th 2026, 11:27:35 am
 tags: ['Neurology']
 ---
 

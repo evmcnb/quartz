@@ -2,7 +2,7 @@
 title: Sarcoidosis
 tags: [Respiratory, Rheumatology, Dermatology]
 date created: Wednesday, August 16th 2023, 2:04:33 pm
-date modified: Saturday, November 7th 2026, 4:53:07 pm
+date modified: Thursday, November 26th 2026, 4:51:07 pm
 date: 2024-02-09
 ---
 - Chronic granulomatous disorder.
@@ -27,6 +27,7 @@ Factors associated with poor prognosis
 - extrapulmonary manifestations: e.g. lupus pernio, splenomegaly
 - CXR: stage III-IV features
 - black African or African-Caribbean ethnicity
+- Parotid gland swelling
 
 
 ## Issues per organ
@@ -104,10 +105,12 @@ The blood test findings to remember are:
 
 Very patient dependent, but 50% do not require any treatment and most only require symptomatic treatment in the form of NSAIDs
 
-**Indications for steroids**:
-- patients with CXR stage 2 or 3 disease who are symptomatic
+**Indications for steroids** are PUNCH:
+- Parenchymal lung disease
+- [[Full/Uveitis|Uveitis]]
+- Neurological involvement
+- Cardiac involvement
 - [[Pearls/Hypercalcaemia|Hypercalcaemia]]
-- Eye, heart or neuro involvement
 
 
 **_Oral steroids_** (for 6-24 months) are usually first-line where treatment is required. **_Bisphosphonates_** protect against [[Full/osteoporosis]] whilst on long-term steroids.

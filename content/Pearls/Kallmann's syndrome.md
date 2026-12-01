@@ -2,7 +2,8 @@
 tags: [Paediatrics]
 title: "Kallmann's syndrome"
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Saturday, November 14th 2026, 11:53:06 am
+date created: Sunday, April 12th 2026, 1:59:00 pm
 ---
 Usually X-linked recessive trait failure of GnRH-secreting neurons to migrate to the hypothalamus.
 

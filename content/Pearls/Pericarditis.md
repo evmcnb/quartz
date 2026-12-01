@@ -1,7 +1,7 @@
 ---
 title: Pericarditis
-date created: Sunday, January 21th 2024, 01:22:49 PM
-date modified: Saturday, May 9th 2026, 5:00:45 pm
+date created: Tuesday, November 25th 2025, 8:19:49 pm
+date modified: Wednesday, November 11th 2026, 12:54:33 pm
 tags: ['Cardiovascular']
 ---
 
@@ -25,3 +25,6 @@ Infections - Coxackie B, bacteria, TB, fungi etc Autoimmune - [[Pearls/Rheumatic
 
 
 Management with high dose **NSAIDs** - usually aspirin as only one which is not cardiotoxic - 300-600mg QDS and **colchicine**
+
+
+If troponin is raised becomes myopericarditis 

@@ -1,7 +1,7 @@
 ---
 title: Von Willebrand Disease
 date created: Sunday, January 21th 2024, 12:59:02 PM
-date modified: 2024-01-21 12:59:19.805266+00
+date modified: Wednesday, November 11th 2026, 2:25:09 pm
 tags: ['Haematology']
 ---
 
@@ -14,5 +14,5 @@ PT normal, aPTT $\uparrow\uparrow$ (transport FVIII so intrinsic pathway affecte
 
 **Management**
 - Tranexamic acid for mild bleeding
-- Desmopressin (DDAVP) - raises levels of vWF by inducing release of vWF
+- **Desmopressin** (DDAVP) - raises levels of vWF by inducing release of vWF. e.g. [[Full/Menorrhagia|Menorrhagia]]
 - Factor VIII concentrate

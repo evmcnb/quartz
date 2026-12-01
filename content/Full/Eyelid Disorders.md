@@ -1,9 +1,8 @@
 ---
-tags:
-  - Ophthalmology
+tags: [Ophthalmology]
 title: Eyelid Disorders
 date created: Wednesday, January 24th 2024, 1:04:07 pm
-date modified: 2024-03-11
+date modified: Monday, November 16th 2026, 3:41:18 pm
 date: 2024-02-07
 ---
 

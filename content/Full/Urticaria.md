@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Urticaria
 date created: Saturday, December 16th 2023, 2:17:10 pm
-date modified: Wednesday, February 4th 2026, 11:28:05 am
+date modified: Monday, November 9th 2026, 3:04:44 pm
 date: 2024-01-11
 ---
 aka hives. Generalised superficial swelling of the skin. 
@@ -33,6 +33,6 @@ Can be with or without a trigger. Triggers can be
 
 ## Management
 
-1. Non-sedating [[Pearls/Anti-histamines|Anti-histamines]] - loratadine or cetirizine
+1. Non-sedating [[Pearls/Anti-histamines|Anti-histamines]] - loratadine or cetirizine up to QDS
 2. Sedating [[Pearls/Anti-histamines|Anti-histamines]] - chlorphenamine
 3. Prednisolone for severe/resistant episodes 

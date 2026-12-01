@@ -1,7 +1,7 @@
 ---
 title: DVLA Notifiable Conditions
 date created: Monday, October 6th 2025, 9:47:04 am
-date modified: Wednesday, May 20th 2026, 12:04:18 pm
+date modified: Thursday, November 26th 2026, 12:05:31 pm
 tags: [Neurology, Endocrinology, Cardiovascular, Psychiatry]
 ---
 
@@ -16,6 +16,7 @@ Patients need to notify the DVLA themselves, but if they refuse to do so doctors
 | **HF (Heart Failure)**               | NYHA class 4 can't drive                   | EF <40% or NYHF 3                                |
 | **AF (Atrial Fibrillation)**         | Only if incapacitating                     | Stop; notify DVLA                                |
 | **Diabetes**                         | Multiple hypoglycaemia; regular BM testing | Main risks around hypoglycaemia, insulin, vision |
+| **Schizophrenia**                    | Stable for 3 months                        |                                                  |
 
 ## Neurology
 

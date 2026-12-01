@@ -1,7 +1,7 @@
 ---
-title: "Levodopa"
-date created: 2024-04-09 20:43:50.85928+01
-date modified: 2024-04-09 20:43:50.863767+01
+title: Levodopa
+date created: Tuesday, November 25th 2025, 8:19:51 pm
+date modified: Wednesday, November 11th 2026, 11:45:29 am
 tags: ['Neurology', 'Drug']
 ---
 

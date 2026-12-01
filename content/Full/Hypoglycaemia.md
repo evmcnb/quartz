@@ -2,7 +2,7 @@
 tags: [Endocrinology]
 title: Hypoglycaemia
 date created: Thursday, January 11th 2024, 1:43:54 pm
-date modified: Thursday, May 14th 2026, 7:18:20 pm
+date modified: Wednesday, November 18th 2026, 4:29:02 pm
 date: 2024-01-11
 ---
 Commonest endocrine emergency. Acute state of **excess** insulin
@@ -99,8 +99,8 @@ Symptoms or signs of hypoglycaemia + $\downarrow$ plasma glucose + resolution of
 ## Management
 
 1. Quick acting carbohydrate - oral glucose 10-20g
-2. If the patient is unable to swallow with no access: IM/SC glucagon (**not in alcoholic liver disease patients**)
-3. IV 20% dextrose through a large vein, ~1ml/kg
+2. If the patient is unable to swallow **with no access**: IM/SC glucagon (**not in alcoholic liver disease patients**)
+3. IV 100 mL of 20% dextrose through a large vein, ~1ml/kg
 
 Recheck Blood Glucose: After 10-15 minutes, reassess blood glucose levels to ensure they have risen above 4.0 mmol/L.​
 

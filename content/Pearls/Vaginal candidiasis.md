@@ -2,7 +2,7 @@
 tags: [OBGYN]
 title: Vaginal candidiasis
 date: 2023-09-27
-date modified: Saturday, May 2nd 2026, 10:09:12 am
+date modified: Sunday, November 22nd 2026, 1:54:32 pm
 aliases: [Vaginal thrush]
 date created: Friday, January 2nd 2026, 12:23:12 pm
 ---

@@ -2,7 +2,7 @@
 tags: [Respiratory]
 title: pneumothorax
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, May 29th 2026, 5:17:11 pm
+date modified: Wednesday, November 11th 2026, 9:42:59 am
 aliases: [Pneumothorax]
 date: 2024-01-14
 ---
@@ -67,6 +67,12 @@ The pneumothorax needs to be large enough (or positioned) to safely decompress:
 - Any size on CT which can be safely assessed
 
 **Chest drain** if high risk features are present (daily review as an inpatient, remove drain when resolved)
+
+#### Pleurodesis
+
+Sticking the pleura back together. 
+- First episode in high risk patients
+- Second episode in low risk patients 
 
 ### Tension pneumothorax
 

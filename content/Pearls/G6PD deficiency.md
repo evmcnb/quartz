@@ -2,7 +2,7 @@
 tags: [Respiratory, Genetics, Haematology]
 title: G6PD deficiency
 date: 2023-09-27
-date modified: Tuesday, January 27th 2026, 5:23:18 pm
+date modified: Saturday, November 14th 2026, 12:01:31 pm
 date created: Friday, October 31st 2025, 12:45:52 pm
 ---
 

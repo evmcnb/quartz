@@ -2,13 +2,15 @@
 tags: [Psychiatry]
 title: Bipolar disorder
 date: 2024-01-19
-date modified: Saturday, May 2nd 2026, 11:46:37 am
+date modified: Monday, November 16th 2026, 2:39:43 pm
 date created: Tuesday, November 25th 2025, 8:19:45 pm
 ---
 
 Recurrent episodes of mania/hypomania then depression. Two types of bipolar disorder recognised:
-- Type 1: at least one manic episode (major depressive episode **not** required) 
-- Type 2: at least one hypomanic episode **AND** at least one major depressive episode
+- Type 1: at least one manic episode ($\geq$ 7 days) (major depressive episode **not** required) 
+- Type 2: at least one hypomanic episode ($\geq$ 4 days) **AND** at least one major depressive episode
+
+Cyclothermia, fluctuating sub-threshold episodes over at least 2 years 
 
 Typically develops in the late teen years. 
 

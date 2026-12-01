@@ -1,14 +1,15 @@
 ---
 title: Fever in the returning traveller
-date created: Monday, February 26th 2024, 05:31:19 PM
-date modified: Friday, March 20th 2026, 11:16:12 am
+date created: Tuesday, November 25th 2025, 8:19:55 pm
+date modified: Tuesday, November 17th 2026, 4:17:57 pm
 tags: ['InfectiousDisease']
 ---
+Anyone returning with fever within 21 days of a high risk country gets isolated and a call to ID. 
+
 Bloody diarrhea in returning traveler 
 - Salmonella
 - E coli 
 - Shigella 
-
 
 | Area of travel                           | Common                                           | Occasional                                                                            | Rare but don't miss                                                |
 | ---------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |

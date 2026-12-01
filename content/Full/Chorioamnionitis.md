@@ -2,7 +2,7 @@
 tags: [OBGYN, Acute]
 title: Chorioamnionitis
 date:
-date modified: Monday, January 5th 2026, 1:29:48 pm
+date modified: Saturday, November 14th 2026, 12:21:47 pm
 date created: Tuesday, December 30th 2025, 4:33:56 pm
 ---
 An infection of the chorioamniotic membranes and amniotic fluid
@@ -59,7 +59,7 @@ Senior involvement early - recognition and management is essential:
 
 ![[Full/Sepsis#BUFALO|Sepsis]]
 
-**Continuous** maternal and fetal monitoring is required. Early delivery may be indicated
+**Continuous** maternal and fetal monitoring is required. Early delivery may be indicated via **induction of labour**
 
 Follow local guidelines when choosing antibiotics - very broad spectrum needed:
 - Tazocin + gentamicin

@@ -2,7 +2,7 @@
 tags: [Orthopaedics]
 title: Fractures
 date: 2023-09-27
-date modified: Saturday, November 7th 2026, 12:51:41 pm
+date modified: Wednesday, November 18th 2026, 5:59:11 pm
 date created: Sunday, October 11th 2026, 5:14:52 pm
 ---
 A compound fracture is when the skin is broken and the broken bone is exposed to the air. The broken bone can puncture through the skin.
@@ -58,7 +58,9 @@ Scaphoid fractures are the commonest carpal fractures.
 - Ulnar deviation AP needed for visualization of scaphoid
 
 
-Immobilization of scaphoid fractures difficult. Undisplaced fractures of the scaphoid waist **cast for 6-8 weeks**. Anything else requires surgical fixation
+Immobilization of scaphoid fractures difficult. Undisplaced fractures of the scaphoid waist **cast for 6-8 weeks**. Anything else requires surgical fixation.
+
+Suspected scaphoid fractures should be managed with immobilisation using a Futuro splint or standard below-elbow backslab before specialist review
 
 |                                                             |                                                        |
 | ----------------------------------------------------------- | ------------------------------------------------------ |

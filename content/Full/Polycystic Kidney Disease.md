@@ -2,7 +2,7 @@
 tags: [Nephrology]
 title: Polycystic Kidney Disease
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, May 29th 2026, 3:01:58 pm
+date modified: Thursday, November 12th 2026, 11:02:16 am
 date: 2023-11-12
 ---
 
@@ -43,7 +43,7 @@ Polycystic kidney disease is an inherited condition that causes small fluid-fill
 - Liver cysts (leading to hepatomegaly) most common
 - Cerebral aneurysms $\rightarrow$ sub-arachnoid haem
 - Hepatic, splenic, pancreatic, ovarian and prostatic cysts
-- Mitral regurgitation
+- Mitral regurgitation due to **mitral valve prolapse**
 - Colonic diverticula
 
 ## Signs

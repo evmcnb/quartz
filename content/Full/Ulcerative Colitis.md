@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Ulcerative Colitis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Sunday, November 8th 2026, 12:36:21 pm
+date modified: Thursday, November 26th 2026, 10:44:56 am
 date: 2023-09-18
 ---
 
@@ -114,7 +114,6 @@ Severity can be determined by the **TRUE**love and Witts' severity index:
 Treated in hospital
 - IV steroids (hydrocortisone) - 1st line
 - IV ciclosporin if steroids contraindicated or no improvement after 72 hours
-- Infliximab
 - Surgery last resort if unresponsive to optimal medical therapy
 
 #### Maintaining Remission

@@ -2,12 +2,12 @@
 tags: [Dermatology]
 title: Cellulitis
 date created: Thursday, November 30th 2023, 12:35:16 pm
-date modified: Sunday, September 13th 2026, 3:34:13 pm
+date modified: Saturday, November 21st 2026, 4:18:45 pm
 date: 2024-01-14
 ---
 Cellulitis is a common bacterial skin infection that affects the deeper layers of the skin and the subcutaneous tissues. It typically occurs when bacteria enter the skin through a break or crack, causing redness, swelling, and pain. Cellulitis can occur anywhere on the body and may spread rapidly if left untreated.
 
-Ludwig's [[Full/Angina]] - cellulitis of the submandibular space (often after dental procedures)
+[[Ludwig's Angina]] - cellulitis of the submandibular space (often after dental procedures)
 
 ## Causes/Factors
 
@@ -37,8 +37,13 @@ Diagnosing Cellulitis is primarily based on clinical evaluation, but additional 
 ## Management
 
 - Elevate affected limb
-- Antibiotics (PO/IV dependant on severity) - commonly [[Pearls/Amoxicillin|Amoxicillin]] / ben pen + flucloxacillin. If penicillin allergic - [[Pearls/Clindamycin|Clindamycin]] and ceftriaxone. 10 day course PO but up to 14 days IV if systemic. 
+
+1. oral flucloxacillin - mild/moderate
+2. oral clarithromycin, erythromycin (in pregnancy) 
+3. oral doxycycline 
+
 - Erythromycin in pregnancy if penicillin allergic
+- Severe cellulitis should be treated with co-amoxiclav, cefuroxime, clindamycin or ceftriaxone + surgical consultation for ? [[Pearls/Necrotising fasciitis|Necrotising fasciitis]]
  
 ## Complications/red Flags
 

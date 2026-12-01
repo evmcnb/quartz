@@ -1,10 +1,9 @@
 ---
-tags:
-  - Ophthalmology
-  - Incomplete
+tags: [Ophthalmology, Incomplete]
 title: Vitreous detachment
 date: 2024-02-09
-date modified: 2024-04-21
+date modified: Monday, November 16th 2026, 3:37:11 pm
+date created: Tuesday, November 25th 2025, 8:19:48 pm
 ---
 With age the vitreous gets less jelly-like and more firm - loss of fluid, pulls the vitreous off the posterior wall 
 ![[z_attachments/Pasted image 20240416103155.png]]
@@ -23,6 +22,8 @@ With age the vitreous gets less jelly-like and more firm - loss of fluid, pulls 
 - Painless
 
 ## Signs
+
+- ring of blood on fundoscopy
 
 ## Investigations
 

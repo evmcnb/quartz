@@ -2,7 +2,7 @@
 title: Otitis media
 tags: [Dermatology, Paediatrics]
 date: 2023-09-27
-date modified: Saturday, November 7th 2026, 2:21:59 pm
+date modified: Monday, November 9th 2026, 4:48:19 pm
 date created: Friday, February 6th 2026, 1:47:15 pm
 ---
 
@@ -15,7 +15,7 @@ date created: Friday, February 6th 2026, 1:47:15 pm
 
 Glue ear describes otitis media with an effusion. It is common. Hearing loss is usually the presenting feature. Usually treated conservatively and resolves without treatment within 3 months. 
 - AOM = infection of middle ear  
-- OME = negative pressu*re leading to fluid build up (glue) usually caused by eustachian tube dysfunction. You tend to get a retracted tympanic membrane with OME.*
+- OME = negative pressure leading to fluid build up (glue) usually caused by eustachian tube dysfunction. You tend to get a retracted tympanic membrane with OME.
 
 ## Causes/Factors
 
@@ -31,6 +31,8 @@ Uncomplicated
 - Absence of severe systemic symptoms
 - Temp <39
 - No ear discharge
+
+Common history of worsening pain until sudden relief (when the TM is ruptured)
 
 Complicated
 
@@ -60,7 +62,7 @@ Generally a self-limiting condition that does not require antibiotics. Parents s
 
 If an antibiotic is given:
 - amoxicillin 500mg TDS 5-7 days is 1st line. 
-- Eerythromycin or clarithromycin 2nd line.
+- Erythromycin or clarithromycin 2nd line.
 
 
 > [!warning] Criteria for immediate antibiotic prescription
@@ -79,7 +81,9 @@ For children a surgical option may be grommets and myringotomy
 
 ###### Mastoiditis
 
+Middle ear connects directly to the mastoid air cells. 
 - Most common complication - inflammation of the mastoid [[Pearls/Bone|Bone]] and air cells
 - **CT scan always required**
 - Analgesia, IV antibiotics +/- mastoidectomy
 - Risks [[Full/Meningitis|Meningitis]] if left untreated
+- Differentiate from a post-auricular lymph node from severity of features - not playing, loss of posterior sulcus, essentially sepsis

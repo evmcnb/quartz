@@ -2,7 +2,7 @@
 tags: [Urology]
 title: Urolithiasis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Sunday, November 8th 2026, 4:34:15 pm
+date modified: Saturday, November 21st 2026, 4:39:23 pm
 aliases: [Kidney stones, Renal colic]
 date: 2023-11-27
 ---
@@ -27,6 +27,7 @@ Stones forming in the lumen of the urinary tract, anywhere from renal calyx $\ri
 - Cystine 1% - raised cystine eg congenital cystinuria
 - Struvite 15% - raised pH of urine so magnesium ammonium phosphate salts precipitate out
 
+
 ## Causes/Factors
 
 - Raised associated mineral
@@ -38,6 +39,10 @@ Stones forming in the lumen of the urinary tract, anywhere from renal calyx $\ri
 - Stagnant urine
 
 Leads to soluble material to precipitate out
+
+
+Chemotherapy and cell death can increase uric acid levels. In this acute setting the uric acid stones are unlikely to be coated with calcium and will therefore be radiolucent.
+
 
 ![|575](z_attachments/575.png)
 
@@ -107,3 +112,6 @@ Uric acid stones
 
 - allopurinol
 - urinary alkalinization e.g. oral bicarbonate
+
+
+_**Proteus mirabilis**_ infections (with staghorn calculi)

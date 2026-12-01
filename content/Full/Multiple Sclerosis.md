@@ -1,11 +1,9 @@
 ---
-tags:
-  - Rheumatology
-  - Neurology
-  - Incomplete
+tags: [Rheumatology, Neurology, Incomplete]
 title: Multiple Sclerosis
 date: 2024-11-06
-date modified: 2024-11-06
+date modified: Thursday, November 12th 2026, 6:27:43 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
 ---
 Chronic progressive autoimmune demyelinating **CNS** condition
 - Only attacks the oligodendrocytes in the CNS
@@ -46,7 +44,7 @@ Breaks down into focal weakness and sensory symptoms:
 - Facial nerve palsy
 - Limb paralysis
 
-- Trigeminal neuralgia
+- [[Trigeminal neuralgia]]
 - Numbness
 - Paraesthesia 
 - Lhermitte's sign - electric shock sensation down the spine and into the limbs when flexing the neck 

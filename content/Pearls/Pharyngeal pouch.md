@@ -1,7 +1,7 @@
 ---
-title: "Pharyngeal pouch"
-date created: 2024-04-05 15:25:20.348568+01
-date modified: 2024-04-05 15:25:20.353953+01
+title: Pharyngeal pouch
+date created: Tuesday, November 25th 2025, 8:19:37 pm
+date modified: Wednesday, November 11th 2026, 4:17:44 pm
 tags: ['ENT', 'Gastroenterology']
 ---
 

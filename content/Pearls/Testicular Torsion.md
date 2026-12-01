@@ -1,7 +1,7 @@
 ---
 title: Testicular Torsion
 date created: Friday, February 28th 2025, 4:35:22 pm
-date modified: Monday, October 19th 2026, 5:49:45 pm
+date modified: Wednesday, November 18th 2026, 4:35:34 pm
 tags: ['Surgery', 'Urology']
 ---
 
@@ -30,10 +30,8 @@ Typical patient is teenage boy - but can occur at any age
 A scrotal USS can confirm the diagnosis and can show the **whirlpool sign**- spiral appearance to the spermatic cord and blood vessels. Any delay in treatment is not recommended however.
 
 
-
-
 * Nil by mouth in preparation for surgery
 * Analgesia
 * Senior urology assessment
 * Surgical exploration of scrotum
-* Orchiopexy or orchidectomy
+- **Bilateral orchidoplexy** - fixation of both testes to prevent torsion of the other testes

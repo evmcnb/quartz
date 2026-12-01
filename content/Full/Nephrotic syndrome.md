@@ -2,21 +2,19 @@
 tags: [Nephrology]
 title: Nephrotic syndrome
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, December 16th 2025, 4:55:46 pm
+date modified: Thursday, November 19th 2026, 6:07:42 pm
 date: 2023-09-18
 ---
 
 
 > [!success] Classic triad:
 > Nephrotic syndrome is classically defined as a triad of:
-> - Proteinuria (more than 3+ on dipstick)
+> - Proteinuria (more than 3+ on dipstick aka >3g per day over 24 hours, ACR >200)
 > - Hypoalbuminaemia (< 25 g/L)
 > - Oedema (face, legs or generalised)
 > In children peak incidence of 2-5 years. Around 80% of cases are due to [[Full/Minimal change disease|Minimal change disease]]   
 
-
-
-
+plus apparently hyperlipidaemia 
 
 Loss of protein in urine
 ![](z_attachments/VAfMaKP.png)
@@ -29,8 +27,8 @@ GBM has negative charge to repel proteins
 
 **Primary**
 - **[[Full/Minimal change disease]]** - most common cause in children. Usually idiopathic and treated with steroids
-- Membranous nephropathy
-- Focal Segmental Glomerulosclerosis - most common cause in adults
+- Membranous nephropathy -  most common cause in adults.
+- Focal Segmental Glomerulosclerosis - ACEi, statins, SGLT2i, steroids $\pm$ immunosuppression
 
 **Secondary**
 - [[Full/Diabetes Mellitus]]
@@ -88,7 +86,7 @@ Specific to minimal change:
 
 ## Complications/red Flags
 
-- Thrombosis - due to loss of blood blotting proteins
+- Thrombosis - due to loss of anti-thrombin III blood blotting proteins
 - High blood cholesterol and elevated blood triglycerides - live makes more albumin along with cholesterol and triglycerides
 - Poor nutrition - loss of blood protein
 - High BP

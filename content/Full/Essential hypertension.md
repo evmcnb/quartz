@@ -2,7 +2,7 @@
 tags: [Cardiovascular]
 title: Essential hypertension
 date created: Tuesday, October 17th 2023, 4:07:47 pm
-date modified: Tuesday, June 2nd 2026, 10:08:14 pm
+date modified: Thursday, November 19th 2026, 7:23:40 pm
 aliases: [hypertension, Hypertension]
 date: 2024-01-14
 ---
@@ -21,7 +21,7 @@ _Secondary_ hypertension can be due to **ROPED**:
 - **R**enal diseases which causes an imbalance in RAAS hormones. 
 - [[Full/Obesity]] 
 - [[Full/Pregnancy]]
-- **E**ndocrine diseases: [[Full/Cushing's Syndrome]], [[Pearls/Conn's syndrome|Conn's syndrome]], etc
+- **E**ndocrine diseases: [[Full/Cushing's Syndrome]], [[Pearls/Hyperaldosteronism|Hyperaldosteronism]], etc
 	- **D**rugs
 ## Causes/Factors
 
@@ -41,7 +41,7 @@ _Secondary_ hypertension can be due to **ROPED**:
 - 24h BP monitoring 
 - Fasting glucose and cholesterol to check for CVD risk factors
 
-Clinic BP >=140/90 -> ABPM -> still raised? then medicate
+Clinic BP >=140/90 -> **ABPM** -> still raised? then medicate
 
 | **Stage**                | **Criteria**                                                                                    |
 | ------------------------ | ----------------------------------------------------------------------------------------------- |
@@ -70,6 +70,7 @@ Clinic BP >=140/90 -> ABPM -> still raised? then medicate
 
 ![[z_attachments/Pasted image 20231027164342.png]]
 
+Prefer ARBs for black African-Caribbean patients over ACEi.
 
 ### Medication Counselling 
 

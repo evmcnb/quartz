@@ -1,8 +1,9 @@
 ---
-tags: 
+tags: []
 title: Corneal abrasion
 date: 2024-02-09
-date modified: 2024-04-21
+date modified: Tuesday, November 10th 2026, 11:51:54 am
+date created: Tuesday, November 25th 2025, 8:19:47 pm
 ---
 Epithelial defect/scratch to the eye. Risk of transforming into [[Full/Infective Keratitis]]
 ## Causes/Factors
@@ -21,8 +22,9 @@ Epithelial defect/scratch to the eye. Risk of transforming into [[Full/Infective
 
 ## Management
 
-- Chloramphenicol and lubricating drops
+- Chloramphenicol (topical abx) and lubricating drops
 - Safety netting
+- Routine optometry follow-up
 
 ## Complications/red Flags
 

@@ -1,7 +1,7 @@
 ---
 title: Ovarian Tumours
 date created: Sunday, January 21th 2024, 12:45:50 PM
-date modified: Wednesday, June 3rd 2026, 12:06:00 pm
+date modified: Saturday, November 14th 2026, 12:16:58 pm
 tags: [Oncology, OBGYN]
 aliases: [Ovarian cysts, Ovarian cancer]
 ---
@@ -41,7 +41,7 @@ Complex (multi-loculated) ovarian cysts should be biopsied to exclude malignancy
 ##### Epithelial Cell Tumours
 
 Epithelial cell tumours (tumours arising from the **_epithelial cells_** of the ovary) are the most common type. Subtypes of epithelial cell tumours include:
-- Serous tumours (the most common)
+- Serous carcinoma (the **most common**)
 - Endometrioid carcinomas
 - Clear cell tumours
 - Mucinous tumours

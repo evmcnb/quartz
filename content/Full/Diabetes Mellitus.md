@@ -2,7 +2,7 @@
 tags: [Endocrinology]
 title: Diabetes Mellitus
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Saturday, November 7th 2026, 4:30:18 pm
+date modified: Saturday, November 14th 2026, 11:51:18 am
 date: 2024-01-14
 ---
 
@@ -215,6 +215,7 @@ Rare but potentially fatal complication. **Relative** insulin deficiency - enoug
 
 - Presentation: polyuria + polydipsia, weight loss, dehydration, tachycardia, hypotension, confusion, significantly raised serum osmolarity (> 320 mosmol/kg)
 - Medical emergency - escalate. **Treat with IV fluids**
+- Monitor with [[Pearls/Serum Osmolality|Serum Osmolality]]
 
 
 

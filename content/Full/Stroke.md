@@ -2,7 +2,7 @@
 tags: [Neurology, Cardiovascular]
 title: Stroke
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Thursday, May 14th 2026, 8:05:58 pm
+date modified: Sunday, November 29th 2026, 1:11:20 pm
 date: Thursday, October 2nd 2025, 5:42:00 pm
 ---
 
@@ -142,9 +142,9 @@ Blood pressure should be lowered to 185/110 mmHg before thrombolysis.
 - Anticoagulation (AF), start after 14 days (Chad2Vasc2 score vs ORBIT - no guidelines just clinical judgement)
 - 80mg atorvastatin, if cholesterol >3.5 mmol/L (delay 48h if needed)
 
-| **Stroke Severity**           | **Immediate Acute Phase(Upon exclusion of haemorrhage via imaging)** | **Short-Term Acute Management (Initial high-risk window)**     | **Long-Term Secondary Prevention (Maintenance phase)** |
-| ----------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------ |
-| **Moderate to Severe Stroke** | **Aspirin**<br>_(300 mg loading dose)_                               | **Aspirin**<br>_(300 mg daily for 14 days or until discharge)_ | **Clopidogrel**<br>_(75 mg once daily)_                |
+| **Stroke Severity**           | **Immediate Acute Phase(Upon exclusion of haemorrhage via imaging)** | **Short-Term Acute Management (Initial high-risk window)**      | **Long-Term Secondary Prevention (Maintenance phase)** |
+| ----------------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------ |
+| **Moderate to Severe Stroke** | **Aspirin**<br>_(300 mg loading dose)_                               | **Aspirin**<br>_(300 mg dailOy for 14 days or until discharge)_ | **Clopidogrel**<br>_(75 mg once daily)_                |
 
 Carotid endarterectomy is recommend if the patient has suffered a stroke or TIA in the carotid territory and is not severely disabled  
 - should only be considered if the stenosis > 50% according to North American Symptomatic Carotid Endarterectomy Trial (NASCET) criteria (& symptomatic?)

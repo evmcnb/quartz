@@ -2,7 +2,7 @@
 tags: [Respiratory]
 title: pneumonia
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, June 2nd 2026, 3:40:03 pm
+date modified: Wednesday, November 11th 2026, 9:28:18 am
 aliases: [Pneumonia]
 date: 2024-01-14
 ---
@@ -56,9 +56,9 @@ Need to use clinical judgement as where the best place of management is, just a 
 
 0-1 - low risk home management - 500mg amoxicillin TDS for 5 days
 
-2 - intermediate risk - short in-patient stay + dual abx therapy
+2 - intermediate risk - short in-patient stay + PO amoxicillin + claritromycin 
 
-$\geq$ 3 - high risk - severe pneumonia
+$\geq$ 3 - high risk - severe pneumonia IV co-amoxiclav + IV clarithromycin
 
 #### Risk of death with CURB-65
 

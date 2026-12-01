@@ -2,7 +2,7 @@
 tags: [Oncology, OBGYN]
 title: Cervical Cancer
 date: 
-date modified: Friday, May 22nd 2026, 6:05:36 pm
+date modified: Sunday, November 22nd 2026, 1:06:01 pm
 date created: Monday, September 22nd 2025, 5:08:59 pm
 ---
 Cancer of the cervix tends to affect younger women, peaking in the reproductive years.
@@ -70,7 +70,7 @@ There are some notable exceptions to the program:
 - Women over 65 may request a smear if they have not had one since aged 50
 - Women with previous CIN may require additional tests (e.g. test of cure after treatment)
 - Certain groups of immunocompromised women may have additional screening (e.g. women on dialysis, cytotoxic drugs or undergoing an organ transplant)
-- Pregnant women due a routine smear should wait until **12 weeks post-partum**
+- Pregnant women due a routine smear should wait until **3 months post-partum**
 - After a LLETZ, a follow up smear is scheduled for **6 months**
 
 ## Management

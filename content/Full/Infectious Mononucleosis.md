@@ -2,7 +2,7 @@
 tags: [Respiratory, InfectiousDisease]
 title: Infectious Mononucleosis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, March 20th 2026, 11:07:49 am
+date modified: Tuesday, November 17th 2026, 2:48:05 pm
 date: 2023-09-18
 ---
 
@@ -49,9 +49,8 @@ Spread through saliva caused almost exclusively from EBV
 ## Management
 
 1. **Rest:** Usually self limiting
-2. **Avoiding Contact Sports:** To prevent risk of splenic rupture due to enlarged spleen.
-3. **Avoiding Alcohol:** To avoid additional strain on the liver.
-4. **Avoid contact sports** for 4 weeks to reduce risk of splenic rupture
+2. **Avoiding Alcohol:** To avoid additional strain on the liver.
+3. **Avoid contact sports** for 4 weeks to reduce risk of splenic rupture
 
 ## Complications/red Flags
 

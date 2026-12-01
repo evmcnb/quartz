@@ -1,7 +1,7 @@
 ---
 title: Anaphylactic shock
-date created: Monday, February 26th 2024, 05:06:49 PM
-date modified: Tuesday, June 2nd 2026, 3:24:24 pm
+date created: Tuesday, November 25th 2025, 8:20:15 pm
+date modified: Wednesday, November 11th 2026, 11:53:40 am
 tags: ['Acute']
 ---
 

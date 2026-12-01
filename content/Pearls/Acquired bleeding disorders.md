@@ -1,7 +1,7 @@
 ---
 title: Acquired bleeding disorders
-date created: Sunday, January 21th 2024, 01:15:15 PM
-date modified: Monday, June 1st 2026, 6:38:24 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Thursday, November 19th 2026, 10:57:25 am
 tags: ['Haematology']
 ---
 

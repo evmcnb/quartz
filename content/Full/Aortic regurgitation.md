@@ -2,10 +2,10 @@
 tags: [Cardiovascular]
 title: Aortic regurgitation
 date created: Sunday, November 12th 2023, 5:54:55 pm
-date modified: Friday, October 30th 2026, 3:19:16 pm
+date modified: Wednesday, November 11th 2026, 11:21:03 am
 date: 2023-11-12
 ---
-
+**
 Inadequate closure of the aortic valve during diastole that allows for reverse blood flow through the aortic valve - putting increases load on the left ventricle
  
 

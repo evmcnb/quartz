@@ -2,7 +2,7 @@
 tags: [Psychiatry]
 title: Antidepressants
 date: 2023-09-27
-date modified: Thursday, May 28th 2026, 2:26:54 pm
+date modified: Monday, November 16th 2026, 2:35:45 pm
 date created: Monday, March 30th 2026, 2:49:33 pm
 ---
 Main types are:
@@ -16,7 +16,7 @@ Main types are:
 > Following the start of antidepressant therapy, patients should be reviewed by a doctor after **2 weeks**.
 > 
 > Patients under the age of 25 or at increased risk of suicide, should be reviewed after **1 week**
-> 
+> chlorpromazine
 > If a patient makes a good response to antidepressant therapy, they should continue on treatment for at least 6 months after remission as this reduces the risk of relapse.
 
 Given in the morning as usually alerting drug rather than sedating

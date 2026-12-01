@@ -1,8 +1,8 @@
 ---
-tags: []
+tags: [Dermatology]
 title: Erythroderma
-date: 
-date modified: Sunday, November 8th 2026, 12:53:53 pm
+date:
+date modified: Monday, November 9th 2026, 2:33:57 pm
 date created: Sunday, November 8th 2026, 12:46:02 pm
 ---
 Inflamed red skin covering >90% of the body surface area. Usually with scaling. **Dermatological emergency** because widespread skin failure disrupts temperature control, fluid balance and skin's barrier against infection 
@@ -38,7 +38,7 @@ Inflamed red skin covering >90% of the body surface area. Usually with scaling. 
     - Strict **fluid balance chart**, fluids and electrolyte replacement
     - Nutritional support with a high-protein diet
 2. **Skin care**
-    - Frequent, generous **emollients** (e.g. 50:50 white soft paraffin/liquid paraffin)
+    - Frequent, generous **emollients** (e.g. 50:50 white soft paraffin/liquid paraffin) as skin barrier is broken 
     - Wet wraps
     - Mild to moderate **topical steroids**
     - Sedating antihistamines for itch

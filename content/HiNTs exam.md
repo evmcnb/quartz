@@ -2,7 +2,7 @@
 tags: [ENT, OSCE, Examination]
 title: HiNTs exam
 date: ""
-date modified: Saturday, October 17th 2026, 6:21:38 pm
+date modified: Monday, November 16th 2026, 3:58:18 pm
 date created: Saturday, October 17th 2026, 5:17:02 pm
 ---
 
@@ -37,6 +37,7 @@ date created: Saturday, October 17th 2026, 5:17:02 pm
 3. Turn the patient's head 10-20 degrees to each side rapidly and then back to the mid-point
 
 ![[z_attachments/Pasted image 20261017172721.png]]
+
 A positive test move with the head then saccade rapidly back to the point of fixation. Indicates a disruption to the vestibulo-ocular reflex. Patients will also have difficulty fixating on the clinician’s nose
 
 If there is a **corrective saccade** (a positive head-impulse test) this is **reassuring** that the pathology is most likely a problem with the **vestibulocochlear nerve** on the ipsilateral side – that is, it is **peripheral** and not central.
@@ -47,6 +48,9 @@ If negative with symptoms, supportive of a central cause
 
 1. Observe the patient's primary gaze while they look straight ahead
 2. Then ask the patient to look left and right without fixating on any object
+
+Horizontal is the same direction regardless of gaze.
+Direction changing beats left when looking left and right when looking right  
 
 Unidirectional and horizontal indicates a peripheral cause (including rotary? for [[Full/Benign Paroxysmal Positional Vertigo|Benign Paroxysmal Positional Vertigo]]). Horizontal with direction change or torsional indicates central  
 

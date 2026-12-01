@@ -2,7 +2,7 @@
 tags: [InfectiousDisease]
 title: HIV
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Monday, June 1st 2026, 11:19:52 am
+date modified: Thursday, November 12th 2026, 10:02:48 am
 date: 2023-09-18
 ---
 #### Stages
@@ -64,8 +64,6 @@ Check compliance with ART as these shouldn't occur otherwise
 - Cryptosporidiosis
 
 
-
-
 #### Preventing transmission to infants
 
 The mothers viral load will determine the mode of delivery. 
@@ -79,3 +77,10 @@ The mothers viral load will determine the mode of delivery.
 Prophylaxis can be given to the baby depending on the viral load too. 
 
 HIV can be transmitted during breastfeeding, thus safest option is to avoid 
+
+
+#### HIV associated nephropathy
+
+- Causes collapsing Focal segmental glomerulosclerosis - scarring and damage to the glomeruli and renal podocytes develop
+- Most important to restart HIV anti-retrovirals 
+- ACEi/ARB may be a useful adjunct 

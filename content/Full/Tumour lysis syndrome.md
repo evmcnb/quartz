@@ -2,7 +2,7 @@
 tags: [Oncology, Acute]
 title: Tumour lysis syndrome
 date: 
-date modified: Wednesday, May 20th 2026, 10:40:58 am
+date modified: Thursday, November 19th 2026, 4:03:38 pm
 date created: Monday, September 22nd 2025, 10:02:37 pm
 ---
 Oncological emergency due to turnover of high cell mass malignancies resulting in severe metabolic derangement. Usually in aggressive malignancies 
@@ -21,7 +21,7 @@ Prevent with hydration and uricolytics eg rasburicase, allpurinol
 
 - Poorly differentiated lymphomas - e.g. [[Burkitt lymphoma]] and [[Non-Hodgkin lymphoma]]s
 - Leukaemia - [[Pearls/Acute myeloid leukaemia|Acute myeloid leukaemia]], [[Pearls/Chronic myeloid leukaemia|Chronic myeloid leukaemia]] and [[Pearls/Acute lymphoblastic leukaemia|Acute lymphoblastic leukaemia]] 
--Some fast-growing solid tumours - [[Pearls/Liver Tumours|hepatocellular carcinoma]], [[Full/Testicular Cancer]], [[Full/Lung Tumours|small cell lung cancer]], [[Full/Breast carcinoma|Breast carcinoma]], and neuroblastoma
+- Some fast-growing solid tumours - [[Pearls/Liver Tumours|hepatocellular carcinoma]], [[Full/Testicular Cancer]], [[Full/Lung Tumours|small cell lung cancer]], [[Full/Breast carcinoma|Breast carcinoma]], and neuroblastoma
 
 
 ## Presentation
@@ -35,6 +35,8 @@ Prevent with hydration and uricolytics eg rasburicase, allpurinol
 - Syncope
 - Chest pain
 - Palpitations
+
+Tumour breaks down rapidly releasing potassium, urate, and phosphate. Phosphate binds to the calcium causing the hypocalcaemia. 
 
 **Electrolytes**
 - Hyperkalaemia

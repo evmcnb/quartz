@@ -1,7 +1,7 @@
 ---
 title: Rheumatic Fever
-date created: Sunday, January 21th 2024, 01:23:42 PM
-date modified: 2024-01-21 13:23:42.690146+00
+date created: Tuesday, November 25th 2025, 8:19:37 pm
+date modified: Wednesday, November 11th 2026, 11:37:54 am
 tags: ['Cardiovascular']
 ---
 
@@ -19,7 +19,7 @@ Need a recent streptococcal infection plus 2 major or 1 major + 2 minor criteria
 **Major**
 - Erythema marginatum
 - Polyarthritis
-- Sydenham's chorea
+- **Sydenham's chorea** 
 - Carditis and valvulitis
 - Subcutaneous nodules
 

@@ -2,7 +2,7 @@
 tags: [Dermatology, Rheumatology]
 title: Psoriasis
 date created: Tuesday, January 2nd 2024, 3:56:27 pm
-date modified: Sunday, November 8th 2026, 1:00:33 pm
+date modified: Monday, November 16th 2026, 3:01:39 pm
 date: 2024-01-14
 ---
 Psoriasis is a chronic autoimmune skin disorder characterised by the buildup of skin cells, resulting in thick, scaly patches. It often involves redness, itching, and discomfort.
@@ -83,11 +83,19 @@ Based off clinical findings. Features of psoriasis include:
 3. 8-12wks pass, didn't work -> Start potent steroid BD, or start Coal tar OD/BD  
 4. Didn't work -> refer to derm (can do phototherapy, or methotrexate)
 
+If psoriasis on the face, flexural or genitals: emollient -> hydrocortisone
+
+If scalp just start with potent without vit D
 
 There are two products that contain both a potent steroid and vitamin D analogue that are commonly prescribed. These not licensed in children and will be guided by a specialist.
 - **_Dovobet_**
 - **_Enstilar_**
 
+
+Secondary care:
+- Phototherapy
+- Photochemortherpy
+- Systemic therapy 
 ## Complications/red Flags
 
 - **Cardiovascular Risks:** Patients with psoriasis may have an increased risk of cardiovascular diseases.

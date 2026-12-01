@@ -2,7 +2,7 @@
 tags: [Examination, MSK, OSCE, Incomplete]
 title: GALS Exam
 date created: Thursday, November 16th 2023, 6:08:10 pm
-date modified: Monday, March 2nd 2026, 4:38:05 pm
+date modified: Friday, November 13th 2026, 10:22:25 am
 date: 2023-11-22
 ---
 
@@ -120,7 +120,7 @@ Look for
 
 ## Spine 
 
-Flexion and shit from [[Full/Thoracic and Lumbar Spine Exam]]
+Flexion and stuff from [[Full/Thoracic and Lumbar Spine Exam]]
 
 **Ask patient to stand upright again**
 

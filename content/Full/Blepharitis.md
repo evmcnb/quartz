@@ -1,9 +1,8 @@
 ---
-tags:
-  - Ophthalmology
+tags: [Ophthalmology]
 title: Blepharitis
 date created: Wednesday, February 7th 2024, 12:26:58 pm
-date modified: 2024-03-11
+date modified: Tuesday, November 10th 2026, 11:10:30 am
 date: 2024-02-07
 ---
 

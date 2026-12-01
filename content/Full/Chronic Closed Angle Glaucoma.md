@@ -1,14 +1,13 @@
 ---
-tags:
-  - Ophthalmology
+tags: [Ophthalmology]
 title: Chronic Closed Angle Glaucoma
 date created: Thursday, January 25th 2024, 2:08:27 pm
-date modified: 2024-03-11
+date modified: Monday, November 9th 2026, 3:42:08 pm
 date: 2024-01-25
 ---
 ![[z_attachments/Pasted image 20240125141057.png]]
 
-Trabecular network has increased resistance so drainage is slower. 
+Trabecular network has increased resistance so drainage is slower. Cupped disc and VF loss is all that is required. 
 ## Causes/Factors
 
 - Increasing age
@@ -35,6 +34,14 @@ Both apply pressure to cornea and measure response/resistance
 - Slit lamp assessment for increased **cup-disk ratio** ([[Pearls/Glaucoma Pathophysiology|Glaucoma Pathophysiology]])
 - Visual field assessment for peripheral vision loss
 - Gonioscopy to assess angle between iris and cornea
+
+### Optic disc cupping
+
+On slit-lamp/fundoscopy. Raised with increased intraocular pressure.
+
+![[z_attachments/Pasted image 20261109152945.png]]
+
+
 
 ## Management
 

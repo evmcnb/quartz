@@ -2,7 +2,8 @@
 tags: [Gastroenterology, Acute]
 title: Variceal haemorrhage
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Saturday, November 21st 2026, 2:27:57 pm
+date created: Tuesday, April 28th 2026, 7:59:47 pm
 ---
 Patients with [[Pearls/Cirrhosis|Cirrhosis]] are at risk of developing [[Pearls/Portal hypertension]]. Oesophageal varices are a high risk complication due to rupture and uncontrolled bleeding
 

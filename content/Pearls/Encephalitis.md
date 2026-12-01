@@ -1,7 +1,7 @@
 ---
 title: Encephalitis
-date created: Friday, February 23th 2024, 02:01:10 PM
-date modified: Friday, May 29th 2026, 2:07:21 pm
+date created: Tuesday, November 25th 2025, 8:19:37 pm
+date modified: Saturday, November 21st 2026, 4:52:29 pm
 tags: ['Neurology']
 ---
 

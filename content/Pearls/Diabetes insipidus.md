@@ -1,13 +1,13 @@
 ---
 title: Diabetes insipidus
 date created: Sunday, September 13th 2026, 3:16:12 pm
-date modified: Sunday, September 13th 2026, 3:25:13 pm
+date modified: Monday, November 16th 2026, 2:20:38 pm
 tags: []
 date: 2023-09-27
 ---
 #### Cranial (central) DI - ADH deficiency
 Failure of ADH _production/secretion_ from the hypothalamus/posterior pituitary
-- Causes: idiopathic (often autoimmune), tumours (craniopharyngioma, pituitary adenoma, mets), trauma/neurosurgery, infiltration (sarcoidosis, Langerhans cell histiocytosis), infection, and inherited forms. 
+- Causes: idiopathic (often autoimmune), tumours (craniopharyngioma, pituitary adenoma, mets), trauma/neurosurgery, infiltration (sarcoidosis, Langerhans cellhistiocytosis), infection, and inherited forms, **alcohol bingeing**
 - **Responds to desmopressin.**
 
 #### Nephrogenic DI - ADH resistance
@@ -18,7 +18,11 @@ Kidney is _resistant_ to ADH despite normal/high levels.
 
 ## Investigations
 
-Confirm true polyuria (>3 L/day), exclude diabetes mellitus/hypercalcaemia/hypokalaemia. The **water deprivation test** followed by desmopressin distinguishes the types
+Confirm true polyuria (>3 L/day), exclude diabetes mellitus/hypercalcaemia/hypokalaemia. 
+
+The **water deprivation test** followed by desmopressin distinguishes the types
+
+**High** plasma osmolality and **low** urine osmolality
 
 
 ## Management

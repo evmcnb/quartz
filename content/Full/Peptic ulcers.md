@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Peptic ulcers
 date created: Friday, February 16th 2024, 3:21:32 pm
-date modified: Tuesday, May 19th 2026, 11:25:04 am
+date modified: Saturday, November 21st 2026, 3:32:40 pm
 date: 2024-02-16
 ---
  ![[z_attachments/Pasted image 20240216152202.png|475]]
@@ -56,6 +56,7 @@ Factors that disrupt the mucus barrier or increase stomach acid increase the ris
 - Proton pump inhibitor to reduce gastric acid secretion - lansoprazole 30mg, [[Pearls/Omeprazole|Omeprazole]] 20-40mg, etc 
 
 ## Complications/red Flags
-- Significant bleeding
+
+- Significant bleeding - most commonly from the gastroduodenal artery after erosion of a posterior duodenal ulcer
 - Perforation - acute abdo pain and peritonitis requiring urgent surgery 
 - Scarring and strictures - pyloric stenosis (early fullness after eating and upper abdo discomfort)

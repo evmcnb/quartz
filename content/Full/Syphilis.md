@@ -2,7 +2,7 @@
 tags: [InfectiousDisease, Neurology, OBGYN]
 title: Syphilis
 date: 
-date modified: Thursday, April 30th 2026, 12:45:04 pm
+date modified: Saturday, November 14th 2026, 12:53:43 pm
 date created: Wednesday, November 5th 2025, 2:59:43 pm
 ---
 
@@ -80,7 +80,7 @@ Negative non-treponemal test + positive treponemal test :
 ## Management
 
 Management  
-- intramuscular benzathine penicillin is the first-line management
+- intramuscular benzathine benzylpenicillin is the first-line management
 	- Primary, secondary and early latent: 2.4 MU IM single dose
 	- Late latent/tertiary: 2.4 MU IM weekly for 3 weeks
 - alternatives: doxycycline

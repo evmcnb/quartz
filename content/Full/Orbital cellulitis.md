@@ -2,7 +2,7 @@
 tags: [Ophthalmology, Acute]
 title: Orbital cellulitis
 date created: Wednesday, January 24th 2024, 1:38:01 pm
-date modified: Friday, October 23rd 2026, 1:44:18 pm
+date modified: Monday, November 9th 2026, 3:57:31 pm
 date: 2024-01-25
 ---
 Infection that involves the muscle and fat within the orbit - posterior to the orbital septum
@@ -56,7 +56,10 @@ Exam look for:
 
 ## Management
 
-- IV antibiotics 7-10 days - choice depends on local guidelines
+- Obs
+- Blood cultures & other bloods
+- Empirical IV antibiotics 7-10 days - choice depends on local guidelines
+- Early neuroimaging (CT/MR) if suspicion of orbital involvement (severe lid swelling, worsening VA despite abx)
 - Surgical drainage of pus if abscess seen on imaging 
 
 ## Complications/red Flags

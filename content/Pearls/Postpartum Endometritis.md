@@ -2,7 +2,7 @@
 tags: [OBGYN]
 title: Postpartum Endometritis
 date: 2023-09-27
-date modified: Friday, February 6th 2026, 3:49:35 pm
+date modified: Saturday, November 14th 2026, 12:04:33 pm
 date created: Wednesday, December 31st 2025, 12:14:25 pm
 ---
 
@@ -15,7 +15,7 @@ Inflammation usually caused by an infection. Occurs more commonly after a [[Pear
 - Fever
 - [[Full/Sepsis|Sepsis]]
 
-Need to be admitted if pyrexial
+Need to be admitted if pyrexial for IV abx
 
 Patients presenting with milder symptoms and no signs of sepsis can be treated in the community with oral broad-spectrum (e.g. co-amoxiclav) depending on risk of chlamydia and gonorrhoea. Worried most about Group A Strep - so need to cover that, but also gram -ve and anaerobes can be causative. 
 

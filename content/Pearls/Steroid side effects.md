@@ -1,7 +1,7 @@
 ---
 title: Steroid side effects
 date created: Wednesday, March 20th 2024, 10:04:27 AM
-date modified: Monday, December 1st 2025, 7:36:36 pm
+date modified: Sunday, November 22nd 2026, 11:46:04 am
 tags: ['Symptom', 'Drug']
 ---
 

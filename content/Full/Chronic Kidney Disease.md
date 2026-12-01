@@ -2,7 +2,7 @@
 tags: [Nephrology]
 title: Chronic Kidney Disease
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Wednesday, June 3rd 2026, 12:30:24 pm
+date modified: Saturday, November 14th 2026, 3:21:35 pm
 date: 2023-11-12
 ---
 
@@ -112,6 +112,8 @@ Considered in those with:
 - Sodium bicarbonate to treat metabolic acidosis
 - Correct iron deficiency before EPO for anaemia
 - Vitamin D, phosphate low diet +/- binders for bone disease
+	- In end stage renal failure Alfacalcidol is used for vitamin D replacement as it is already hydroxylised  
+	- Sevelamer for hyperphosphataemia 
 
 
 ## Complications/red Flags

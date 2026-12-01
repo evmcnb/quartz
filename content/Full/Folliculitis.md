@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Folliculitis
 date created: Thursday, December 21st 2023, 5:30:35 pm
-date modified: Sunday, November 8th 2026, 1:29:58 pm
+date modified: Monday, November 9th 2026, 2:40:20 pm
 date: 2024-01-11
 ---
 Folliculitis is a common skin condition that causes red bumps or pustules around hair follicles. Infections (bacterial, fungal, or viral) and factors like friction, shaving, or a weakened immune system contribute to its development.
@@ -30,4 +30,4 @@ Clinical examination and lesion culture help identify the infectious agent.
 - **Warm Compresses:** Relieve discomfort and promote drainage.
 - **Avoiding Irritants:** Preventive measures to reduce friction and trauma.
 
-**Complications/Red Flags** -  boils, [[Full/Cellulitis]], and scarring, especially with chronic cases.
+**Complications/Red Flags** -  boils, [[Full/Cellulitis]], and scarring, especially with chronic cases..

@@ -2,7 +2,7 @@
 tags: [Gastroenterology, ENT]
 title: Tonsillitis & Pharyngitis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Saturday, October 17th 2026, 6:13:17 pm
+date modified: Monday, November 16th 2026, 2:14:19 pm
 date: 2023-09-18
 ---
 
@@ -62,6 +62,7 @@ If needed:
 
 ### Tonsillectomy
 
+**7-5-3 rule:**
 The indications for tonsillectomy are controversial. NICE recommend that it should only be considered if the person meets **all** of the following: 
 - Sore throats are due to true tonsillitis (not recurrent URTI)
 - The person has 7 episodes per year for 1 year, 5 per year for 2 years or 3 per year for 3 years with no explanation of recurrence

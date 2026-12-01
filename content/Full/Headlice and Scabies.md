@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: "**Scabies**"
 date created: Saturday, December 23rd 2023, 1:48:19 pm
-date modified: Monday, March 30th 2026, 2:49:36 pm
+date modified: Thursday, November 19th 2026, 4:48:02 pm
 date: 2024-01-11
 aliases: ["**Scabies**"]
 linter-yaml-title-alias: "**Scabies**"
@@ -55,6 +55,7 @@ linter-yaml-title-alias: "**Scabies**"
 
 **Management:**
 
-- **Topical Scabicides:** Prescription creams to kill mites - permethrin or malathion
+- **Topical Scabicides:** Prescription creams to kill mites - 5% permethrin or oral ivermectin 
 - **Antihistamines:** Relieve itching
 - **Washing and Cleaning:** Laundering infested items.
+- Household contacts should have 2 rounds of permethrin as well at least 1 week apart. 

@@ -1,7 +1,7 @@
 ---
 title: Psoriasis
-date created: Sunday, January 21th 2024, 02:39:35 PM
-date modified: Monday, October 6th 2025, 12:25:57 pm
+date created: Tuesday, November 25th 2025, 8:20:12 pm
+date modified: Sunday, November 22nd 2026, 12:05:44 pm
 tags: ['Rheumatology', 'Dermatology']
 ---
 

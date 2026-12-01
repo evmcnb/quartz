@@ -1,7 +1,7 @@
 ---
 title: Blood transfusion
 date created: Sunday, January 21th 2024, 12:53:13 PM
-date modified: Thursday, May 28th 2026, 1:35:58 pm
+date modified: Thursday, November 19th 2026, 11:03:17 am
 tags: ['Haematology']
 ---
 Transfuse blood when **Hb <70** or **massive haemorrhage**.
@@ -19,8 +19,12 @@ Red Blood Cells
 
 Platelets
 
-* Stored at room temperature for up to 5 days - **higher risk of infection**
+* Stored at room temperature for up to 5 days - **highest risk of bacterial contamination**
 * Used to treat/prevent thrombocytopenia or platelet dysfunction
+* Platelet transfusion thresholds:
+	* <30 for those with with clinically significant bleeding
+	* < 100 for those with severe bleeding or critical bleeding
+	* < 10 for those with no active bleeding
 
 Fresh Frozen Plasma
 

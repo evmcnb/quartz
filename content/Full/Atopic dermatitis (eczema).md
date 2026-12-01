@@ -1,8 +1,8 @@
 ---
-tags: [Dermatology, Incomplete]
+tags: [Dermatology]
 title: Atopic dermatitis (eczema)
 date created: Wednesday, November 29th 2023, 1:00:52 pm
-date modified: Monday, June 1st 2026, 6:30:04 pm
+date modified: Monday, November 9th 2026, 2:55:57 pm
 date: 2024-03-11
 ---
 
@@ -38,7 +38,7 @@ Children: flexor surfaces
 ## Signs
 
 From itching
-Skin begins red & itchy $\rightarrow$ blister & peel $\rightarrow$ lichenified (leather like)
+Skin begins red & itchy $\rightarrow$ blister & peel $\rightarrow$ lichenified (leather like) especially in darker skin. 
 ## Diagnostic Tests
 
 - Clinical diagnosis - patch testing sometimes used to determine specific allergens
@@ -54,7 +54,7 @@ Systemic
 1. **Avoiding Triggers:** Identifying and avoiding allergens or irritants.
 2. **Antihistamines:** To alleviate itching.
 3. **Topical Calcineurin Inhibitors:** immunosuppressant
-4. **Phototherapy:** Controlled exposure to ultraviolet (UV) light.
+4. **Phototherapy:** Controlled exposure to ultraviolet (UV) light. Offered under dermatology. 3 times a week for 3 months
 
 ### Children
 

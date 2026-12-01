@@ -1,7 +1,7 @@
 ---
-title: "Lymphoma"
+title: Lymphoma
 date created: Sunday, January 21th 2024, 12:58:24 PM
-date modified: 2024-03-04 14:04:56.415107+00
+date modified: Monday, November 30th 2026, 6:31:49 pm
 tags: ['Oncology', 'Haematology']
 ---
 
@@ -24,5 +24,8 @@ B or T cell usually solid malignancy in a lymph node
 
 **Non-Hodkin's lymphoma**
 
-* Everything else - follicular lymphoma most common, t(14;18)
+- E.g. 
+* Everything else - follicular lymphoma most common, t(14;18), Burkitt lymphoma (C-myc gene translocation)
+* Irregular nucleus and a high mitotic rate
 * Risk factors of [[Full/HIV]], EBV, H. pylori, Hep B&C, pesticides and other carcinogens
+* Rituximab, cyclophosphamide, doxorubicin, vincristine, prednisolone (R-CHOP)

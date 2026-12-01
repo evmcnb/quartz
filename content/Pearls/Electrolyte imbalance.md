@@ -1,7 +1,7 @@
 ---
 title: Electrolyte imbalance
-date created: Sunday, January 21th 2024, 04:14:56 PM
-date modified: Tuesday, June 2nd 2026, 6:06:37 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Thursday, November 12th 2026, 11:03:28 am
 tags: ['Nephrology', 'Symptom', 'Endocrinology']
 ---
 
@@ -10,7 +10,7 @@ tags: ['Nephrology', 'Symptom', 'Endocrinology']
 | Electrolyte | Hypo-                                                                                                        | Hyper-                                                                       |
 | ----------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
 | Sodium      | **Range**: <133mmol/L                                                                                        | >146mmol/L                                                                   |
-|             | **Symptoms**: Confusion, seizures, nausea                                                                    | Agitatied, tachycardic/tachypneaic                                           |
+|             | **Symptoms**: Confusion, seizures, nausea                                                                    | Agitatied, tachycardic/tachypneaic,                                          |
 |             | **Management**: Correct underlying cause, hypertonic saline slowly (to prevent central pontine myelinolysis) | Fluid restrict, with hypotonic saline slowly (to prevent cerebral edema)     |
 | Potassium   | **Range**: <3.5mmol/L                                                                                        | >5.5mmol/L                                                                   |
 |             | **Symptoms**: Weakness, [[Full/Arrhythmias]] - T wave inversion, QTc prolongation, muscle cramps             | Muscle weakness, cardiac [[Full/Arrhythmias]] - tented T waves, flat p waves |

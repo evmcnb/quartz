@@ -1,7 +1,7 @@
 ---
 title: "Bell's Palsy"
 date created: Tuesday, November 25th 2025, 8:20:18 pm
-date modified: Sunday, October 18th 2026, 6:41:50 pm
+date modified: Tuesday, November 24th 2026, 3:13:08 pm
 tags: ['Neurology']
 ---
 
@@ -17,7 +17,11 @@ Facial paralysis resulting from inflammation or compression of **facial nerve** 
 
 Associated with viral infections
 
-Most resolve spontaneously within weeks to months but **corticosteroids** may be prescribed
+Risk factor with pregnancy 
 
-Eye protection is essential to prevent corneal damage due to blinking (exposure keratopathy)
+Most resolve spontaneously within weeks to months 
+
+Oral prednisone within 72 hours 
+
+**Eye protection** is essential to prevent corneal damage due to blinking (exposure keratopathy)
 

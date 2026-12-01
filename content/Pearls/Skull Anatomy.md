@@ -1,7 +1,7 @@
 ---
-title: "Skull Anatomy"
-date created: Saturday, January 20th 2024, 04:53:11 AM
-date modified: 2024-01-20 05:33:12.827381+00
+title: Skull Anatomy
+date created: Tuesday, November 25th 2025, 8:19:43 pm
+date modified: Monday, November 9th 2026, 3:49:10 pm
 tags: ['Neurology', 'Orthopaedics']
 ---
 
@@ -10,7 +10,7 @@ tags: ['Neurology', 'Orthopaedics']
 * Pterion formed of joining of parietal, frontal, sphenoid and temporal
   + Trauma $\rightarrow$ ruptured middle meningeal $\rightarrow$ extradural
 * Dural folds: falx cerebri, tentorium cerebelli, falx cerebelli
-* Sinuses: superior and inferior sagittal sinus, straight sinus transverse sinus, sigmoid sinus, cavernous sinus
+* Sinuses: superior and inferior sagittal sinus, straight sinus transverse sinus, sigmoid sinus, cavernous sinus (CN III, IV and VI)
 * Epidural space occupied by fat in spinal cord
 
 | Foramen | Structure(s) |

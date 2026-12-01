@@ -1,7 +1,7 @@
 ---
 title: "Hodgkin's Lymphoma"
 date created: Saturday, January 20th 2024, 11:44:05 AM
-date modified: Sunday, November 1st 2026, 5:16:42 pm
+date modified: Thursday, November 19th 2026, 3:42:27 pm
 tags: ['Oncology']
 ---
 
@@ -16,7 +16,7 @@ tags: ['Oncology']
 * [[Pearls/Anaemia|Anaemia]]
 * Hepatosplenomegaly
 * Raised bilirubin
-* Reed-Sternberg cells
+* Reed-Sternberg cells aka multinucleate cells with prominent eosinophilic nucleoli
 * Lymph nodes become tender when drinking alcohol
 
 ## Ann Arbor Staging

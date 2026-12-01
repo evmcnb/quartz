@@ -2,7 +2,7 @@
 tags: [Cardiovascular]
 title: myocardial infarction
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Friday, June 5th 2026, 12:12:00 pm
+date modified: Thursday, November 19th 2026, 7:22:22 pm
 date: 2023-11-12
 ---
 
@@ -163,7 +163,7 @@ Severe chest pain a few hours post-PCI suggests that procedure has failed and th
 
 - LV/RV failure
 - **Rupture of the papillary muscle** 2-7 days after a MI $→$ acute mitral regurgitation $→$ widespread systolic murmur, hypotension, pulmonary oedema
-- **Left ventricular aneurysm** - saggy wall not pumping well, so poor cardiac output (CO).  
+- **Left ventricular aneurysm** - saggy wall not pumping well, so poor cardiac output (CO).  Persistent ST elevation following recent MI, no chest pain
 - **Free wall rupture** - blood in the pericardial sac rather than getting pumped out. So poor CO, but more importantly tamponade and death.
 
 
@@ -175,3 +175,12 @@ Severe chest pain a few hours post-PCI suggests that procedure has failed and th
 | II               | Lung crackles, S3               | 17%                  |
 | III              | Frank pulmonary oedema          | 38%                  |
 | IV               | Cardiogenic shock               | 81%                  |
+
+
+### Long term complications
+
+restenosis after PCI
+- due to neointimal tissue proliferation within or around the stent
+- occurs most commonly during the first 3-6 months
+- usually presents with recurrence of angina symptoms
+- risk factors include diabetes mellitus, renal impairment and stents placed in venous bypass grafts

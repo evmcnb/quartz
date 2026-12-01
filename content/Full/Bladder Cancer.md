@@ -2,7 +2,7 @@
 tags: [Urology, Oncology]
 title: Bladder Cancer
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, October 20th 2026, 6:10:38 pm
+date modified: Saturday, November 14th 2026, 4:28:37 pm
 date: 2023-09-27
 aliases: [Urothelial Carcinoma]
 ---
@@ -77,7 +77,7 @@ Clear distinction between:
 	- Radical cystectomy - removal of the entire bladder for grade T2 tumours with no evidence of metastases. Urostomy with an ileal conduit is the most common options for draining urine afterwards
 2. Intravesical chemotherapy - often used after a TURBT procedure to reduce the risk of recurrence
 3. Radiation & other chemotherapy
-4. Immunotherapy - giving the BCG vaccine into the bladder is thought to stimulate the immune system
+4. Immunotherapy - giving the BCG vaccine into the bladder is thought to stimulate the immune system. For flat, high-grade atypia confined to the urothelium with an intact basement membrane is carcinoma in situ (CIS).
 
 
 ### Surgical Outcomes

@@ -1,7 +1,7 @@
 ---
-title: "Notifiable diseases in the UK"
-date created: Monday, February 26th 2024, 05:32:45 PM
-date modified: 2024-02-26 17:32:45.815788+00
+title: Notifiable diseases in the UK
+date created: Tuesday, November 25th 2025, 8:19:50 pm
+date modified: Wednesday, November 11th 2026, 12:01:16 pm
 tags: ['InfectiousDisease']
 ---
 
@@ -17,7 +17,7 @@ tags: ['InfectiousDisease']
 * Cholera
 * COVID-19
 * Diphtheria
-* Enteric fever (typhoid or paratyphoid fever)
+* [[Enteric fever]] (typhoid or paratyphoid fever)
 * Food poisoning
 * Haemolytic uraemic syndrome (HUS)
 * Infectious bloody diarrhoea

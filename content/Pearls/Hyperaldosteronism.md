@@ -1,9 +1,9 @@
 ---
-title: "Conn's syndrome"
+title: Hyperaldosteronism
 date created: Tuesday, November 25th 2025, 8:20:21 pm
-date modified: Monday, November 9th 2026, 11:06:55 am
+date modified: Saturday, November 21st 2026, 10:43:29 am
 tags: [Endocrinology]
-aliases: [Hyperaldosteronism]
+aliases: [Conn's syndrome]
 ---
 
 Aldosterone increases resorption of Na thus:
@@ -13,7 +13,7 @@ Aldosterone increases resorption of Na thus:
 
 Hyperaldosteronism causes - primary and secondary
 * **Primary**: adrenal cortex hyperplasia, adenoma (intrinsic)
-* **Secondary** - renal artery stenosis, [[Full/Heart Failure]], liver [[Pearls/Cirrhosis|Cirrhosis]] (elsewhere in the body)
+* **Secondary** - [[Renal artery stenosis]], [[Full/Heart Failure]], liver [[Pearls/Cirrhosis|Cirrhosis]] (elsewhere in the body, when BP in the kidneys is low) 
 
 Via the RAAS - renal retion of H2O and Na+ so high blood pressure, headache and electrolyte disturbance symptoms - muscle spasms, cardiac [[Full/Arrhythmias]]
 
@@ -28,4 +28,4 @@ Management with a MRA - spironolactone, eplerenone
 Treat the underlying cause:
 - **Bilateral idiopathic adrenal hyperplasia** is the most common cause
 - Stent renal artery if stenosed
-- Remove the adrenal if adenoma 20-30%.
+- Remove the adrenal if adenoma 20-30% - Conn's syndrome

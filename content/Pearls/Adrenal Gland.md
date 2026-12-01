@@ -1,7 +1,7 @@
 ---
-title: "Adrenal Gland"
-date created: Sunday, January 21th 2024, 01:27:41 PM
-date modified: 2024-01-21 13:27:41.636032+00
+title: Adrenal Gland
+date created: Tuesday, November 25th 2025, 8:19:48 pm
+date modified: Wednesday, November 11th 2026, 5:56:24 pm
 tags: ['Endocrinology']
 ---
 

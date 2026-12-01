@@ -2,7 +2,7 @@
 tags: [Neurology, Haematology, Cardiovascular]
 title: Intracranial venous thrombosis
 date created: Thursday, October 5th 2023, 1:38:54 pm
-date modified: Tuesday, May 19th 2026, 11:05:57 am
+date modified: Tuesday, November 24th 2026, 5:48:35 pm
 date: 2023-10-05
 ---
 Thrombosis of the cerebral sinuses or veins causes cerebral infarction but much rarer than arterial disease.
@@ -12,8 +12,8 @@ Seizures common and often focal.
 Most commonly sagittal sinus thrombosis (47%) or transverse sinus thrombosis (35%)
 ## Causes/Factors
 
-- Anything that promotes a hypercoagulable state
-- [[Full/Pregnancy]]
+Anything that promotes a hypercoagulable state
+- [[Full/Pregnancy]]/postpartum 
 - [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]]
 - Head injury
 - Dehydration
@@ -43,6 +43,8 @@ Exclude [[Full/Subarachnoid haemorrhage]] if there is a thunderclap headache
 - Thrombophilla blood screen
 - MRI venography gold standard (CT venograph alternative) 
 - LP if no increase in pressure 
+- CT head not helpful but if taken look for empty delta sign 
+- Raised D-dimerz
 
 ## Management
 

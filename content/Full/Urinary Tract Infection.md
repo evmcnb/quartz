@@ -2,7 +2,7 @@
 tags: [Urology, Nephrology]
 title: Urinary Tract Infection
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, October 20th 2026, 6:17:22 pm
+date modified: Saturday, November 14th 2026, 12:12:18 pm
 date: 2023-09-18
 aliases: [Pyelonephritis]
 ---
@@ -105,7 +105,7 @@ Do not rely on classical symptoms in a catharised patient
 - Urine culture
 - 7 days of antibiotics
 - Nitrofurantoin first-line (avoid in 3rd trimester)
-- Amoxicillin/cefalexin second-line
+- Amoxicillin/cefalexin second-line, first-line in 3rd trimester
 - Trimethoprim is teratogenic in the first trimester and should be avoided during pregnancy
 
 Women who suffer regularly from UTIs following sexual intercourse can be offered post-coital antibiotic prophylaxis - single dose trimethoprim/nitrofurantoin

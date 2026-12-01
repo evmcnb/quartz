@@ -2,7 +2,7 @@
 tags: [OBGYN]
 title: Placenta praevia
 date: 2023-09-27
-date modified: Sunday, May 17th 2026, 8:00:21 pm
+date modified: Thursday, November 26th 2026, 4:47:18 pm
 date created: Monday, December 29th 2025, 4:10:24 pm
 ---
 aka low lying placenta 

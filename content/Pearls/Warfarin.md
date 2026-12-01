@@ -1,7 +1,7 @@
 ---
 title: Warfarin
-date created: Wednesday, March 20th 2024, 09:49:01 AM
-date modified: Friday, October 31st 2025, 12:34:04 pm
+date created: Tuesday, November 25th 2025, 8:20:16 pm
+date modified: Saturday, November 21st 2026, 12:59:04 pm
 tags: ['Haematology', 'Drug']
 ---
 
@@ -28,6 +28,9 @@ Vitamin K antagonist - vitamin K dependent clotting factors: II, VII, IX, X and 
 INR **2-3**- for VTE, AF, valvular disease
 
 INR **2.5-3.5** -for mechanical heart valves
+
+- aortic: 3.0
+- mitral: 3.5
 
 * Higher targets may be required if there is recurrence
 * Treatment duration is lifelong except for management of VTE (3 months if resolved 6+ if not)

@@ -2,7 +2,7 @@
 tags: [Rheumatology, ENT]
 title: "Sjogren's syndrome"
 date created: Saturday, October 7th 2023, 4:44:55 pm
-date modified: Saturday, October 10th 2026, 4:08:18 pm
+date modified: Saturday, November 14th 2026, 3:43:20 pm
 date: 2023-10-12
 ---
 Chronic autoimmune disorder - inflammation and dysfunction of the exocrine glands, primarily the salivary and lacrimal glands. 
@@ -63,5 +63,5 @@ Treatment of Sjögren's Syndrome aims to relieve symptoms and prevent complicati
 
 - **Increased Infection Risk:** Due to reduced saliva's protective properties.
 - **Dental Problems:** Increased risk of tooth decay and gum disease.
-- **Organ Involvement:** Sjögren's can affect other organs, including the lungs, kidneys, and nervous system.
+- **Organ Involvement:** Sjögren's can affect other organs, including the lungs, kidneys, and nervous system. Type 1 renal tubular acidosis (distal) complication - renal stones
 - **Lymphoma**: increased risk of lymphoid malignancies

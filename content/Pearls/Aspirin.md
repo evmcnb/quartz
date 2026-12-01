@@ -1,7 +1,7 @@
 ---
 title: Aspirin
-date created: 2024-04-08 19:05:35.322289+01
-date modified: 2024-04-08 19:05:35.327492+01
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Wednesday, November 18th 2026, 5:59:15 pm
 tags: ['Cardiovascular', 'Drug']
 ---
 

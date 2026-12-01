@@ -2,7 +2,7 @@
 tags: [Nephrology, Oncology, Incomplete]
 title: Renal Cell Carcinoma
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Monday, September 22nd 2025, 10:02:29 pm
+date modified: Thursday, November 26th 2026, 4:25:07 pm
 date: 2023-11-12
 ---
 
@@ -39,6 +39,7 @@ Two most common:
 - Vague loin pain
 - Non-specific symptoms of cancer (e.g., weight loss, fatigue, anorexia, night sweats)
 - Palpable renal mass on examination
+- Often diagnosed incidentally when imaging is done for another reason (like [[Full/Urinary Tract Infection|Pyelonephritis]])
 
 
 > [!info] Referral Guideline
@@ -63,7 +64,7 @@ Two most common:
 
 ### Staging 
 
-TNM staging - a CT TAP (thorax, abdomen, pelvis) are used to stage the cancer.
+TNM staging - **contrast CT TAP** (thorax, abdomen, pelvis) are used to stage the cancer.
 
 There is also a **_number staging system_** specific to renal cell carcinoma:
 - Stage 1: Less than 7cm and confined to the kidney
@@ -72,7 +73,8 @@ There is also a **_number staging system_** specific to renal cell carcinoma:
 - Stage 4: Spread beyond Gerota’s fascia, including metastasis
 ## Management
 
-Surgery to remove the tumour is the first-line, where possible. This may involve:
+Surgery to remove the tumour is the first-line, where possible. If tumour is **<7cm** partial nephrectomy, otherwise radical 
+
 - **_Partial nephrectomy_** (removing part of the kidney)
 - **_Radical nephrectomy_** (removing the entire kidney plus the surrounding tissue, lymph nodes and possibly the adrenal gland)
 
@@ -81,5 +83,5 @@ Where patients are not suitable for surgery, less invasive procedures can be use
 - **_Percutaneous cryotherapy_**, injecting liquid nitrogen to freeze and kill the tumour cells
 - **_Radiofrequency ablation_**, putting a needle in the tumour and using an electrical current to kill the tumour cells
 
-Chemo and radiotherapy may also be used.
+RCC is usually resistant to radiotherapy or chemotherapy
 ## Complications/red Flags

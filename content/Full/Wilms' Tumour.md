@@ -2,8 +2,9 @@
 tags: [Nephrology, Oncology]
 title: "Wilms' Tumour"
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, December 16th 2025, 5:51:06 pm
+date modified: Saturday, November 14th 2026, 3:46:47 pm
 date: 2023-09-18
+aliases: [Nephroblastoma]
 ---
 
 Cancer of the kidney that arises from nephroblasts (cells that develop into the kidney in embryological development) - nephroblastoma
@@ -42,6 +43,7 @@ Rare
 
 ## Management
 
+Paediatric review within 48 hours. 
 - Surgical excision
 - Chemotheraopy
 - Radiotherapy 

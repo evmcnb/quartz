@@ -2,7 +2,7 @@
 tags: [Neurology, Cardiovascular]
 title: Transient Ischemic Attack
 date created: Wednesday, October 4th 2023, 12:34:39 pm
-date modified: Monday, June 1st 2026, 2:20:48 pm
+date modified: Tuesday, November 24th 2026, 6:16:49 pm
 date: 2023-10-05
 ---
 Ischaemic usually embolic neurological event ~~with symptoms that resolve within 24hr~~ - *new definition* based on **lack of ischemic changes on CT** (a transient episode of neurologic dysfunction caused by focal brain, spinal cord, or retinal ischaemia, without acute infarction)
@@ -41,8 +41,8 @@ For those with a low bleeding risk:
 | ----------------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------- |
 | Aspirin                                                           | Aspirin + Clopidogrel                                                       | Clopidogrel                                  |
 
-- Patients with a TIA or minor ischaemic stroke who present within 24 hours, who are not considered suitable for DAPT, should be given clopidogrel monotherapy
-- - Driving is prohibited for at least 1 month afterwards
+- Patients with a TIA or minor ischaemic stroke who present within 24 hours, who are not considered suitable for DAPT, should be given **clopidogrel monotherapy**
+- Driving is prohibited for at least 1 month afterwards
 
 **All TIA patients should have an urgent carotid doppler**
 - atherosclerosis in the carotid artery may be a source of emboli in some patients

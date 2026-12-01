@@ -2,7 +2,7 @@
 tags: [Gastroenterology, Neurology]
 title: Irritable bowel syndrome
 date: 
-date modified: Monday, October 6th 2025, 11:42:29 am
+date modified: Saturday, November 21st 2026, 2:38:31 pm
 date created: Thursday, October 2nd 2025, 5:11:29 pm
 ---
 Functional disorder - abnormal functioning of an otherwise normal bowel.

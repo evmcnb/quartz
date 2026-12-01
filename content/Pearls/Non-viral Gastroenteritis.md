@@ -2,8 +2,11 @@
 tags: [InfectiousDisease, Gastroenterology]
 title: Non-viral Gastroenteritis
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Saturday, November 21st 2026, 4:54:41 pm
+date created: Wednesday, February 4th 2026, 10:57:02 am
 ---
+Ciprofloxacin for most infections
+
 
 ### Campylobacter Jejuni
 Gram -ve spiral shaped bacteria 
@@ -18,7 +21,7 @@ Incubation period 2-5 days. Symptoms resolve 3-6 days:
 - Vomiting
 - Fever 
 
-Consider antibiotics (azithromycin or ciprofloxacin) after isolating the organism, severe symptoms or other risk factors. 
+Consider antibiotics (**clarithromycin** then ciprofloxacin if ineffective) after isolating the organism, severe symptoms or other risk factors. 
 
 ### Shigella
 

@@ -1,7 +1,7 @@
 ---
-title: "Seizure symptoms per region"
-date created: Wednesday, March 06th 2024, 09:04:07 PM
-date modified: 2024-03-06 21:04:07.263086+00
+title: Seizure symptoms per region
+date created: Tuesday, November 25th 2025, 8:19:44 pm
+date modified: Tuesday, November 24th 2026, 3:06:13 pm
 tags: ['Neurology']
 ---
 

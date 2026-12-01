@@ -2,7 +2,7 @@
 tags: [Paediatrics, OSCE, Rheumatology]
 title: Paediatric GALS Exam
 date: ""
-date modified: Tuesday, March 3rd 2026, 6:17:59 pm
+date modified: Saturday, November 14th 2026, 10:48:50 am
 date created: Monday, March 2nd 2026, 4:37:43 pm
 ---
 
@@ -155,7 +155,7 @@ Ask the child to **look** **up at** **the** **ceiling:**
 
 ## Spine 
 
-Flexion and shit from [[Full/Thoracic and Lumbar Spine Exam]]
+Flexion and stuff from [[Full/Thoracic and Lumbar Spine Exam]]
 
 **Ask patient to stand upright again**
 

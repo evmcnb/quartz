@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Acne vulgaris
 date created: Saturday, December 23rd 2023, 2:01:46 pm
-date modified: Wednesday, February 4th 2026, 11:17:00 am
+date modified: Saturday, November 21st 2026, 9:59:17 am
 date: 2024-01-14
 aliases: [Acne]
 ---
@@ -32,12 +32,17 @@ Aim of treatment is to reduce the symptoms, risk of scaring and psychosocial imp
 > [!warning]
 > Always explore the psychosocial burden and any potential anxiety and [[Full/Depression]] that may be associated with the condition 
 
+**Rule of thumb:** oral antibiotics are only for moderate-to-severe acne, and BPO + clindamycin is only for mild-to-moderate.
+
 #### Mild to moderate
 
 A 12 week course of **topical therapy** should be tried first-line: 
+- a fixed combination of topical adapalene with topical benzoyl peroxide
+- a fixed combination of topical tretinoin with topical clindamycin
+- a fixed combination of topical benzoyl peroxide with topical clindamycin
+
 - Topical benzyol peroxide - reduces inflammation, helps unblock the comedomes and is toxic to the P. acnes bacteria  
 - Topical retinoids - chemicals related to vitamin A that slow the production of sebum
-- Topical [[Pearls/Clindamycin|Clindamycin]]
 
 #### Moderate to severe
 
@@ -51,8 +56,7 @@ Only continue antibiotics for more than 6 months in exceptional circumstances. T
 > [!danger] Tetracyclines in Pregnancy
 > Tetracycline should be avoided in pregnant or breastfeeding women and in children younger than 12. Erythromycin may be used in pregnancy 
 
-The [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]] may be used as an alternative to oral antibiotics in women
-
+The [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]] may be used as an alternative to oral antibiotics in women $\pm$ spironolactone
 
 > [!warning] NICE referral criteria
 > Referral should be considered in the following:
@@ -60,7 +64,6 @@ The [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]]
 > - Moderate to severe acne that has not responded to previous treatment including antibiotic
 > - Acne with scarring or persistent pigmentary changes 
 > - Acne causing/contributing to psychological distress
-
 
 ### Isotretinoin (*Roaccutane*)
 
@@ -70,6 +73,7 @@ The [[Pearls/Combined oral contraceptive pill|Combined oral contraceptive pill]]
 >[!danger]
 >It is so strongly teratogenic patients must use at least 2 forms of contraception before prescribing it
 >They must stop isotretinoin for at least a month before becoming pregnant 
+>Monthly pregnancy test if not abstinent 
 
 **Other side effects**
 - Dry skin and lips

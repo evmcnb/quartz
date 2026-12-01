@@ -53,7 +53,7 @@ Hypokalemia is the most important cause of ventricular tachycardia followed by 
 
 #### Regular
 
-* IV [[Pearls/Amiodarone|Amiodarone]] 300mg IV over 10-60 mins if adverse features not present
+* IV [[Pearls/Amiodarone|Amiodarone]]/procainamide 300mg IV over 10-60 mins if adverse features not present
 * If previous definitive diagnosis if SVT with a bundle branch block, treat as for regular narrow complex tachycardia (as QRS would be broad at baseline)
 
 ### Narrow QRS

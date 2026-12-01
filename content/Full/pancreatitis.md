@@ -2,7 +2,7 @@
 tags: [Surgery, Endocrinology]
 title: pancreatitis
 date created: Wednesday, October 11th 2023, 2:06:18 pm
-date modified: Friday, May 29th 2026, 2:25:34 pm
+date modified: Saturday, November 21st 2026, 3:29:58 pm
 date: 2024-01-14
 ---
 Acute - gland reverts to normal if underlying cause removed 
@@ -63,15 +63,15 @@ Gallstones (50%), alcohol (25%), idiopathic (10%)
 
 ### Glasgow Score
 
-Used to assess the severity of pancreatitis. Each of the following scores 1 point:
-- PaO2 < 8kPa
-- Age > 55 years
-- Neutrophils > 15
-- Calcium < 2
-- Renal, i.e. urea > 16
-- Enzymes LDH > 600, AST > 200
-- Albumin <32
-- Sugar, glucose > 10
+Used to assess the severity of pancreatitis (**PANCREAS**). Each of the following scores 1 point:
+- **P**aO2 < 8kPa
+- **A**ge > 55 years
+- **N**eutrophils > 15
+- **C**alcium < 2
+- **R**enal, i.e. urea > 16
+- **E**nzymes LDH > 600, AST > 200
+- **A**lbumin <32
+- **S**ugar, glucose > 10
 
 
 - **0 or 1** – mild pancreatitis
@@ -116,7 +116,7 @@ Exclusionary tests:
 - Abstinence from alcohol and smoking
 - Analgesia
 - Replacement of pancreatic enzymes (Creon must be taken with meals). Otherwise fat, greasy stools + deficiency in fat soluble vitamins
-- ERCP with stenting
+
 
 ## Complications/red Flags
 

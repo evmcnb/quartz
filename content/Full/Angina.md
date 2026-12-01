@@ -2,8 +2,9 @@
 tags: [Cardiovascular]
 title: Angina
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Monday, June 1st 2026, 12:08:55 pm
+date modified: Wednesday, November 11th 2026, 12:24:12 pm
 date: 2023-11-12
+aliases: [Chronic Coronary Syndrome]
 ---
 
 Pain due to partial blockage of a coronary vessel. Defined by:
@@ -52,7 +53,7 @@ Some people develop unstable angina after having stable angina.
 
 5 Principles of management - **RAMPS**
 
-- **R**efer to cardiology
+- **R**efer to cardiology - ?coronary CT
 - **A**dvise them about the diagnosis, management and when to call an ambulance (3 doses of GTN 5 minutes apart with no relief)
 - **M**edical treatment - see below
 - **P**rocedural or surgical interventions - PCI, CABG

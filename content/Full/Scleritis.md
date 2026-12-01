@@ -2,7 +2,7 @@
 tags: [Ophthalmology]
 title: Scleritis
 date created: Friday, February 9th 2024, 1:57:42 pm
-date modified: Sunday, October 18th 2026, 3:36:15 pm
+date modified: Monday, November 9th 2026, 4:27:03 pm
 date: 2024-02-09
 ---
 A severe sight threatening inflammatory conditions characterised by inflammation of the sclera 
@@ -17,7 +17,8 @@ Anterior scleritis (90% of cases)
 Posterior scleritis
 
 > [!info] Episcleritis
-> Is inflammation of the superficial episcleral later of the eye. It is relatively common benign and self-limiting. Not that painful - only a segment of the eye may be red
+> Is inflammation of the superficial episcleral later of the eye. It is relatively common benign and self-limiting. Not that painful - only a segment of the eye may be red.
+> Blanches with **Phenylephrine** drops, scleritis does not 
 > Episcleritis **does not** progress to scleritis 
 
 |                 | Scleritis                                                                                                                                                                                                      | Episcleritis                                                     |

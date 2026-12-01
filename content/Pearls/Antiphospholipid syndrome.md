@@ -2,7 +2,7 @@
 tags: [Rheumatology, OBGYN]
 title: Antiphospholipid syndrome
 date: 2023-09-27
-date modified: Thursday, October 29th 2026, 2:50:00 pm
+date modified: Wednesday, November 11th 2026, 11:45:21 am
 date created: Tuesday, January 6th 2026, 10:03:23 am
 ---
 
@@ -50,4 +50,4 @@ Secondary thromboprophylaxis
 
 **Pregnancy**
 - Low-dose aspirin should be commenced once the pregnancy is confirmed on urine test
-- LMWH once a fetal heart is seen on ultrasound. Discontinued at 34 weeks
+- Add LMWH once a fetal heart is seen on ultrasound. Discontinued at 34 weeks

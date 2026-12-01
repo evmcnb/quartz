@@ -1,7 +1,7 @@
 ---
 title: Control pathways
-date created: Saturday, January 20th 2024, 05:21:35 AM
-date modified: 2024-01-20 05:22:48.934832+00
+date created: Tuesday, November 25th 2025, 8:19:45 pm
+date modified: Sunday, November 29th 2026, 11:43:56 am
 tags: ['Neurology']
 ---
 

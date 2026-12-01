@@ -1,7 +1,7 @@
 ---
 title: Mitral valve disease
-date created: Monday, February 26th 2024, 02:17:12 PM
-date modified: Thursday, July 30th 2026, 1:10:28 pm
+date created: Tuesday, November 25th 2025, 8:19:54 pm
+date modified: Saturday, November 21st 2026, 12:01:53 pm
 tags: ['Cardiovascular']
 ---
 
@@ -25,9 +25,9 @@ Causes of mitral stenosis:
 
 ## Mitral regurgitation
 
-Leaking valve causes a reduced ejection fraction - CHF. Second most common indication for valve replacement.
+Leaking valve causes a reduced ejection fraction - CHF. Second most common indication for valve *replacement*.
 
-**Pan-systolic**high pitched "whistling" due to high velocity blood. Radiates to axilla - may hear S3
+**Pan-systolic** high pitched "whistling" due to high velocity blood. Radiates to axilla - may hear S3
 
 Other signs of mitral regurgitation:
 

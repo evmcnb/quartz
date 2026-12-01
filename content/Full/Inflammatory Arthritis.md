@@ -2,7 +2,7 @@
 tags: [Rheumatology]
 title: Inflammatory Arthritis
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Saturday, November 7th 2026, 1:25:32 pm
+date modified: Thursday, November 19th 2026, 6:06:10 pm
 date: 2024-01-14
 ---
 Usually the lining of the joint that gets affected
@@ -23,7 +23,7 @@ Anyone at any age can get inflammatory arthritis
 ^ab6a7d
 A systemic autoimmune disorder affecting synovial joint membrane with extra-articular manifestations 
 
-- Autoimmune
+- Autoimmune - HLA-DR4
 - Most common presents at 40-60s y/o
 - 3:1 F:M
 - Other organs can be effected
@@ -44,14 +44,14 @@ A systemic autoimmune disorder affecting synovial joint membrane with extra-arti
 > [!important] 
 > Rheumatoid arthritis very rarely affects the distal interphalangeal joints. Enlarged and painful distal interphalangeal joints are more likely to represent Heberden’s nodes due to [[Full/Osteoarthritis|Osteoarthritis]].
 
-
-
 Extra-articular:
 - Generalised malaise, fatigue
 - Pericardtis or percardial effusion
 - Vasculitis
 - [[Full/Pulmonary Fibrosis]]
 - Subluxation of atlas joint
+
+When uncontrolled risk of [[Pulmonary hypertension]]
 
 **SPADES**
 - **S**oft tissue swelling

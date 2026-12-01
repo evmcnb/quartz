@@ -1,14 +1,14 @@
 ---
 title: Osteomalacia
 date created: Tuesday, November 25th 2025, 8:19:54 pm
-date modified: Saturday, November 7th 2026, 1:41:21 pm
+date modified: Wednesday, November 11th 2026, 11:35:01 am
 tags: ['Rheumatology', 'Nephrology', 'Geriatrics', 'Orthopaedics']
 ---
 
 
 Defective [[Pearls/Bone|Bone]] mineralisation causes "soft" bones due to insufficient vitamin D. The same process causes rickets in children.
 
-Bone pain, tenderness and proximal myopathy (→ waddling gait) → ?osteomalacia
+Bone pain, tenderness and proximal myopathy (→ rhwaddling gait) → ?osteomalacia
 
 Vitamin D is created from cholesterol by the skin (UV light dependant). Diet has some vit D but not enough.
 

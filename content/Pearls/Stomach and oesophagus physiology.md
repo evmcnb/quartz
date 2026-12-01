@@ -1,7 +1,7 @@
 ---
-title: "Stomach and oesophagus physiology"
+title: Stomach and oesophagus physiology
 date created: Thursday, March 14th 2024, 12:27:24 PM
-date modified: 2024-03-14 12:27:24.419417+00
+date modified: Wednesday, November 18th 2026, 4:15:31 pm
 tags: ['Gastroenterology']
 ---
 

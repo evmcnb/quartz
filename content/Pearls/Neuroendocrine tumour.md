@@ -2,7 +2,7 @@
 tags: [Oncology, Endocrinology, Incomplete]
 title: Neuroendocrine Tumours (NETs)
 date: 2023-09-27
-date modified: Saturday, May 2nd 2026, 12:50:14 pm
+date modified: Thursday, November 26th 2026, 3:18:49 pm
 aliases: [Neuroendocrine Tumours (NETs)]
 linter-yaml-title-alias: Neuroendocrine Tumours (NETs)
 date created: Tuesday, April 28th 2026, 7:59:46 pm
@@ -29,8 +29,11 @@ date created: Tuesday, April 28th 2026, 7:59:46 pm
 - **Classic symptoms:**
     - Cutaneous flushing
     - Secretory diarrhoea
-    - Bronchospasm (wheezing)
+    - Bronchospasm (wheezing)**
     - Right-sided valvular heart disease (endocardial fibrosis → tricuspid regurgitation, pulmonary stenosis)
+- Management  
+	- somatostatin analogues e.g. octreotide
+	- diarrhoea: cyproheptadine may help
 
 ### Pancreatic NETs (pNETs)
 
@@ -46,6 +49,12 @@ date created: Tuesday, April 28th 2026, 7:59:46 pm
 > [!tldr] Multiple Endocrine Neoplasia (MEN) Syndromes
 > 
 > A subset of NETs occur as part of inherited **autosomal dominant** tumour syndromes. Always consider MEN in young patients, those with multifocal disease, or a positive family history.
+> 
+> |**MEN type I**|**MEN type IIa**|**MEN type IIb**|
+|---|---|---|
+|3 **P**'s<br><br>**P**arathyroid (95%): hyperparathyroidism due to parathyroid hyperplasia  <br>**P**ituitary (70%)  <br>**P**ancreas (50%): e.g. insulinoma, gastrinoma (leading to recurrent peptic ulceration)  <br>  <br>Also: adrenal and thyroid|Medullary thyroid cancer  <br><br>- prophylactic thyroidectomy as thyroid cancer is inevitable in MEN2A if untreated<br><br>  <br><br>2 **P**'s<br><br>**P**arathyroid (60%)  <br>**P**haeochromocytoma|Medullary thyroid cancer  <br><br>- prophylactic thyroidectomy within first months of life<br><br>1 **P**<br><br>**P**haeochromocytoma  <br>  <br>Marfanoid body habitus  <br>Neuromas|
+|MEN1 gene  <br>  <br>Most common presentation = hypercalcaemia|RET oncogene|RET oncogene|
+> 
 > 
 > ### MEN1 (Wermer syndrome)
 > 

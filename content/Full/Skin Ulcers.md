@@ -2,7 +2,7 @@
 tags: [Dermatology, Cardiovascular]
 title: Skin Ulcers
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Sunday, November 8th 2026, 12:37:05 pm
+date modified: Monday, November 9th 2026, 2:41:25 pm
 date: 2024-01-14
 ---
 
@@ -10,40 +10,40 @@ Ulcer - loss of area of epidermis and dermis to produce a defect even down to fa
 
 Erosion - loss of area of epidermis
 
-| Characteristic         | Venous Ulcers                | Arterial Ulcers              |
-|----------------------- |----------------------------- |----------------------------- |
-| Location               | Typically found on the lower | Usually occur on the lower  |
-|                       | leg, near the ankle. Medial         | extremities, especially the |
-|                       | malleolus                            | toes, heels, or lateral     |
-|                       |                             | malleolus.                   |
-| Etiology               | Result from venous            | Caused by poor arterial      |
-|                       | insufficiency, often due to  | blood supply, often due to  |
-|                       | [[Full/Varicose veins]] or deep vein   | atherosclerosis, embolism,  |
-|                       | thrombosis.                   | or thrombosis.              |
-| Wound Appearance       | Shallow, irregularly shaped   | Deep, well-defined borders   |
-|                       | with a weepy, exudative base. | and minimal exudate.        |
-| Edema                  | Commonly associated with      | Usually absent or minimal.  |
-|                       | edema in the surrounding      |                             |
-|                       | area.                         |                             |
-| Pain                   | Often minimal or no pain.     | Severe, constant pain,      |
-|                       |                             | especially when the limb is |
-|                       |                             | elevated.                   |
-| Skin Changes           | May exhibit pigmentation,     | Skin may be pale, cool, and |
-|                       | lipodermatosclerosis, and     | shiny, with loss of hair,   |
-|                       | eczematous changes.           | brittle nails, and muscle   |
-|                       |                             | atrophy.                    |
-| Wound Base             | Typically granulating or     | Often necrotic or pale,     |
-|                       | fibrinous.                    | indicating tissue ischemia.  |
-| Ulcer Shape            | Irregular and often shallow. | Well-defined and deeper.    |
-| Pulses                | Pulses are usually present.  | Pulses may be diminished or |
-|                       |                             | absent.                     |
-| Dressings              | Moist wound dressings are    | Dry dressings are typically  |
-|                       | often used to promote        | used to protect the wound   |
-|                       | healing and manage exudate.  | and surrounding tissue.     |
-| Treatment              | Compression therapy is the   | Revascularization through   |
-|                       | mainstay of treatment.       | surgery or endovascular     |
-|                       | Wound debridement and        | procedures is often         |
-|                       | wound care are essential.    | necessary.                  |
+| Characteristic   | Venous Ulcers                        | Arterial Ulcers             |
+| ---------------- | ------------------------------------ | --------------------------- |
+| Location         | Typically found on the lower         | Usually occur on the lower  |
+|                  | leg, near the ankle. Medial          | extremities, especially the |
+|                  | malleolus                            | toes, heels, or lateral     |
+|                  |                                      | malleolus.                  |
+| Etiology         | Result from venous                   | Caused by poor arterial     |
+|                  | insufficiency, often due to          | blood supply, often due to  |
+|                  | [[Full/Varicose veins]] or deep vein | atherosclerosis, embolism,  |
+|                  | thrombosis.                          | or thrombosis.              |
+| Wound Appearance | Shallow, irregularly shaped          | Deep, well-defined borders  |
+|                  | with a weepy, exudative base.        | and minimal exudate.        |
+| Edema            | Commonly associated with             | Usually absent or minimal.  |
+|                  | edema in the surrounding             |                             |
+|                  | area.                                |                             |
+| Pain             | Often minimal or no pain.            | Severe, constant pain,      |
+|                  |                                      | especially when the limb is |
+|                  |                                      | elevated.                   |
+| Skin Changes     | May exhibit pigmentation,            | Skin may be pale, cool, and |
+|                  | lipodermatosclerosis, and            | shiny, with loss of hair,   |
+|                  | eczematous changes.                  | brittle nails, and muscle   |
+|                  |                                      | atrophy.                    |
+| Wound Base       | Typically granulating or             | Often necrotic or pale,     |
+|                  | fibrinous.                           | indicating tissue ischemia. |
+| Ulcer Shape      | Irregular and often shallow.         | Well-defined and deeper.    |
+| Pulses           | Pulses are usually present.          | Pulses may be diminished or |
+|                  |                                      | absent.                     |
+| Dressings        | Moist wound dressings are            | Dry dressings are typically |
+|                  | often used to promote                | used to protect the wound   |
+|                  | healing and manage exudate.          | and surrounding tissue.     |
+| Treatment        | Compression therapy is the           | Revascularization through   |
+|                  | mainstay of treatment.               | surgery or endovascular     |
+|                  | Wound debridement and                | procedures is often         |
+|                  | wound care are essential.            | necessary.                  |
 
 
 

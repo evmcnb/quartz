@@ -1,11 +1,11 @@
 ---
-title: "Antibiotic Spectrum Coverage"
-date created: Tuesday, February 20th 2024, 05:04:11 PM
-date modified: 2024-02-23 13:51:57.654916+00
+title: Antibiotic Spectrum Coverage
+date created: Tuesday, November 25th 2025, 8:19:34 pm
+date modified: Wednesday, November 11th 2026, 10:12:05 am
 tags: ['Antibiotic', 'Drug']
 ---
 
 
 
-![Spectrum coverage of antibiotics as a chart : r/medicalschool](https://i.imgur.com/yOFsL7H.png)
+![[z_attachments/Pasted image 20261111100931.png]]
 

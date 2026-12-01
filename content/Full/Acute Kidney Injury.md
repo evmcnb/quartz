@@ -2,12 +2,12 @@
 tags: [Nephrology]
 title: Acute Kidney Injury
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, June 2nd 2026, 2:31:13 pm
+date modified: Thursday, November 12th 2026, 9:50:32 am
 date: 2023-09-18
 ---
 Any of the following define an AKI: 
 - ↑ creatinine > 26µmol/L in 48 hours
-- ↑ creatinine > 50% in 7 days
+- ↑ creatinine > 50% in 7 days from baseline
 - ↓ urine output < 0.5ml/kg/hr for more than 6 hours
 
 **Stages**
@@ -17,11 +17,12 @@ Any of the following define an AKI:
 | 1     | SCr increase >26 $\mu$mol/L within 48hr or SCr increase 1.5-1.9x baseline | <0.5mL/kg/hr for 6 hours  |
 | 2     | SCr 2-2.9x increase from baseline                                         | <0.5mL/kg/hr for 12 hours |
 | 3     | SCr 3x increase etc, SCr increase $\geq$ 354, initiated on RRT            | <0.3mL/kg/hr for 24 hrs   |
-
+Creatinine can be high in high muscle mass/protein in-take people and sarcopenia people.
 ## Causes/Factors
 
 Lots of risk factors like age 75+, [[Full/Diabetes Mellitus]], [[Full/Heart Failure]], etc
 
+![[z_attachments/Pasted image 20261111142659.png]]
 ##### **Pre-renal** - something causes $\downarrow$ BP
 
 |Cause|Common triggers|Symptoms|Examination|Urine|Key labs / findings|
@@ -31,7 +32,7 @@ Lots of risk factors like age 75+, [[Full/Diabetes Mellitus]], [[Full/Heart Fail
 |Hepatorenal syndrome|Decompensated cirrhosis, acute liver failure|Jaundice, abdominal distension, confusion (encephalopathy)|Ascites, caput medusae, spider naevi, palmar erythema, asterixis, jaundice|Oliguria; FeNa <1%; very Na-avid; bland urine|↑Bilirubin, ↑INR, ↓albumin; no improvement with volume alone; exclude other causes|
 |NSAID / ACEi / ARB|Drugs in setting of low effective circulating volume|Often asymptomatic; oliguria|May be euvolaemic or hypovolaemic|FeNa <1%; concentrated|Reversible on drug withdrawal; ↑K⁺ with ACEi/ARB; especially risky with triple whammy (ACEi + ARB/diuretic + NSAID)|
 
-
+![[z_attachments/Pasted image 20261111142738.png]]
 
 
 ##### **Intrinsic** - something within the kidney
@@ -42,7 +43,7 @@ Lots of risk factors like age 75+, [[Full/Diabetes Mellitus]], [[Full/Heart Fail
 | ---------------------------- | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | Acute tubular necrosis (ATN) | Prolonged ischaemia (any pre-renal cause); aminoglycosides, contrast, cisplatin, myoglobin, haemoglobin | Oliguria (or non-oliguric); nausea; fluid overload if severe. Normal anion gap acidosis | Variable; may be euvolaemic; signs of precipitant (e.g. sepsis, hypotension) | Muddy brown granular casts; renal tubular epithelial cells; FeNa >2%; Na >40; isosthenuria (SG ~1.010) | Classic three phases: oliguric → diuretic → recovery. ↑FENa; urine:plasma osm ~1:1              |
 | Rhabdomyolysis               | Trauma, prolonged immobilisation, statins, alcohol, seizures, extreme exercise                          | Muscle pain, weakness, dark "coca-cola" urine, oliguria                                 | Muscle tenderness, swelling; compartment syndrome features                   | Dipstick +ve for blood; no RBCs on microscopy; myoglobinuria; granular casts                           | ↑↑CK (>1000 U/L; often >10,000); ↑K⁺, ↑phosphate, ↓Ca²⁺ (early), ↑Ca²⁺ (late); ↑uric acid; ↑LDH |
-| Contrast nephropathy         | IV iodinated contrast in high-risk patients (CKD, DM, elderly, dehydration)                             | Usually asymptomatic; rise in Cr 24–72 h post-contrast                                  | No specific signs                                                            | Granular casts; FeNa may be <1% initially                                                              | Cr peaks at 3–5 days, usually returns to baseline by 7–10 days; ↓GFR                            |
+| Contrast nephropathy         | IV iodinated contrast in high-risk patients (CKD, DM, elderly, dehydration)                             | Usually asymptomatic; rise in Cr 24–72 h post-contrast                                  | No specific signs. Reduce risk by giving IV 0.9% NaCl before and after       | Granular casts; FeNa may be <1% initially                                                              | Cr peaks at 3–5 days, usually returns to baseline by 7–10 days; ↓GFR                            |
 
 
 

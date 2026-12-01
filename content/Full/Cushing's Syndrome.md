@@ -2,13 +2,13 @@
 tags: [Endocrinology]
 title: "Cushing's Syndrome"
 date created: Wednesday, November 1st 2023, 1:15:33 pm
-date modified: Friday, May 29th 2026, 5:21:14 pm
+date modified: Monday, November 23rd 2026, 3:04:58 pm
 date: 2023-11-10
 ---
 
 When too much cortisol is present. 
 
-Can cause a hypokalaemic metabolic alkalosis
+Can cause a **hypokalaemic metabolic alkalosis**
 
 #### Cushing's Disease
 
@@ -50,9 +50,22 @@ Peak incidence age 25-40
 
 ## Diagnostic Tests
 
-- Dexamethasone suppression test - synthetic cortisol should suppress cortisol levels 
+
+- Overnight low dose dexamethasone suppression test - synthetic steroids should suppress cortisol levels 
 - 24hr urine cortisol test - measures cortisol levels
 - Late-night salivary cortisol test
+- Hypokalaemic metabolic alkalosis
+
+**Suppression Tests**
+
+The first-line localisation test is morning plasma ACTH. If ACTH is suppressed then a non-ACTH dependent cause is likely such as an adrenal adenoma
+
+| Cortisol       | ACTH           | Interpretation                                                 |
+| -------------- | -------------- | -------------------------------------------------------------- |
+| Not suppressed | Suppressed     | Cushing's syndrome due to other causes (e.g. adrenal adenomas) |
+| Suppressed     | ACTH reduced   | Cushing's disease (i.e. pituitary adenoma → ACTH secretion)    |
+| Not suppressed | Not suppressed | Ectopic ACTH syndrome                                          |
+
 
 
 ## Management

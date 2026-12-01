@@ -2,7 +2,7 @@
 tags: [Endocrinology, Cardiovascular]
 title: Erectile Dysfunction
 date: 
-date modified: Tuesday, May 19th 2026, 2:15:20 pm
+date modified: Saturday, November 14th 2026, 3:03:19 pm
 date created: Tuesday, September 30th 2025, 4:10:32 pm
 ---
 
@@ -58,4 +58,4 @@ S/Es
 - Rhinitis
 ## Complications/red Flags
 
-Priapism - erection lasting over 4 hours. Arrange emergency hospital admission 
+[[Priapism]] - erection lasting over 4 hours. Arrange emergency hospital admission. 

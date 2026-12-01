@@ -2,7 +2,7 @@
 tags: [Gastroenterology]
 title: Coeliac Disease
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Sunday, November 8th 2026, 8:21:31 pm
+date modified: Saturday, November 21st 2026, 3:17:40 pm
 date: 2023-09-18
 ---
 
@@ -37,6 +37,7 @@ Often asymptomatic and under-diagnosed. Low threshold for testing
 - Fatigue
 - [[Pearls/Dermatitis Herpetiformis|Dermatitis Herpetiformis]]
 - Anaemia - due to malabsorption and deficiency of iron, B12 or folate
+	- **Koilonychia**
 
 Rarely can present with neurological symptoms:
 - Peripheral neuropathy

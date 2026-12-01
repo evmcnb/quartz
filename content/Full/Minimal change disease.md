@@ -2,7 +2,7 @@
 tags: [Nephrology]
 title: Minimal change disease
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Thursday, May 7th 2026, 1:01:05 pm
+date modified: Wednesday, November 11th 2026, 2:38:57 pm
 date: 2023-09-18
 ---
 **Most common cause of [[Pearls/Glomerulonephritis|Glomerulonephritis]] in children**
@@ -33,7 +33,7 @@ Possible autoimmune condition where T cells release substances that damage the g
 - Blood tests - [[Pearls/Urea to Creatinine Ratio|Urea to Creatinine Ratio]],  U&E, LFTs (albumin)
 - Renal USS 
 - Blood pressure 
-- Renal biopsy
+- Renal biopsy - no change on light microscopy. Fusion of podocytes and effacement of foot processes on electron microscopy. 
 - Varicella PCR - need to make sure before giving high dose steroids 
 
 ### Children

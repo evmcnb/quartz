@@ -2,7 +2,7 @@
 tags: [Urology]
 title: Benign Prostatic Hyperplasia
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Wednesday, June 3rd 2026, 4:33:35 pm
+date modified: Saturday, November 14th 2026, 3:10:21 pm
 date: 2024-03-11
 ---
 
@@ -67,6 +67,7 @@ Benign Prostatic Hyperplasia (BPH) is a non-cancerous enlargement of the prostat
 2. **Medications**:
 	- alpha blockers - tamsulosin. Relax smooth muscle with rapid symptom improvement. Notable side effect of **postural hypotension**. Review men taking alpha-blockers at 4 to 6 weeks and then every 6 to 12 months
 	- 5-alpha reductase inhibitors - finasteride. Prevent the conversion of testosterone to DHT which is more potent. 6 months of treatment for effects to result in symptoms.
+	- Combination of the 2 if the symptoms are moderate-severe. No def of what this includes
 3. **Surgery**
 	- Transurethral resection of prostate most common surgical treatment
 	- *Others* - Transurethral electrovaporisation of the prostate (TEVAP/TUVP), holmium laser enucleation of the prostate (HoLEP), open prostatectomy

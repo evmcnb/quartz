@@ -2,7 +2,7 @@
 tags: [Endocrinology, Rheumatology]
 title: "Addison's Disease"
 date created: Wednesday, November 1st 2023, 1:06:22 pm
-date modified: Tuesday, June 2nd 2026, 5:49:00 pm
+date modified: Saturday, November 14th 2026, 11:28:38 am
 date: 2023-11-01
 ---
 
@@ -17,6 +17,7 @@ Plus [[Pearls/Hyperkalaemia|Hyperkalaemia]], normal anion gap metabolic acidosis
 
 ##### Secondary and tertiary causes of adrenal insufficiency:
 More common than Addison's  
+
 Secondary:  
 - pituitary adenoma   
 - pituitary surgery  
@@ -65,7 +66,7 @@ Need to double their dose during times of stress - illness, injury, surgery to p
 Most commonly caused by: GI illness, infections, peri operative, physiological stress or pain
 - A-E approach
 - Calcium gluconate for cardioprotection
-- IM/IV hydrocortisone
+- IM/IV hydrocortisone 100mg 
 - IV fluids
 - Correct [[Full/Hypoglycaemia]] with IV dextrose
 - Monitor electrolytes and fluid balance

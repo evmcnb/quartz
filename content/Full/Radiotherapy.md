@@ -2,7 +2,8 @@
 tags: [Oncology, Radiology]
 title: Radiotherapy
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Thursday, November 19th 2026, 11:05:00 am
+date created: Monday, September 15th 2025, 2:44:48 pm
 ---
 
 Normal cells have an effective DNA repair mechanism. Cancer cells usually have defective DNA repair pathways. This leads to differential cell death. 

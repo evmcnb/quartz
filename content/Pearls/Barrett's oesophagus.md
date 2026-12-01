@@ -1,7 +1,7 @@
 ---
 title: "Barrett's oesophagus"
-date created: Sunday, January 21th 2024, 02:45:25 PM
-date modified: Monday, June 1st 2026, 11:32:32 am
+date created: Tuesday, November 25th 2025, 8:19:38 pm
+date modified: Saturday, November 21st 2026, 3:07:19 pm
 tags: ['ENT', 'Gastroenterology', 'Oncology']
 ---
 

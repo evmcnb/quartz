@@ -2,7 +2,7 @@
 tags: [Rheumatology, MSK]
 title: Ankylosing Spondylitis
 date: 
-date modified: Sunday, November 1st 2026, 4:11:04 pm
+date modified: Thursday, November 19th 2026, 4:30:43 pm
 date created: Monday, October 13th 2025, 6:54:39 pm
 ---
 Inflammatory condition affecting the axial skeleton (mainly spine and sacroiliac joint) causing stiffness and pain
@@ -33,8 +33,9 @@ All begin with A
 - [[Full/Uveitis| Anterior Uveitis]]
 - [[Full/Aortic regurgitation|Aortic regurgitation]]
 - Atrioventricular block
-- Apical lung fibrosis
+- Apical lung fibrosis ([[Pearls/Upper zone fibrosis|Upper zone fibrosis]])
 - [[Pearls/Anaemia|Anaemia]] of chronic disease
+- Amyloidosis
 
 ## Investigations
 

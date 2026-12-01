@@ -2,7 +2,7 @@
 tags: [InfectiousDisease, Gastroenterology]
 title: Viral gastroenteritis
 date created: Friday, February 23rd 2024, 12:11:52 pm
-date modified: Tuesday, May 26th 2026, 12:06:58 pm
+date modified: Wednesday, November 11th 2026, 10:12:28 am
 date: 2024-02-23
 ---
 Gastroenteritis is inflammation all the way from the stomach to the intestines
@@ -63,6 +63,7 @@ Prolonged diarrhoea - acute-onset diarrhoea that has persisted for over 14 days.
 >
 > Generally avoided as they can worsen the condition.
 > Better to get rid of the virus than keep it inside
+
 
 ## Complications/red Flags
 

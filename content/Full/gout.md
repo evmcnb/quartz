@@ -2,7 +2,7 @@
 tags: [Rheumatology]
 title: gout
 date: 2023-11-01
-date modified: Sunday, November 1st 2026, 4:41:33 pm
+date modified: Thursday, November 19th 2026, 6:13:17 pm
 date created: Tuesday, November 25th 2025, 8:19:45 pm
 ---
 A form of [[Full/Inflammatory Arthritis|Inflammatory Arthritis]]/[[Full/Crystal Arthritis|Crystal Arthritis]]. Patients have episodes that last several days between returning to symptom free. During the episodes:
@@ -84,7 +84,9 @@ Oral steroids if both above contraindicated (oral pred 15mg OD)
 - avoid food high in purines (liver, kidenys, seafood, oily fish)
 
 
-**Medications:** offer allopurinol to all patients after their first attack (2 weeks after)
+
+**Medications:** offer allopurinol to all patients after their first attack (2 weeks after) but also after $\geq$ 2 attacks a year. Idk how that makes sense. 
+- **colchicine** cover should be considered when starting ULT. NSAIDs can be used if colchicine cannot be tolerated. The BSR guidelines suggest this may need to be continued for 6 months. This is due to allopurinol potentially precipitating an acute flare. 
 - 100mg OD titrated to aim for serum uric acid <360
 - febuxostat 2nd line if allopurinol not tolerated or effective 
 

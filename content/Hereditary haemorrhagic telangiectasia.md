@@ -2,9 +2,10 @@
 tags: [ENT, Dermatology, Genetics]
 title: Hereditary haemorrhagic telangiectasia
 date: 2023-09-27
-date modified: Saturday, October 17th 2026, 6:24:16 pm
+date modified: Monday, November 9th 2026, 4:30:08 pm
 date created: Saturday, October 17th 2026, 6:21:38 pm
 ---
+
 Also known as Osler-Weber-Rendu syndrome, hereditary haemorrhagic telangiectasia (HHT) is an **autosomal dominant** condition characterised by multiple telangiectasia over the skin and mucous membranes. Twenty percent of cases occur spontaneously without prior family history.  
   
 There are 4 main diagnostic criteria. If the patient has 2 then they are said to have a possible diagnosis of HHT. If they meet 3 or more of the criteria they are said to have a definite diagnosis of HHT:  

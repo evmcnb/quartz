@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Contact Dermatitis
 date created: Tuesday, January 2nd 2024, 3:32:11 pm
-date modified: Sunday, November 8th 2026, 12:41:45 pm
+date modified: Monday, November 9th 2026, 2:59:19 pm
 date: 2024-01-14
 ---
 
@@ -12,7 +12,7 @@ Contact dermatitis is a skin condition characterized by inflammation resulting f
 
 ## Causes/Factors:
 
-- **Irritants:** Substances that directly damage the skin, such as soaps, detergents, or chemicals.
+- **Irritants:** Substances that directly damage the skin, such as soaps, detergents, or chemicals. 
 - **Allergens:** Substances that trigger an allergic reaction, such as certain metals, plants, or cosmetics.
 
 ## Clinical Presentation:

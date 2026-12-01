@@ -1,7 +1,7 @@
 ---
 title: Bacterial vaginosis
-date created: Tuesday, March 19th 2024, 04:33:09 PM
-date modified: Thursday, January 8th 2026, 10:18:02 am
+date created: Tuesday, November 25th 2025, 8:19:56 pm
+date modified: Saturday, November 21st 2026, 5:45:23 pm
 tags: ['OBGYN']
 ---
 

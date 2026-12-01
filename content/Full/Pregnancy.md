@@ -2,7 +2,7 @@
 tags: [Cardiovascular, Gastroenterology, Respiratory, Haematology, Nephrology, OBGYN]
 title: Pregnancy
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Wednesday, June 3rd 2026, 12:20:31 pm
+date modified: Saturday, November 14th 2026, 11:57:19 am
 date: 2023-09-18
 ---
 
@@ -86,10 +86,10 @@ Should always be a balance of risk - drugs different again in lactation
 | [[Pearls/Carbamazepine\|Carbamazepine]]       | [[Pearls/Aspirin\|Aspirin]]             |
 | [[Pearls/Salbutamol\|Salbutamol]]             | [[Pearls/Carbimazole\|Carbimazole]]     |
 | [[Tricyclic antidepressants]]                 | Methotrexate                            |
-| [[Pearls/Antipsychotics]]                            | Sulfonylureas                           |
+| [[Pearls/Antipsychotics]]                     | Sulfonylureas                           |
 | Beta blockers                                 | Cytotoxic drugs                         |
 | Warfarin                                      | [[Pearls/Amiodarone\|Amiodarone]]       |
-| Heparin                                       |                                         |
+| Heparin                                       | Nitrofurantoin                          |
 | Digoxin                                       |                                         |
 
 

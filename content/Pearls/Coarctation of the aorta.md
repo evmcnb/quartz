@@ -2,7 +2,7 @@
 tags: [Neonatology, Cardiovascular]
 title: Coarctation of the aorta
 date: 2023-09-27
-date modified: Saturday, December 20th 2025, 4:47:13 pm
+date modified: Saturday, November 14th 2026, 5:17:41 pm
 date created: Monday, December 1st 2025, 7:53:36 pm
 ---
 
@@ -21,5 +21,5 @@ Features:
 - Radio-femoral delay
 - Mid systolic murmur - maximal over the back
 - Infancy: heart failure
-- Adult: hypertension, notching of the inferior border of the ribs (due to collateral vessels)
+- Adult: **hypertension**, notching of the inferior border of the ribs (due to collateral vessels)
 - Apical click from the aortic valve

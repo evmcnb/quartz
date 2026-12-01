@@ -1,7 +1,7 @@
 ---
 title: Hyperparathyroid
-date created: Monday, March 04th 2024, 02:48:36 PM
-date modified: Thursday, May 7th 2026, 9:50:28 am
+date created: Tuesday, November 25th 2025, 8:19:54 pm
+date modified: Wednesday, November 11th 2026, 3:03:35 pm
 tags: ['Endocrinology']
 ---
 
@@ -39,3 +39,6 @@ Polydipsia, polyuria and [[Full/Essential hypertension]] are common too. Other i
 
 * Gland hyperplasia from chronic secondary hyperparathyroidism
 * With recent treatment of vitamin D replacement
+* Brown's tumours
+
+![[z_attachments/Pasted image 20261111150234.png|542]]

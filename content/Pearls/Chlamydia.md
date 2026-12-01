@@ -2,10 +2,10 @@
 tags: [OBGYN]
 title: Chlamydia
 date: 2023-09-27
-date modified: Wednesday, June 3rd 2026, 5:13:59 pm
+date modified: Sunday, November 22nd 2026, 11:15:45 am
 date created: Friday, January 2nd 2026, 12:30:08 pm
 ---
-
+	
 Most common STI (Chlamydia tharchomatis). Incubation period of 7-21 days, although a large percentage of cases are asymptomatic (70% of women and 50% of men)
 - Women: cervicitis (discharge, bleeding), dysuria
 - Men: urethral discharge, dysuria
@@ -55,3 +55,17 @@ Contacts of confirmed cases should be offered treatment prior to the diagnostic 
 
 
 Screening program is open to all men and women aged 15-24
+
+
+### Lymphogranuloma venereum
+
+Lymphogranuloma venereum (LGV) is caused by _Chlamydia trachomatis_. Typically infection comprises of three stages  
+
+- stage 1: small painless pustule which later forms an ulcer
+- stage 2: painful inguinal lymphadenopathy
+- stage 3: proctocolitis
+
+To differentiate between this and [[Full/Syphilis|Syphilis]] and [[Chancroid]]:
+- Painless ulcer and painless lymphadenopathy= Syphilis  
+- Painless ulcer and painful lymphadenopathy= LGV  
+- Painful ulcer and painful lymphadenopathy= Chancroid

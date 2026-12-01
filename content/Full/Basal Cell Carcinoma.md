@@ -2,7 +2,7 @@
 tags: [Dermatology]
 title: Basal Cell Carcinoma
 date created: Friday, November 10th 2023, 12:35:59 pm
-date modified: Sunday, November 8th 2026, 1:24:21 pm
+date modified: Monday, November 9th 2026, 3:06:07 pm
 date: 2023-11-10
 ---
 aka rodent ulcer 
@@ -34,7 +34,7 @@ The primary cause is prolonged **exposure to ultraviolet (UV)** radiation from t
 
 ## Management
 
-- Excision
+- Excision - 4mm margin
 - Cryotherapy
 - For **topical BCC**: flurouracil (efudex) or imiquimod 
 

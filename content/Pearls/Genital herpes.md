@@ -2,7 +2,7 @@
 tags: [Urology, InfectiousDisease]
 title: Genital herpes
 date: 2023-09-27
-date modified: Monday, June 1st 2026, 10:49:37 am
+date modified: Saturday, November 21st 2026, 5:36:34 pm
 date created: Thursday, January 8th 2026, 11:50:06 am
 ---
 
@@ -21,10 +21,10 @@ Investigations:
 
 
 **Management**
-- Oral aciclovir for primary/severe secondary
+- **Oral aciclovir** 400mg TDS for primary/severe secondary
 - Conservative management: saline bathing, analgesia, topical anaesthetic agents
 
-Recurrent/severe hepers: oral antiviral therapy for 6-12 months
+Recurrent/severe hepers: oral valaciclovir therapy for 6-12 months
 
 **Pregnancy**
 - Elective [[Pearls/Caesarean Section|Caesarean Section]] at term if primary attack occurs during pregnancy at >28 weeks gestation 

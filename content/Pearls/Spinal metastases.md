@@ -2,7 +2,7 @@
 tags: [Orthopaedics, Oncology, Geriatrics]
 title: Spinal metastases
 date: 2023-09-27
-date modified: Monday, September 29th 2025, 12:20:39 pm
+date modified: Thursday, November 19th 2026, 3:51:45 pm
 date created: Monday, September 8th 2025, 2:05:10 pm
 ---
 
@@ -36,5 +36,7 @@ Urgent MRI - **whole MRI spine** within 24 hours of presentation
 Management: 
 - high-dose oral dexamethasone (16mg) + PPI
 - urgent oncological assessment for consideration of radiotherapy or surgery
+	- external beam radiotherapy is co-morbid/frail or with multiple compression sites
+	- surgery if single lesion with good chance of tolerating surgery
 
 If patients are treated within 24 hours, 57% will be able to walk again

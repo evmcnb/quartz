@@ -1,7 +1,7 @@
 ---
 title: ECG Lead Placement & Interpretation
 date created: Saturday, October 14th 2023, 9:07:50 pm
-date modified: 2024-03-11
+date modified: Wednesday, November 11th 2026, 12:27:37 pm
 tags: [Cardiovascular]
 date: 2024-01-14
 ---

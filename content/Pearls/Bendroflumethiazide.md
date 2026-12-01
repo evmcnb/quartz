@@ -1,7 +1,7 @@
 ---
-title: "Bendroflumethiazide"
-date created: 2024-04-08 17:46:36.131734+01
-date modified: 2024-04-08 18:17:38.402629+01
+title: Bendroflumethiazide
+date created: Tuesday, November 25th 2025, 8:19:52 pm
+date modified: Saturday, November 21st 2026, 11:32:50 am
 tags: ['Drug', 'Cardiovascular']
 ---
 

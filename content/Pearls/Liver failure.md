@@ -1,7 +1,7 @@
 ---
 title: Liver failure
-date created: Friday, March 08th 2024, 05:10:26 PM
-date modified: Sunday, September 13th 2026, 3:55:33 pm
+date created: Tuesday, November 25th 2025, 8:19:41 pm
+date modified: Saturday, November 21st 2026, 2:12:59 pm
 tags: ['Hepatology']
 ---
 

@@ -2,7 +2,7 @@
 tags: [Respiratory]
 title: asthma
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, May 26th 2026, 10:59:39 am
+date modified: Wednesday, November 11th 2026, 9:20:01 am
 aliases: [Asthma]
 date: 2024-01-14
 ---
@@ -122,8 +122,8 @@ See [[Full/RRAPID Conditions and Management#Full/asthma Asthma|here]]
   
 1) [[Pearls/Oxygen|Oxygen]]  
 2) [[Pearls/Salbutamol|Salbutamol]] nebulisers (5mg for those 5+, 2.5mg under)
-3) [[Pearls/Ipratropium Bromide|Ipratropium Bromide]] nebulisers  
-4) Hydrocortisone IV or Oral [[Pearls/Prednisolone|Prednisolone]]  
+3) [[Pearls/Ipratropium Bromide|Ipratropium Bromide]] nebulisers  500mcg QDS
+4) Hydrocortisone IV 100mg or Oral [[Pearls/Prednisolone|Prednisolone]]  40mg
 5) Magnesium Sulfate IV  
 6) Aminophylline / IV [[Pearls/Salbutamol|Salbutamol]]
 

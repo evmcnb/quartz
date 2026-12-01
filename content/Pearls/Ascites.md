@@ -1,12 +1,22 @@
 ---
 title: Ascites
 date created: Friday, February 28th 2025, 4:35:22 pm
-date modified: Sunday, November 8th 2026, 8:14:27 pm
+date modified: Saturday, November 21st 2026, 2:08:07 pm
 tags: ['Gastroenterology', 'Hepatology']
 ---
 
+Serum-ascites albumin gradient = serum albumin - ascitic fluid
+
+Exudates excel - they are good at releasing protein so gradient lower. 
+
+SAAG > 11 transudate - related to hydrostatic pressure pushing fluid out 
+- [[Full/Alcohol-related Liver Disease|Alcohol-related Liver Disease]], [[Full/Non-alcoholic Fatty Liver Disease|Non-alcoholic Fatty Liver Disease]], cirrhosis 
+
+SAAG < 11 exudate ascites unrelated to portal hypertension
+- malignancy, TB, pancreatitis, [[Full/Nephrotic syndrome|Nephrotic syndrome]], [[Full/Bowel obstruction|Bowel obstruction]], malnutrition
+
 * **Sodium and water retention** - peripheral arterial vasodilation which causes a reduction in BV. This reduction activates the RAAS promoting retention
-* **Portal hypertension** - local hydrostatic pressure leading to increase hepatic and splanchnic production of lymph and transduction of fluid into the peritoneal cavity. A high SAAG gradient (> 11g/L) indicates portal hypertension ([[Full/Alcohol-related Liver Disease|Alcohol-related Liver Disease]], [[Full/Non-alcoholic Fatty Liver Disease|Non-alcoholic Fatty Liver Disease]])
+* **Portal hypertension** - local hydrostatic pressure leading to increase hepatic and splanchnic production of lymph and transduction of fluid into the peritoneal cavity. A high SAAG gradient (> 11g/L) indicates **portal hypertension** 
 * **Low serum albumin** (due to poor liver function) further reduces plasma oncotic pressure
 * [[Full/Ovarian Tumours|Ovarian cancer]] causes ascites with low SAAG. 
 
@@ -25,5 +35,4 @@ Aim to **reduce sodium intake** and increase renal excretion
 * Main drugs contain significant amount of sodium (if they are in a salt form) esp antacids and antibiotics. Sodium retaining drugs include NSAIDs and corticosteroids
 * Diuretics - spironolactone 100mg daily - aim to produce a net loss of 700ml fluid a day
 
-Paracentesis used to treat symptomatic tense ascites or when diuretic therapy is insufficient
-
+Paracentesis used to treat symptomatic tense ascites or when diuretic therapy is insufficient. Cover with albumin when removing large amounts of fluid. 

@@ -1,7 +1,7 @@
 ---
 title: Lithium
 date created: Tuesday, November 25th 2025, 8:19:41 pm
-date modified: Sunday, June 7th 2026, 6:44:41 pm
+date modified: Monday, November 16th 2026, 2:21:41 pm
 tags: ['Drug']
 ---
 Mood stabiliser used in [[Full/Bipolar disorder|Bipolar disorder]]. Has a very narrow therapeutic range (0.4-1.0 mmol/L) and a long plasma half-life being excreted primarily by the kidneys.
@@ -12,7 +12,7 @@ Mood stabiliser used in [[Full/Bipolar disorder|Bipolar disorder]]. Has a very n
 
 Common:
 - Nausea/vomiting, diarrhoea
-- Polyuria and polydipsia (Nephrogenic [[Pearls/Diabetes insipidus]])
+- Polyuria and polydipsia (Nephrogenic [[Pearls/Diabetes insipidus]], causing)
 - Weight gain
 - Fine tremour in chronic treatment
 - Sedation when starting medication
@@ -61,3 +61,4 @@ Never take 2 doses on the same day
 - renal impairment
 - cardiac arrhythmias
 - seizures.
+- [[Pearls/T waves|TWI]]/flat

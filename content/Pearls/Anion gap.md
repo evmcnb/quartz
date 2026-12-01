@@ -1,7 +1,7 @@
 ---
 title: Anion gap
-date created: Tuesday, January 30th 2024, 03:59:11 PM
-date modified: Tuesday, June 2nd 2026, 9:15:11 am
+date created: Tuesday, November 25th 2025, 8:19:44 pm
+date modified: Saturday, November 14th 2026, 3:48:04 pm
 tags: ['Acute', 'Nephrology']
 ---
 
@@ -40,7 +40,7 @@ $AIG=[Na^+ + K^+] - [Cl^- + HCO_3^-]$
 - Addisons (adrenal insufficiency)
 - Bicarbonate loss (GI or Renal)
 - Chloride excess
-- Diuretics (Acetazolamide)
+- renal tubular acidosis
 
 **LOW ANION GAP**
 - Non random analytical errors (increased Na+, increased viscosity, iodide ingestion, increased lipids)

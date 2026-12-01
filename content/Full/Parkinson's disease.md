@@ -2,10 +2,10 @@
 tags: [Neurology, Incomplete]
 title: "Parkinson's disease"
 date created: Thursday, September 28th 2023, 1:38:19 pm
-date modified: Monday, November 9th 2026, 12:01:57 pm
+date modified: Tuesday, November 24th 2026, 3:19:52 pm
 date: 2024-01-23
 ---
-	- Lack of dopamine
+- Lack of dopamine
 - Symptoms begin when 80% of dopamine producing cells (substantia nigra) have died
 
 **Symptoms are characteristically symmetrical**
@@ -24,6 +24,11 @@ date: 2024-01-23
 
 - Drug induced (anti-psychotic drugs) - reduce dopamine e.g. risperidone, haloperidol, [[Pearls/Metoclopramide|Metoclopramide]] promethazine, prochlorperazine
 
+
+> [!info] 
+> Drug-induced parkinsonism is generally symmetrical
+
+
 **Decrease risk**
 - Smoking
 - Coffee 
@@ -36,11 +41,11 @@ date: 2024-01-23
 - [[Full/Depression]]
 - Parkinson's Dementia (Lewy Body)
 - Micrographia
-- Sleep disorders - REM sleep disturbance, presents up to 30 years before Parkinson's 
-- Postural hypotension
+- **Sleep disorders** - REM sleep disturbance, presents up to 30 years before Parkinson's 
+- Autonomic issues: Postural hypotension, constipation 
 - Urinary problems
 
-- Loss of smell
+- **Loss of smell**
 - Hypersalivation
 
 ## Signs
@@ -62,7 +67,7 @@ Clinical diagnosis so just need to rule out other causes
 - No specific medical test
 - Referral to movement clinical before medicating 
 
-If unsure specialist can do single photon emission computed tomography (SPECT).
+If unsure specialist can do single photon emission computed tomography (SPECT). Looks at dopamine transport. 
 
 ## Management
 
@@ -80,11 +85,11 @@ For first-line treatment:
 | **Motor symptoms**             | More improvement in motor symptoms             | Less improvement in motor symptoms                                                           | Less improvement in motor symptoms             |
 | **Activities of daily living** | More improvement in activities of daily living | Less improvement in activities of daily living. Risk of inhibition disorders (impulsiveness) | Less improvement in activities of daily living |
 | **Motor complications**        | More motor complications                       | Fewer motor complications                                                                    | Fewer motor complications                      |
-| **Adverse events**             | Fewer specified adverse events*                | More specified adverse events*                                                               | Fewer specified adverse events*                |
+| **Adverse events**             | Fewer specified adverse events*                | Can cause hallucinations                                                                     | Fewer specified adverse events*                |
 
 If the first line treatment doesn't work, an additional medication can be added: 
-- Dopamine agonists
-- MAO-B inhibitors
+- Dopamine agonists - pramipexole, ropinirole, rotigotine. Used more in younger patients
+- MAO-B inhibitors - may e suitable if motor symptoms are not affecting QoL
 - COMT inhibitors
 - Amantadine
 
@@ -112,4 +117,13 @@ Due to the difficulty in achieving a steady dose of levadopa there are several a
 
 Deep brain stimulation - electrodes placed in important areas of the brain and pulses are generated from a device under the skin in chest 
 ## Complications/red Flags
+
+
 The resting tremor may take longer than the other symptoms to improve after medicating 
+
+[[Pearls/Neuroleptic malignant Syndrome|Neuroleptic malignant Syndrome]] if levadopa stopped suddenly. 
+
+
+Parkinson’s disease patient with compulsive overuse of levodopa → ? dopamine dysregulation syndrome
+
+Impulse control disorder - compulsive gambling, shopping hypersexuality. 

@@ -1,7 +1,7 @@
 ---
 title: Jaundice
 date created: Friday, February 28th 2025, 4:35:22 pm
-date modified: Monday, October 19th 2026, 6:12:07 pm
+date modified: Wednesday, November 11th 2026, 4:28:07 pm
 tags: ['Hepatology']
 ---
 
@@ -28,3 +28,29 @@ Or by the type of circulating bilirubin - conjugated or unconjugated
 ## Localising the lesion
 
 ![[z_attachments/biliary-obstruction-sites.svg]]
+
+
+### Pre-hepatic
+
+- Congenital issues - [[Pearls/Gilbert Syndrome|Gilbert Syndrome]]
+- Blood issues - [[Pearls/Hereditary spherocytosis|Hereditary spherocytosis]], [[Pearls/Sickle Cell Disease|Sickle Cell Disease]]
+- Aquired - [[Malaria]], Abo incompatibility
+
+
+### Hepatic
+
+- [[Full/Hepatitis|Hepatitis]] - EBV, Hep
+- HCC mets
+- Drugs
+- [[Pearls/Wilson's disease|Wilson's disease]]
+- ALT/AST ratio 
+
+### Post-herpatic
+
+Anything causing:
+- dark urine
+- pale stools 
+- pruritis 
+points towards post-herpatic jaundice 
+
+

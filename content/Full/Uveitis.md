@@ -2,7 +2,7 @@
 tags: [Ophthalmology]
 title: Uveitis
 date created: Friday, February 9th 2024, 11:49:47 am
-date modified: Sunday, October 18th 2026, 3:45:24 pm
+date modified: Tuesday, November 10th 2026, 12:55:18 pm
 aliases: [Iritis]
 date: 2024-02-09
 ---
@@ -61,7 +61,7 @@ date: 2024-02-09
 
 If severe eye pain and a significant reduction in vision is present the person should be referred immediately for same day assessment by ophthalmology
 
-- Non-infectious uveitis is most likely to be treated with a steroid + cycloplegic (mydriatic) drops
+- Non-infectious uveitis is most likely to be treated with a steroid + cycloplegic (mydriatic) drops (topical pred + topical atropine)
 - For infectious uveitits an appropriate antimicrobial should be given in addition to the above
 
 In severe or chronic cases, immunosuppressive drugs, TNFi, laser phototherapy, cryotherapy may also be considered. 

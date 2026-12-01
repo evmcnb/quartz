@@ -1,10 +1,8 @@
 ---
-tags:
-  - Ophthalmology
-  - Acute
+tags: [Ophthalmology, Acute]
 title: Retinal detachment
 date created: Friday, February 9th 2024, 1:45:37 pm
-date modified: 2024-03-11
+date modified: Monday, November 16th 2026, 3:34:52 pm
 date: 2024-02-09
 ---
 Separation of the inner neurosensory retina from the underlying retinal pigment epithelium which allows vitreous fluid to accumulate in the sub-retinal space
@@ -34,7 +32,7 @@ Separation of the inner neurosensory retina from the underlying retinal pigment 
 
 ## Investigations
 
-- Ophthalmic examination
+- Ophthalmic examination - all poles 
 - Ultrasound
 - OCT
 

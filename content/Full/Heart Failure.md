@@ -2,7 +2,7 @@
 tags: [Cardiovascular]
 title: Heart Failure
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Tuesday, October 20th 2026, 5:41:50 pm
+date modified: Wednesday, November 11th 2026, 2:06:41 pm
 date: 2024-01-31
 ---
 
@@ -109,8 +109,8 @@ U&Es should be monitored as ACEi, diuretics and aldosterone antagonists can all 
 
 > [!warning] Diastolic Management
 > No concrete management for the management - need to **treat the underlying disorder**
-> - MRA
 > - SGLT2i $\downarrow$ cardiovascular death 
+> - MRA (although little evidence)
 
 
 ### Acute management

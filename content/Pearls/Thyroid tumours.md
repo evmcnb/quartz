@@ -1,7 +1,7 @@
 ---
 title: Thyroid tumours
-date created: Sunday, January 21th 2024, 01:26:38 PM
-date modified: Tuesday, June 2nd 2026, 5:09:40 pm
+date created: Friday, February 28th 2025, 4:35:22 pm
+date modified: Saturday, November 14th 2026, 11:12:18 am
 tags: ['Oncology', 'Endocrinology']
 ---
 

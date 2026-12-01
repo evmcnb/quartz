@@ -2,7 +2,8 @@
 tags: [Paediatrics, Dermatology]
 title: Paediatric Rashes & Birthmarks
 date: 2023-09-27
-date modified: 2025-04-23
+date modified: Thursday, November 19th 2026, 4:42:16 pm
+date created: Friday, March 20th 2026, 10:53:43 am
 ---
 [[Full/Atopic dermatitis (eczema)|Atopic dermatitis (eczema)]] - flexor surfaces, atopic individuals
 

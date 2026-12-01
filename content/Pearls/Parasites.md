@@ -1,7 +1,7 @@
 ---
 title: Parasites
 date created: Saturday, January 20th 2024, 12:11:17 AM
-date modified: Sunday, November 1st 2026, 5:25:36 pm
+date modified: Saturday, November 21st 2026, 5:03:26 pm
 tags: ['InfectiousDisease']
 ---
 
@@ -54,8 +54,11 @@ P. knowlesi, P. falciparum, P. ovale, P. vivax, P. malariae
 * Life cycle - indirect via female Anopheles
 * Clinical - [[Pearls/Anaemia|Anaemia]], bleeding, DIC, confusion, [[Full/Hypoglycaemia]], cyclical fevers
 * Protective factors - [[Pearls/Sickle Cell Trait|Sickle Cell Trait]], [[Pearls/G6PD deficiency|G6PD deficiency]] 
-* Diagnosis - **blood film** microsopy, PCR and serolgoy
-* Treatment - Quinones, IV artesunate in severe cases (fevers >39 degrees, altered consciousness, hypoglycaemia and parasitaemia >2%)
+* Diagnosis - **blood film** (gold standard, trophozoites found) microsopy, PCR and serology
+	* repeated at 12-24 hour intervals
+	* at least three negative sets of films are required to confidently exclude the diagnosis.
+* Treatment - Quinones, IV artesunate in severe cases (fevers >39 degrees, altered consciousness, hypoglycaemia and parasitaemia >2%, pregnant)
+* Primaquine for non-falciparum malaria to destroy liver hypnozoites and prevent relapse
 
 ## Cryptosporidium
 

@@ -2,11 +2,15 @@
 tags: [ENT, Respiratory]
 title: Otitis Externa
 date created: Tuesday, August 1st 2023, 5:40:21 pm
-date modified: Wednesday, May 20th 2026, 2:05:36 pm
+date modified: Monday, November 9th 2026, 4:44:21 pm
 date: 2024-03-10
 ---
 
 Ear canal is the only skin-lined cul-de-sac in the body
+
+1. Barrier disruption - moisture pH rise, trauma, skin conditions ([[Full/Atopic dermatitis (eczema)|Atopic dermatitis (eczema)]])
+2. Pathogen overgrowth
+3. Inflammatory cascade - erythema, swelling, tenderness. Otalgia due to swelling. 
 
 ###### Acute - Symptoms < 3/52
 
@@ -28,8 +32,9 @@ Ear canal is the only skin-lined cul-de-sac in the body
 - Allergic [[Full/Contact Dermatitis]]
 - Dermatological conditions
 
-- Pseudomonas aeruginosa
+- Pseudomonas aeruginosa - forms biofilms, hard to get rid of
 - Staphylococcus aureus
+- Candida (pure white discharge) & aspergillus (white with black dots)
 
 ## Symptoms
 
@@ -47,11 +52,20 @@ Ear canal is the only skin-lined cul-de-sac in the body
 ## Management
 
 - Topical antibiotic + topical steroid
-- [[Pearls/Gentamicin|Gentamicin]]
+- [[Pearls/Gentamicin|Gentamicin]] (not safe in perforation)
 - Corticosteroid
+- Ciprofloxacin + dexamethasone another option (safe in perforation)
+
+- May need anti-fungal 
+- May need pope wick (wicks the drops into the ear)
 
 ## Complications/red Flags
 
+- Diabetic
+- Fever
+- CN VII palsy
+
+Consider **necrotising OE**
 
 > [!danger] Referral Criteria
 > Non-resolving otitis externa with worsening pain should be referred urgently to ENT

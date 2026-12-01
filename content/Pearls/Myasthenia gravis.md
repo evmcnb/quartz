@@ -2,7 +2,7 @@
 tags: [Neurology, Genetics, Rheumatology, Respiratory]
 title: Myasthenia gravis
 date: 2023-09-27
-date modified: Thursday, May 28th 2026, 1:54:51 pm
+date modified: Thursday, November 12th 2026, 12:03:59 pm
 date created: Friday, October 31st 2025, 1:07:54 pm
 ---
 
@@ -25,7 +25,7 @@ The key feature is muscle fatiguability - muscles become progressively **weake
 
 ### Investigations
 
-- single fibre electromyography - high sensitivity (92-100%)
+- single fibre electromyography - high sensitivity (92-100%). Diminished response to repetitive stimulation
 - CT thorax as above
 - antibodies to acetylcholine receptors
 - Tensilon test: IV edrophonium reduces muscle weakness temporarily - not commonly used any more due to the risk of cardiac arrhythmia

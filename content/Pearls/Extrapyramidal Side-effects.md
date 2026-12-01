@@ -2,7 +2,7 @@
 tags: [Psychiatry, Symptom, Drug]
 title: Extrapyramidal Side-effects
 date: 2023-09-27
-date modified: Thursday, May 28th 2026, 1:23:02 pm
+date modified: Monday, November 16th 2026, 2:26:46 pm
 date created: Friday, February 6th 2026, 5:10:43 pm
 ---
 
@@ -11,9 +11,9 @@ date created: Friday, February 6th 2026, 5:10:43 pm
 
 - [[Pearls/Parkinsonism features|Parkinsonism]] - adjust dose + manage with 
 - acute dystonia
-    - sustained muscle contraction (e.g. torticollis, oculogyric crisis)
-    - may be managed with **procyclidine**
-- akathisia (severe restlessness) - managed with **propanolol**
+    - sustained muscle contraction (e.g. torticollis (neck stiffness), oculogyric crisis (abnormal upward gaze))
+    - may be managed with **IV procyclidine**
+- akathisia (severe restlessness) - managed with **PO propanolol**
 
 #### Chronic EPSE 
 

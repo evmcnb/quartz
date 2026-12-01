@@ -2,7 +2,7 @@
 tags: [Drug, Rheumatology]
 title: DMARD Monitoring
 date: 2023-09-27
-date modified: Friday, October 30th 2026, 3:16:52 pm
+date modified: Saturday, November 21st 2026, 2:51:20 pm
 date created: Monday, October 6th 2025, 10:17:53 am
 ---
 
@@ -14,7 +14,7 @@ Generally Disease Modifying Anti-Rheumatic Drugs need monitoring:
 
 With is with FBC, U&E (renal function), LFTs.
 
-E.g.: azathioprine,  ciclosporin, leflunomide, methotrexate, mycophenolate, sulfasalazine (caution in those with aspirin sensitivity, cross-reactivity), tacrolimus
+E.g.: azathioprine,  ciclosporin, leflunomide, methotrexate, mycophenolate, sulfasalazine (caution in those with **aspirin sensitivity**, cross-reactivity), tacrolimus
 
 
 Leflunomide or methotrexate are the first-line disease-modifying anti-rheumatic drugs (DMARD)

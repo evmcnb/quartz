@@ -1,11 +1,9 @@
 ---
-tags:
-  - OSCE
-  - Examination
-  - Urology
+tags: [OSCE, Examination, Urology]
 title: Testicular exam
 date: 2024-04-26
-date modified: 2024-04-26
+date modified: Thursday, November 12th 2026, 10:25:48 am
+date created: Tuesday, September 3rd 2024, 10:43:49 pm
 ---
 
 ## Introduction

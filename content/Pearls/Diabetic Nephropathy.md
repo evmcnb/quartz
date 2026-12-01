@@ -1,18 +1,20 @@
 ---
 title: Diabetic Nephropathy
 date created: Tuesday, November 25th 2025, 8:20:12 pm
-date modified: Saturday, November 7th 2026, 4:41:58 pm
+date modified: Saturday, November 14th 2026, 4:58:49 pm
 tags: ['Endocrinology', 'Nephrology']
 ---
 In patients with diabetes, **microalbuminuria** (a rise in urinary albumin loss between 30-300 mg/day) is an early sign of diabetic nephropathy, but standard **urine dipstick** tests typically only detect proteinuria >300 mg/day.
 
-Thus screen by sending a spot urine sample for ACR. If results are abnormal repeat with a first pass morning urine secretion. 
+Thus screen by sending a spot **early morning** urine sample for ACR. If results are abnormal repeat with a first pass morning urine secretion. 
 
 Complication of poorly controlled diabetes.
 
 Diffuse glomerulosclerosis - thickening of the basement membrane
 
 Nodular sclerosis - increase in mesangial matrix
+
+Causes a chronic kidney diseased with enlarged kidneys on USS 
 
 **Management**  
 - tight glycaemic control to slow progression of nephropathy

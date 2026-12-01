@@ -1,8 +1,9 @@
 ---
 title: Polycystic ovary syndrome
 date created: Sunday, January 21th 2024, 10:55:56 AM
-date modified: Tuesday, May 26th 2026, 1:38:09 pm
-tags: ['OBGYN', 'Endocrinology']
+date modified: Saturday, November 14th 2026, 12:10:12 pm
+tags: [OBGYN, Endocrinology]
+aliases: [Polyendocrine metabolic ovarian syndrome]
 ---
 Endocrine disorder characterised by hyperandrogenism + [[Pearls/Insulin|Insulin]] resistance. Both a high insulin and LH levels are seen in PCOS - some overlap with metabolic syndrome 
 
